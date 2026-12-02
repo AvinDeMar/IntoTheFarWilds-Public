@@ -2,10 +2,24 @@
 
 Artwork for **Into the Far Wilds**. © **Crow Brain Games, LLC**. All rights reserved where applicable.
 
-This repository is a public viewing showcase. No license is granted to copy, redistribute, sell, modify, incorporate, or otherwise reuse the artwork in another project. Contact the rights holder for permission where permission is required by law. Nothing here restricts uses independently permitted by applicable law.
+This repository is a public viewing showcase. Crow Brain Games, LLC grants no license to reuse its contributions. Rights granted by third-party licenses and uses independently permitted by applicable law remain available. Contact the relevant rights holder for any additional permission.
 
 The collection includes AI-assisted imagery, owner art direction, selection, arrangement, and edits. Rights in human contributions, branding, and other protectable material are reserved to the extent recognized by applicable law. This notice does not assert that every machine-generated element independently qualifies for copyright protection. See the [U.S. Copyright Office's guidance on AI and copyright](https://www.copyright.gov/ai/).
 
-Third-party reference photographs and working sources are not included. Public availability and GitHub's ability to display a file do not make it an open-source or Creative Commons artwork asset.
+The gallery contains flattened artwork previews. Third-party reference images, models, textures, and working files are kept outside the gallery.
+
+## Equipment icon credits
+
+The listed sources informed the equipment illustrations through selected model silhouettes and material references. The illustrations were painted with AI assistance and developed through project art direction, framing, and edits. The original CC BY material remains available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+| Source | Credits | Equipment icons |
+| --- | --- | --- |
+| [Viking Axe](https://www.fab.com/listings/ec3b604f-60dc-4d2b-bde6-b2d27a0105d1) | Gerardo Justel, CC BY 4.0 | Stone Axe, Metal Axe |
+| [Battle Axes Set](https://www.fab.com/listings/94e69166-1169-475f-8c02-d622aec474ba) | Vetech82, CC BY 4.0 | Throwing Axe (Tomahawk), grip styling reference for the Long Bow and Recurve Bow |
+| [Pickaxe](https://www.fab.com/listings/72d68c54-a12e-427f-b135-0be700b646db) | Shannen Art, CC BY 4.0 | Alloy Pick, Carpenter's Hammer, Blacksmith's Hammer |
+| [Survival Kit - Bow](https://www.fab.com/listings/d90bc81a-6ed4-4d1a-b68b-5e78f82bcd5a) | Weighted Normal, CC BY 4.0 | Simple Bow, Long Bow |
+| [Recurve Bow](https://www.fab.com/listings/034dfb32-f655-4de0-942b-b1957c0abe6e) | The Van, CC BY 4.0 | Recurve Bow |
+
+Additional references under the [Fab Standard License](https://www.fab.com/eula) include Basic Pickaxe by REAL DEDICATED, PACK Medieval-Hammer by ogussstavo, and Dirty Metal, Hand Tools Pack, Old Pickaxe, and Worn Wooden Beam by Quixel Megascans.
 
 The separate [code license](LICENSE-CODE.md) applies only to the publishing and gallery implementation. It does **not** license the artwork, its derivatives, the artwork catalog as a collection, or game/studio branding.

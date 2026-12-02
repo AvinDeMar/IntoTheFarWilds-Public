@@ -137,12 +137,20 @@ def png_bytes(image):
 
 def validate_presentation(presentation, kind):
     if (kind != "icon" or not isinstance(presentation, dict) or not presentation
-            or presentation.keys() - {"crop_xyxy_exclusive", "mirror_x", "resampling", "alpha_guard_xyxy"}):
-        fail("Presentation overrides require a supported icon crop or horizontal mirror")
+            or presentation.keys() - {"crop_xyxy_exclusive", "mirror_x", "resampling",
+                                      "alpha_guard_xyxy", "rotation_degrees_ccw"}):
+        fail("Presentation overrides require a supported icon transform")
     if "mirror_x" in presentation and type(presentation["mirror_x"]) is not bool:
         fail("Horizontal mirroring must be a boolean")
     if "resampling" in presentation and presentation["resampling"] != "float-lanczos":
         fail("Unsupported icon resampling method")
+    rotation = presentation.get("rotation_degrees_ccw", 0)
+    if type(rotation) not in (int, float) or not -180 <= rotation <= 180:
+        fail("Icon rotation must be a finite angle within 180 degrees")
+    if rotation and (presentation.get("resampling") != "float-lanczos"
+                     or "crop_xyxy_exclusive" not in presentation
+                     or "alpha_guard_xyxy" in presentation):
+        fail("Icon rotation requires a reviewed crop in rotated coordinates and float resampling")
     if "alpha_guard_xyxy" in presentation:
         box = presentation["alpha_guard_xyxy"]
         if not isinstance(box, list) or len(box) != 4 or any(type(v) is not int for v in box):
@@ -155,13 +163,14 @@ def validate_presentation(presentation, kind):
             fail("Icon crop requires four integer bounds")
         x0, y0, x1, y1 = box
         padding = 256 if presentation.get("resampling") == "float-lanczos" else 0
-        if not (-padding <= x0 < x1 <= 1024 + padding and -padding <= y0 < y1 <= 1024 + padding
+        canvas_limit = 1450 if rotation else 1024
+        if not (-padding <= x0 < x1 <= canvas_limit + padding and -padding <= y0 < y1 <= canvas_limit + padding
                 and 4 * (x1 - x0) == 5 * (y1 - y0)):
             fail("Icon crop must be a bounded 5:4 rectangle")
 
 
-def resize_float_lanczos(image, size):
-    """Filter four premultiplied float channels before the single RGBA8 quantization."""
+def filter_premultiplied(image, sample):
+    """Filter four premultiplied float channels together and recover straight alpha."""
     import numpy as np
     from PIL import Image
 
@@ -169,7 +178,7 @@ def resize_float_lanczos(image, size):
     alpha = values[:, :, 3:4]
     channels = np.concatenate((values[:, :, :3] * alpha, alpha), axis=2)
     filtered = np.stack([
-        np.asarray(Image.fromarray(channels[:, :, n]).resize(size, Image.Resampling.LANCZOS))
+        np.asarray(sample(Image.fromarray(channels[:, :, n])))
         for n in range(4)
     ], axis=2)
     alpha = filtered[:, :, 3:4]
@@ -177,6 +186,12 @@ def resize_float_lanczos(image, size):
                     where=alpha > 1e-8)
     rgba = np.clip(np.concatenate((rgb, alpha), axis=2), 0, 1)
     return Image.fromarray(np.floor(rgba * 255 + 0.5).astype(np.uint8))
+
+
+def resize_float_lanczos(image, size):
+    from PIL import Image
+
+    return filter_premultiplied(image, lambda channel: channel.resize(size, Image.Resampling.LANCZOS))
 
 
 def derivatives(source, kind, presentation=None):
@@ -193,17 +208,22 @@ def derivatives(source, kind, presentation=None):
             bbox = original.getchannel("A").getbbox()
             if not bbox or bbox[0] < LIVE[0] or bbox[1] < LIVE[1] or bbox[2] > LIVE[2] or bbox[3] > LIVE[3]:
                 fail("Icon subject extends outside the approved live area")
+            framed = original
+            rotation = presentation.get("rotation_degrees_ccw", 0)
+            if rotation:
+                framed = filter_premultiplied(
+                    original, lambda channel: channel.rotate(rotation, Image.Resampling.BICUBIC, expand=True))
             crop = presentation.get("crop_xyxy_exclusive", LIVE)
             guard = presentation.get("alpha_guard_xyxy")
-            retained = original.getchannel("A").point(lambda v: 255 if v >= 2 else 0).getbbox()
+            retained = framed.getchannel("A").point(lambda v: 255 if v >= 2 else 0).getbbox()
             for box in (crop, guard):
-                if box is None or (box is crop and tuple(crop) == tuple(LIVE) and guard is None):
+                if box is None or (box is crop and tuple(crop) == tuple(LIVE) and guard is None and not rotation):
                     continue
                 if not retained or not (box[0] <= retained[0] and box[1] <= retained[1]
                                         and box[2] >= retained[2] and box[3] >= retained[3]):
                     fail("Icon framing clips retained subject pixels")
             if guard is None:
-                image = original.crop(crop)
+                image = framed.crop(crop)
             else:
                 clean = Image.new("RGBA", original.size)
                 clean.paste(original.crop(guard), guard[:2])
@@ -263,7 +283,7 @@ def validate_selection_item(item):
         fail("Artwork kind must be icon or artwork")
     if "presentation" in item:
         validate_presentation(item["presentation"], item["kind"])
-    allowed = {"resources", "currencies", "ammunition"} if item["kind"] == "icon" else {
+    allowed = {"resources", "currencies", "ammunition", "equipment"} if item["kind"] == "icon" else {
         "concepts", "characters", "creatures", "environments", "screenshots", "illustrations"}
     if item["category"] not in allowed or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", item["group_slug"]):
         fail("Unsupported category or unsafe public slug")
@@ -387,10 +407,12 @@ def render(catalog):
     resource_count = sum(i["category"] == "resources" for i in catalog["items"])
     currency_count = sum(i["category"] == "currencies" for i in catalog["items"])
     ammo_count = sum(i["category"] == "ammunition" for i in catalog["items"])
+    equipment_count = sum(i["category"] == "equipment" for i in catalog["items"])
     ammo_summary = f" · {ammo_count} ammunition icons" if ammo_count else ""
+    equipment_summary = f" · {equipment_count} equipment icons" if equipment_count else ""
     nav = [f"[{md_label(items[0]['group'])}](#{anchor(items[0])})" for _, items in buckets]
     md = ["# Into the Far Wilds — artwork catalog", "",
-          f"**{len(catalog['items'])} published artworks** · {resource_count} resource icons · {currency_count} currency icons{ammo_summary}", "",
+          f"**{len(catalog['items'])} published artworks** · {resource_count} resource icons · {currency_count} currency icons{ammo_summary}{equipment_summary}", "",
           "By Crow Brain Games. Select an image to open its larger public preview.", "",
           "[Project introduction](../README.md) · [Artwork rights](../LICENSE-ARTWORK.md)", "", "## Collections", ""]
     md.extend(" · ".join(nav[i:i + 5]) for i in range(0, len(nav), 5))
@@ -406,17 +428,17 @@ def render(catalog):
                    "| " + " | ".join(("Parent · " if i["kind"] == "icon" and i["category"] == "resources" and i["item_order"] == 0 else "") + i["version"] for i in row) + " |", ""]
         md += ["[Back to collections](#collections)"]
     md += ["", "Artwork for Into the Far Wilds. © Crow Brain Games, LLC. All rights reserved where applicable.",
-           "Public viewing does not grant a license to reuse the artwork.", ""]
+           "See [artwork rights and third-party credits](../LICENSE-ARTWORK.md) for applicable terms.", ""]
     write_changed(ROOT / "docs/ARTWORK_CATALOG.md", "\n".join(md).encode())
     count = len(catalog["items"])
     title = "Resource & Currency Artwork Collection" if all(i["kind"] == "icon" for i in catalog["items"]) else "Artwork & Media Collection"
-    if ammo_count:
+    if ammo_count or equipment_count:
         title = "Item Icon Artwork Collection"
     featured = [items[0] for _, items in buckets[:6]]
     readme = ["# Into the Far Wilds", "", f"## {title}", "",
               "An evolving visual identity, one material at a time.", "",
               "A curated collection of artwork for **Into the Far Wilds**, in development by **Crow Brain Games**. This showcase begins with resource and currency icons and can grow to include owner-selected concept art, environments, characters and screenshots.", "",
-              f"**{count} published artworks** · {resource_count} resource icons · {currency_count} currency and portable-valuable icons{ammo_summary}", "",
+              f"**{count} published artworks** · {resource_count} resource icons · {currency_count} currency and portable-valuable icons{ammo_summary}{equipment_summary}", "",
               "**[Browse the complete labeled gallery](docs/ARTWORK_CATALOG.md)** · **[Open the interactive showcase](https://avindemar.github.io/IntoTheFarWilds-Public/)**", "",
               "Transparent previews, original family order, and larger images one click away.", "",
               "| " + " | ".join(md_label(i["display_name"]) for i in featured) + " |",
@@ -425,7 +447,7 @@ def render(catalog):
               "### Explore the collection", ""]
     readme.extend(" · ".join(f"[{md_label(items[0]['group'])}](docs/ARTWORK_CATALOG.md#{anchor(items[0])})" for _, items in buckets[i:i + 5]) for i in range(0, len(buckets), 5))
     readme += ["", "### Artwork rights", "",
-               "Artwork for Into the Far Wilds. © Crow Brain Games, LLC. All rights reserved where applicable. **This is a viewing gallery, not a free asset pack.** Public access grants no permission to reuse the artwork. See [artwork rights](LICENSE-ARTWORK.md).", "",
+               "Artwork for Into the Far Wilds. © Crow Brain Games, LLC. All rights reserved where applicable. See [artwork rights and third-party credits](LICENSE-ARTWORK.md) for applicable terms.", "",
                "The collection includes AI-assisted imagery, owner art direction and edits. Rights in human contributions and other protectable material are reserved to the extent recognized by applicable law.", "",
                "Gallery/publishing code has a [separate code license](LICENSE-CODE.md), which does not cover the artwork or game branding.", "",
                "### For maintainers", "", "[Publishing procedure](docs/PUBLISHING.md) · [Releases](docs/RELEASES.md) · [Machine-readable catalog](catalog.json)", "",

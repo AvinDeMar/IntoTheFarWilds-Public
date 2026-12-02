@@ -141,6 +141,25 @@ class PublishingTests(unittest.TestCase):
         self.assertEqual(len(p.read_catalog()["items"]), 2)
         self.assertEqual(p.read_catalog()["items"][0]["thumbnail"]["path"], p.image_path(item, "thumbnail"))
 
+    def test_reviewed_equipment_rotation_uses_rotated_crop_coordinates(self):
+        image = Image.new("RGBA", (1024, 1024))
+        image.paste((160, 100, 40, 255), (460, 215, 565, 810))
+        image.save(self.master)
+        presentation = {"rotation_degrees_ccw": 90, "crop_xyxy_exclusive": [180, 246, 845, 778],
+                        "resampling": "float-lanczos"}
+        item = dict(self.items[0], id="EQP_EXAMPLE", category="equipment", group="Picks",
+                    group_slug="picks", source_sha256=p.sha(self.master.read_bytes()), presentation=presentation)
+        self.prepare([item])
+        selected = p.read_catalog()["items"][0]
+        self.assertEqual(selected["thumbnail"]["path"], "art/icons/equipment/picks/eqp_example-thumbnail.png")
+        with Image.open(self.public / selected["thumbnail"]["path"]) as thumbnail:
+            x0, y0, x1, y1 = thumbnail.getchannel("A").getbbox()
+            self.assertGreater(x1 - x0, 4 * (y1 - y0))
+        for bad in (dict(presentation, rotation_degrees_ccw=float("nan")),
+                    dict(presentation, crop_xyxy_exclusive=[380, 376, 645, 588])):
+            with self.assertRaises(ValueError):
+                p.derivatives(self.master, "icon", bad)
+
     def test_rights_or_hash_failure_writes_nothing(self):
         for changes in ({"rights_status": "unresolved"}, {"source_sha256": "0" * 64}):
             with self.assertRaises(ValueError):
