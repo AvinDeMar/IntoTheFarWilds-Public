@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.2",
+  "release": "2026-12-03.3",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ff024afdf489a8403a6dd9c39bcc3b9b7bcd278983ef18f2af08c1d789effce5"
+      "sha256": "8152b0a87441f4e0d9b2109fcdcc675323d388de87ebb721200773c526645831"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -678,6 +678,14 @@
     {
       "path": "art/icons/equipment/picks/eqp_stone_pick-thumbnail.png",
       "sha256": "318a4fe9a6da0c49f4f93f8596767bc82055565c26bd3791dabd0b0f4dc51d13"
+    },
+    {
+      "path": "art/icons/equipment/spears/eqp_simple_spear-preview.png",
+      "sha256": "b79b20e73767aba5d95103cd588dae46e083e63ac2e7d5588805bb472e0bced3"
+    },
+    {
+      "path": "art/icons/equipment/spears/eqp_simple_spear-thumbnail.png",
+      "sha256": "b97f1771de765835634da7847f2c2edef34aa8d3df6c1d679faa615d9a95727e"
     },
     {
       "path": "art/icons/resources/01-fiber/res_cotton-preview.png",
@@ -2801,11 +2809,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "57493736fe2b7ed2a39ac1a59fed9cd234648998e01391c0b7bbe4c09d0fdce2"
+      "sha256": "94c240ac5eb123d7d1e2ae1c58f889b54ff853b9575b420b89bd9edcccef094f"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "509f3d7b0873a70798e06f00371c4a5b7504ba1423684faa60128b606ffe09ae"
+      "sha256": "8eb2a03c1e8d64d034380e301bf2810cbf1222c6532642d3019055abbfa32440"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2813,7 +2821,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "0a4094817a2fd965f37d1ffc0f688c507c60bdbc9908ac7ac59467acd6527d37"
+      "sha256": "23ae15dca22384a32f64de9df9498d896454543abb61762668c55db22bc66ef5"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2894,6 +2902,10 @@
     {
       "path": "releases/2026-12-03.2.json",
       "sha256": "ceca46bea5ece010532918ffc9b0131fbc6bff04a537b895c637bfbbbf82d683"
+    },
+    {
+      "path": "releases/2026-12-03.3.json",
+      "sha256": "bf91da559c0bf0a3c5e1cff4a67ef88e4d0de4b82ac8b2349e872f4384119d56"
     },
     {
       "path": "requirements.txt",

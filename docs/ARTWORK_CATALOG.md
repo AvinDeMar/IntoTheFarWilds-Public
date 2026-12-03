@@ -1,6 +1,6 @@
 # Into the Far Wilds — artwork catalog
 
-**346 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 12 equipment icons · 14 structure icons
+**347 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 13 equipment icons · 14 structure icons
 
 By Crow Brain Games. Select an image to open its larger public preview.
 
@@ -18,6 +18,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Heated Products](#resources-36-kiln-furnace-products) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow) · [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol)
 [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery) · [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery)
 [Axes](#equipment-axes) · [Picks](#equipment-picks) · [Bows](#equipment-bows) · [Hammers](#equipment-hammers) · [Structures - Buildings](#structures-structures-buildings)
+[Spears](#equipment-spears)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -571,6 +572,16 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|---|---|---|---|
 | [![Wood Wall](../art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png?v=b7f125729530)](../art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png?v=3dd198c8fc84) | [![White Oak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png?v=9cae741be9ea)](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png?v=a8fbd54b04de) | [![Red Cedar Wall](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png?v=267a8a3fcccc)](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png?v=5c1b94a90af6) | [![Pitch Pine Wall](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png?v=30096edaa420)](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png?v=213f68548943) | [![Bald Cypress Wall](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png?v=4b6f6e27058f)](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png?v=4283ebe896b9) | [![Teak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png?v=9a0286d6db6d)](../art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png?v=233ad0547122) | [![Coconut Palm Wall](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png?v=ac48afaef1b4)](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png?v=2e5519d37cde) |
 | v003 | v002 | v002 | v002 | v002 | v002 | v002 |
+
+[Back to collections](#collections)
+
+<a id="equipment-spears"></a>
+## Spears
+
+| Simple Spear |
+|---|
+| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=b97f1771de76)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=b79b20e73767) |
+| v002 |
 
 [Back to collections](#collections)
 

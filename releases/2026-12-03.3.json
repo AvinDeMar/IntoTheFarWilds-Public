@@ -1,0 +1,10 @@
+{
+  "release": "2026-12-03.3",
+  "date": "2026-12-03",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "EQP_SIMPLE_SPEAR"
+  ],
+  "published_items": 347,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}

@@ -22,7 +22,8 @@
     "2026-11-24.2",
     "2026-12-02.1",
     "2026-12-03.1",
-    "2026-12-03.2"
+    "2026-12-03.2",
+    "2026-12-03.3"
   ],
   "items": [
     {
@@ -9411,6 +9412,40 @@
         "height": 320,
         "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
       }
+    },
+    {
+      "id": "EQP_SIMPLE_SPEAR",
+      "name": "Simple spear",
+      "display_name": "Simple Spear",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Spears",
+      "group_slug": "spears",
+      "group_order": 52,
+      "item_order": 0,
+      "version": "v002",
+      "presentation": {
+        "resampling": "float-lanczos",
+        "crop_xyxy_exclusive": [
+          29,
+          132,
+          994,
+          904
+        ]
+      },
+      "publication_version": "2026-12-03.3",
+      "thumbnail": {
+        "path": "art/icons/equipment/spears/eqp_simple_spear-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b97f1771de765835634da7847f2c2edef34aa8d3df6c1d679faa615d9a95727e"
+      },
+      "preview": {
+        "path": "art/icons/equipment/spears/eqp_simple_spear-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b79b20e73767aba5d95103cd588dae46e083e63ac2e7d5588805bb472e0bced3"
+      }
     }
   ],
   "retired": [
@@ -9421,5 +9456,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.2"
+  "latest_release": "2026-12-03.3"
 }
