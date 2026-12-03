@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.1",
+  "release": "2026-12-03.2",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -2345,11 +2345,11 @@
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_bricks-preview.png",
-      "sha256": "470b61c30a987a8a07d8121a175ca9edc1e1dcbc37a833bcd5abb93de8a38e50"
+      "sha256": "6b021a0153e8817a118e24d5cf1c1745225ee5c377248f518e1a1f86f27c1976"
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_bricks-thumbnail.png",
-      "sha256": "bc7adb039e3ed2c94be5562b4b0e326c9922fe35125e425202562a1f936dcf63"
+      "sha256": "8d397458f36fb9cc3e1bf39d461619a4d7167434227e66b486ddf042e11e1337"
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_canvas-preview.png",
@@ -2801,11 +2801,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "c2a8c01f9cc1544a31ebb1e5edfc658a02c4e8c7d814eeabd850c9042c901964"
+      "sha256": "57493736fe2b7ed2a39ac1a59fed9cd234648998e01391c0b7bbe4c09d0fdce2"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "f1bdea758cfba337865ff87fb77f87556489a259bcf80d0b628613198dbe996e"
+      "sha256": "509f3d7b0873a70798e06f00371c4a5b7504ba1423684faa60128b606ffe09ae"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2813,7 +2813,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "5d44299ffc202b6a8cd2e67338b4f38510249000658ad4ed8dd14953c79503fa"
+      "sha256": "0a4094817a2fd965f37d1ffc0f688c507c60bdbc9908ac7ac59467acd6527d37"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2890,6 +2890,10 @@
     {
       "path": "releases/2026-12-03.1.json",
       "sha256": "d2f5e93add43042405ecc30e6649e3eb8148e34c5549b63cc52d5fafc51797ad"
+    },
+    {
+      "path": "releases/2026-12-03.2.json",
+      "sha256": "ceca46bea5ece010532918ffc9b0131fbc6bff04a537b895c637bfbbbf82d683"
     },
     {
       "path": "requirements.txt",

@@ -21,7 +21,8 @@
     "2026-11-24.1",
     "2026-11-24.2",
     "2026-12-02.1",
-    "2026-12-03.1"
+    "2026-12-03.1",
+    "2026-12-03.2"
   ],
   "items": [
     {
@@ -6514,93 +6515,27 @@
       "group_order": 36,
       "item_order": 9,
       "version": "v002",
-      "publication_version": "2026-10-17.1",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          149,
+          244,
+          884,
+          832
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/31-crafted-utility/res_bricks-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "bc7adb039e3ed2c94be5562b4b0e326c9922fe35125e425202562a1f936dcf63"
+        "sha256": "8d397458f36fb9cc3e1bf39d461619a4d7167434227e66b486ddf042e11e1337"
       },
       "preview": {
         "path": "art/icons/resources/31-crafted-utility/res_bricks-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "470b61c30a987a8a07d8121a175ca9edc1e1dcbc37a833bcd5abb93de8a38e50"
-      }
-    },
-    {
-      "id": "RES_QUICKLIME",
-      "name": "Quicklime",
-      "display_name": "Quicklime",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 10,
-      "version": "v003",
-      "publication_version": "2026-10-17.1",
-      "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/res_quicklime-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "77dbbdc8ac4b1eea28d73c20a197b963c8246f5071ac8c6aa59f4d2868a8d8ad"
-      },
-      "preview": {
-        "path": "art/icons/resources/31-crafted-utility/res_quicklime-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "b4d3c318d6a706c4b079e8eab659b9369424dc84a2382f6f5cba09c2ca0c8328"
-      }
-    },
-    {
-      "id": "RES_CHAIN",
-      "name": "Chain",
-      "display_name": "Chain",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 11,
-      "version": "v001",
-      "publication_version": "2026-10-17.1",
-      "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/res_chain-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "88cc9d8d69f545e64758a7a98055de8de26eb55b6c263c7cdb838d64ebb0b6ba"
-      },
-      "preview": {
-        "path": "art/icons/resources/31-crafted-utility/res_chain-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "247378d72c32d3c301994ccbd87562aea25d5c116b43eab69da84b5619970877"
-      }
-    },
-    {
-      "id": "RES_MAGIC_CRYSTAL",
-      "name": "Magic crystal",
-      "display_name": "Magic Crystal",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 12,
-      "version": "v002",
-      "publication_version": "2026-10-17.1",
-      "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/res_magic_crystal-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "27aa35ea11250f1fd63d4b7b8ead9f6b2f7845e2a8a58dcaf9b6bd57b9aa3772"
-      },
-      "preview": {
-        "path": "art/icons/resources/31-crafted-utility/res_magic_crystal-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "4aad247f91eb7a57aaabb8fa7a4eb033a50f20a792305352f1a56f88afa2e66c"
+        "sha256": "6b021a0153e8817a118e24d5cf1c1745225ee5c377248f518e1a1f86f27c1976"
       }
     },
     {
@@ -6612,7 +6547,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 13,
+      "item_order": 10,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6623,7 +6558,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_white_brick-thumbnail.png",
         "width": 100,
@@ -6646,7 +6581,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 14,
+      "item_order": 11,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6657,7 +6592,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-thumbnail.png",
         "width": 100,
@@ -6680,7 +6615,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 15,
+      "item_order": 12,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6691,7 +6626,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_sand_brick-thumbnail.png",
         "width": 100,
@@ -6714,7 +6649,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 16,
+      "item_order": 13,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6725,7 +6660,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_blue_brick-thumbnail.png",
         "width": 100,
@@ -6748,7 +6683,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 17,
+      "item_order": 14,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6759,7 +6694,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_red_brick-thumbnail.png",
         "width": 100,
@@ -6782,7 +6717,7 @@
       "group": "Heated Products",
       "group_slug": "36-kiln-furnace-products",
       "group_order": 36,
-      "item_order": 18,
+      "item_order": 15,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6793,7 +6728,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-03.1",
+      "publication_version": "2026-12-03.2",
       "thumbnail": {
         "path": "art/icons/resources/36-kiln-furnace-products/res_ashen_brick-thumbnail.png",
         "width": 100,
@@ -6805,6 +6740,81 @@
         "width": 400,
         "height": 320,
         "sha256": "bf6dcad5de1b7e063852b7aea24a9baed9c60e675b684199d306a20b4c91bfc4"
+      }
+    },
+    {
+      "id": "RES_QUICKLIME",
+      "name": "Quicklime",
+      "display_name": "Quicklime",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 16,
+      "version": "v003",
+      "publication_version": "2026-12-03.2",
+      "thumbnail": {
+        "path": "art/icons/resources/31-crafted-utility/res_quicklime-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "77dbbdc8ac4b1eea28d73c20a197b963c8246f5071ac8c6aa59f4d2868a8d8ad"
+      },
+      "preview": {
+        "path": "art/icons/resources/31-crafted-utility/res_quicklime-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b4d3c318d6a706c4b079e8eab659b9369424dc84a2382f6f5cba09c2ca0c8328"
+      }
+    },
+    {
+      "id": "RES_CHAIN",
+      "name": "Chain",
+      "display_name": "Chain",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 17,
+      "version": "v001",
+      "publication_version": "2026-12-03.2",
+      "thumbnail": {
+        "path": "art/icons/resources/31-crafted-utility/res_chain-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "88cc9d8d69f545e64758a7a98055de8de26eb55b6c263c7cdb838d64ebb0b6ba"
+      },
+      "preview": {
+        "path": "art/icons/resources/31-crafted-utility/res_chain-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "247378d72c32d3c301994ccbd87562aea25d5c116b43eab69da84b5619970877"
+      }
+    },
+    {
+      "id": "RES_MAGIC_CRYSTAL",
+      "name": "Magic crystal",
+      "display_name": "Magic Crystal",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 18,
+      "version": "v002",
+      "publication_version": "2026-12-03.2",
+      "thumbnail": {
+        "path": "art/icons/resources/31-crafted-utility/res_magic_crystal-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "27aa35ea11250f1fd63d4b7b8ead9f6b2f7845e2a8a58dcaf9b6bd57b9aa3772"
+      },
+      "preview": {
+        "path": "art/icons/resources/31-crafted-utility/res_magic_crystal-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "4aad247f91eb7a57aaabb8fa7a4eb033a50f20a792305352f1a56f88afa2e66c"
       }
     },
     {
@@ -9411,5 +9421,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.1"
+  "latest_release": "2026-12-03.2"
 }
