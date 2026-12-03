@@ -1,0 +1,29 @@
+{
+  "release": "2026-12-03.1",
+  "date": "2026-12-03",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "RES_WHITE_BRICK",
+    "RES_GREEN_GLAZE_BRICK",
+    "RES_SAND_BRICK",
+    "RES_BLUE_BRICK",
+    "RES_RED_BRICK",
+    "RES_ASHEN_BRICK",
+    "ART_MARITIME_FOUNDATION_WOOD",
+    "ART_MARITIME_FOUNDATION_WHITE_OAK",
+    "ART_MARITIME_FOUNDATION_RED_CEDAR",
+    "ART_MARITIME_FOUNDATION_PITCH_PINE",
+    "ART_MARITIME_FOUNDATION_BALD_CYPRESS",
+    "ART_MARITIME_FOUNDATION_TEAK",
+    "ART_MARITIME_FOUNDATION_COCONUT_PALM",
+    "ART_MARITIME_WALL_WOOD",
+    "ART_MARITIME_WALL_WHITE_OAK",
+    "ART_MARITIME_WALL_RED_CEDAR",
+    "ART_MARITIME_WALL_PITCH_PINE",
+    "ART_MARITIME_WALL_BALD_CYPRESS",
+    "ART_MARITIME_WALL_TEAK",
+    "ART_MARITIME_WALL_COCONUT_PALM"
+  ],
+  "published_items": 346,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}

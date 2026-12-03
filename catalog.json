@@ -20,7 +20,8 @@
     "2026-11-23.7",
     "2026-11-24.1",
     "2026-11-24.2",
-    "2026-12-02.1"
+    "2026-12-02.1",
+    "2026-12-03.1"
   ],
   "items": [
     {
@@ -6603,6 +6604,210 @@
       }
     },
     {
+      "id": "RES_WHITE_BRICK",
+      "name": "white brick",
+      "display_name": "White Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 13,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          242,
+          314,
+          787,
+          750
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_white_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "dea73349dd29207a33b91568f21f72df2206530e0dc5330e18853ede4d7a2d5e"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_white_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a9e0faa9609d8e240d654f84ba8cdddd53e9f1d7578d7b6c6721d6b2cc2f7d94"
+      }
+    },
+    {
+      "id": "RES_GREEN_GLAZE_BRICK",
+      "name": "green glaze brick",
+      "display_name": "Green Glaze Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 14,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          244,
+          315,
+          784,
+          747
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "13a14dd0ddd048a40f5524cbe8f46b162a003a73a0fa97c16bd5e01d62b6b976"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a700c46e62bf4c6dbebdb55aeaffc0c6101696d9d1b4e2496b0a60b1c822b106"
+      }
+    },
+    {
+      "id": "RES_SAND_BRICK",
+      "name": "sand brick",
+      "display_name": "Sand Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 15,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          242,
+          313,
+          787,
+          749
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_sand_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "3de79f62ab1d1d05dede3132d9f9d6c1a16324ac593061ec117925bc8706303a"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_sand_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "212aad15b97299181b6eff4b4937d462252cae0d89612ed857436089e5584269"
+      }
+    },
+    {
+      "id": "RES_BLUE_BRICK",
+      "name": "blue brick",
+      "display_name": "Blue Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 16,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          245,
+          316,
+          785,
+          748
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_blue_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d27a2978cb3c992250326e1b0a342eea230e605552ce4a2216a07434e7326607"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_blue_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "1434404a5d6104faaa04fb772de2e5fa1e9a1dec0aa2b1fe80b150ad91d51e86"
+      }
+    },
+    {
+      "id": "RES_RED_BRICK",
+      "name": "red brick",
+      "display_name": "Red Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 17,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          241,
+          295,
+          786,
+          731
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_red_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "19ffb44cb424764c7304a7aa661c52db7d78c14ff6a51a2e60f8de8699bf8dac"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_red_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2984c58428fd5fb0f83533ff09d59cb606514778e4e9c32dba980361b14315ad"
+      }
+    },
+    {
+      "id": "RES_ASHEN_BRICK",
+      "name": "ashen brick",
+      "display_name": "Ashen Brick",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products",
+      "group_slug": "36-kiln-furnace-products",
+      "group_order": 36,
+      "item_order": 18,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          244,
+          316,
+          784,
+          748
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_ashen_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6f5dd7a6a0c83bfa5868dc88e8a23b598370aedb0f4ef64a07c5d1bc358f6177"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_ashen_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "bf6dcad5de1b7e063852b7aea24a9baed9c60e675b684199d306a20b4c91bfc4"
+      }
+    },
+    {
       "id": "AMM_SIMPLE_ARROW",
       "name": "simple arrow",
       "display_name": "Simple Arrow",
@@ -8720,6 +8925,482 @@
         "height": 320,
         "sha256": "ef49447076d265b377775be690678a147db35f23ff04f18df1e9d2b3a955b39c"
       }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_WOOD",
+      "name": "Wood Foundation",
+      "display_name": "Wood Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 1,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "26d565cb192731056b6ef1c352b9a5922759e2d752bf5c7bdd70889a6103f599"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9cca33391131aa189922bac20c997aa7b74fa3abf5bbf945822ad2b949f72b9d"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_WHITE_OAK",
+      "name": "White Oak Foundation",
+      "display_name": "White Oak Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          188,
+          951,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a19760f54128dabd8675a26f502f7a433fe3619294e80222deb0afb986810157"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "6d6bd67d231dacfaf645379ca4c593c9eca4fa52d067becb5a6c14b21117ba18"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_RED_CEDAR",
+      "name": "Red Cedar Foundation",
+      "display_name": "Red Cedar Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 3,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "740494653dbd57e88831ecd65d9ba6e6aae3a3cfe9928f5e76910c67ef7b2311"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "526abda9a596114cf6aa994c40f26bd78b4728438d1cfc28c8ce77f59c61030f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_PITCH_PINE",
+      "name": "Pitch Pine Foundation",
+      "display_name": "Pitch Pine Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 4,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "3b96079f1417e4e770f0cfdf3d5bcb991d0e96883c873378f8e120617bc21b8b"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c520ed271cfd63045f4410794e03aab62734bf0f52a659d44775229c895b615f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_BALD_CYPRESS",
+      "name": "Bald Cypress Foundation",
+      "display_name": "Bald Cypress Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 5,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d5b17e68cc7f9e0fe33ee4722c2c04c611e0571be8396d865438aa2269146b30"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "955d905edbb4c57e1d5482ab1e393f01dc4b5cd305168859715255b48c2e6a0a"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_TEAK",
+      "name": "Teak Foundation",
+      "display_name": "Teak Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 6,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "c73326eac623c1229d4fb74293e7a56aefdd7a7ce98efce8a340c6464eb280e1"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "862b2e43af204ba46b072424e24cd29992af6d7058900febd7b82d777891741b"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_COCONUT_PALM",
+      "name": "Coconut Palm Foundation",
+      "display_name": "Coconut Palm Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 7,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "cb320ed08ef4c65d33922cd8b0648979c013ae5eb67a0d310f4ee7fc214d244b"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9f55ad94f335a15fd8a29b0513b2c9c53071e3075daa14772ee8e16c5a1d0e7e"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_WOOD",
+      "name": "Wood Wall",
+      "display_name": "Wood Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 8,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3dd198c8fc845b0f27116a910393e56f8525c5fcadd9d97216c22d039bb5b68d"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_WHITE_OAK",
+      "name": "White Oak Wall",
+      "display_name": "White Oak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 9,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9cae741be9ea16aa2707b3d624bab840289c059edb9848885a2286126968f24c"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a8fbd54b04de64e1f304d44bbb05864ee1ed99279a94d09e80f916e277e5e088"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_RED_CEDAR",
+      "name": "Red Cedar Wall",
+      "display_name": "Red Cedar Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 10,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "267a8a3fcccc47658b1752a8af9fe8945e633135415cc1cfa628ba81dc4fe2d2"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5c1b94a90af659c878171153fd64be849b9b60edaec1a1790218a47a06f1aa00"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_PITCH_PINE",
+      "name": "Pitch Pine Wall",
+      "display_name": "Pitch Pine Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 11,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "30096edaa42019f042e2b9a5e84d227efca8b88295d34022171733f6a30f19b8"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "213f685489439f8b5bd5eb3ee77c437e99a0af75722c45bf658a057cbc745a9f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_BALD_CYPRESS",
+      "name": "Bald Cypress Wall",
+      "display_name": "Bald Cypress Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 12,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4b6f6e27058f038321cea99d3800fdcbfe5e2d0ba76c369cb08332ef34a12b2d"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "4283ebe896b9422a82e68ad0a23de5809988498d456a46ef4337cf92681734f9"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_TEAK",
+      "name": "Teak Wall",
+      "display_name": "Teak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 13,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9a0286d6db6d2e2d3babb2b4aada6081f15f99e2ca8c5325bcb512b2f3a8f986"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "233ad0547122a86c83c5677d4609cd21e6b1bbb9827a8e58ac86d84e9a327e62"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_COCONUT_PALM",
+      "name": "Coconut Palm Wall",
+      "display_name": "Coconut Palm Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structures - Buildings",
+      "group_slug": "structures-buildings",
+      "group_order": 51,
+      "item_order": 14,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ac48afaef1b458b96e2975f75f85d818f67d68f333d43691cda851e64fd53c20"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
+      }
     }
   ],
   "retired": [
@@ -8730,5 +9411,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-02.1"
+  "latest_release": "2026-12-03.1"
 }

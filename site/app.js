@@ -104,7 +104,7 @@ async function start() {
     const resources = new Set(state.items.filter(i => i.category === "resources").map(groupAnchor));
     const currencies = new Set(state.items.filter(i => i.category === "currencies").map(groupAnchor));
     $("stats").replaceChildren();
-    for (const [number, label] of [[state.items.length, "artworks"], [resources.size, "resource / product groups"], [currencies.size, "currency groups"], [state.items.filter(i => i.category === "ammunition").length, "ammunition icons"], [state.items.filter(i => i.category === "equipment").length, "equipment icons"]]) {
+    for (const [number, label] of [[state.items.length, "artworks"], [resources.size, "resource / product groups"], [currencies.size, "currency groups"], [state.items.filter(i => i.category === "ammunition").length, "ammunition icons"], [state.items.filter(i => i.category === "equipment").length, "equipment icons"], [state.items.filter(i => i.category === "structures").length, "structure icons"]]) {
       const span = make("span"); span.append(make("strong", "", String(number)), document.createTextNode(label)); $("stats").append(span);
     }
     $("stats").append(make("span", "stat-note", "Selected artwork · transparent previews"));

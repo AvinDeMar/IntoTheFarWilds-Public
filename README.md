@@ -6,7 +6,7 @@ An evolving visual identity, one material at a time.
 
 A curated collection of artwork for **Into the Far Wilds**, in development by **Crow Brain Games**. This showcase begins with resource and currency icons and can grow to include owner-selected concept art, environments, characters and screenshots.
 
-**326 published artworks** · 245 resource icons · 12 currency and portable-valuable icons · 57 ammunition icons · 12 equipment icons
+**346 published artworks** · 251 resource icons · 12 currency and portable-valuable icons · 57 ammunition icons · 12 equipment icons · 14 structure icons
 
 **[Browse the complete labeled gallery](docs/ARTWORK_CATALOG.md)** · **[Open the interactive showcase](https://avindemar.github.io/IntoTheFarWilds-Public/)**
 
@@ -27,7 +27,7 @@ Transparent previews, original family order, and larger images one click away.
 [Chopped Products](docs/ARTWORK_CATALOG.md#resources-31-chopper-products) · [Weaved Products](docs/ARTWORK_CATALOG.md#resources-32-weaved-products) · [Tanned &amp; Dried Products](docs/ARTWORK_CATALOG.md#resources-33-tanned-dried-products) · [Milled Products](docs/ARTWORK_CATALOG.md#resources-34-milled-products) · [Mixed Products](docs/ARTWORK_CATALOG.md#resources-35-mixer-products)
 [Heated Products](docs/ARTWORK_CATALOG.md#resources-36-kiln-furnace-products) · [Ammunition - Bow](docs/ARTWORK_CATALOG.md#ammunition-bow) · [Ammunition - Crossbow](docs/ARTWORK_CATALOG.md#ammunition-crossbow) · [Ammunition - Ballista](docs/ARTWORK_CATALOG.md#ammunition-ballista) · [Ammunition - Firearms (Small)](docs/ARTWORK_CATALOG.md#ammunition-pistol)
 [Ammunition - Firearms (Large)](docs/ARTWORK_CATALOG.md#ammunition-rifle) · [Ammunition - Gatling](docs/ARTWORK_CATALOG.md#ammunition-gatling) · [Ammunition - Small Artillery](docs/ARTWORK_CATALOG.md#ammunition-small-artillery) · [Ammunition - Medium Artillery](docs/ARTWORK_CATALOG.md#ammunition-medium-artillery) · [Ammunition - Large Artillery](docs/ARTWORK_CATALOG.md#ammunition-large-artillery)
-[Axes](docs/ARTWORK_CATALOG.md#equipment-axes) · [Picks](docs/ARTWORK_CATALOG.md#equipment-picks) · [Bows](docs/ARTWORK_CATALOG.md#equipment-bows) · [Hammers](docs/ARTWORK_CATALOG.md#equipment-hammers)
+[Axes](docs/ARTWORK_CATALOG.md#equipment-axes) · [Picks](docs/ARTWORK_CATALOG.md#equipment-picks) · [Bows](docs/ARTWORK_CATALOG.md#equipment-bows) · [Hammers](docs/ARTWORK_CATALOG.md#equipment-hammers) · [Structures - Buildings](docs/ARTWORK_CATALOG.md#structures-structures-buildings)
 
 ### Artwork rights
 
