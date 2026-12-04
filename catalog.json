@@ -30,7 +30,8 @@
     "2026-12-03.7",
     "2026-12-03.8",
     "2026-12-03.9",
-    "2026-12-04.1"
+    "2026-12-04.1",
+    "2026-12-04.2"
   ],
   "items": [
     {
@@ -7204,7 +7205,7 @@
     },
     {
       "id": "EQP_THROWING_AXE_TOMAHAWK",
-      "name": "Throwing axe (tomahawk)",
+      "name": "Throwing Axe",
       "display_name": "Throwing Axe",
       "kind": "icon",
       "category": "equipment",
@@ -9701,5 +9702,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-04.1"
+  "latest_release": "2026-12-04.2"
 }

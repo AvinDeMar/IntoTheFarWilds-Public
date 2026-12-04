@@ -1,0 +1,10 @@
+{
+  "release": "2026-12-04.2",
+  "date": "2026-12-04",
+  "operation": "rename-item-metadata",
+  "published_items": 354,
+  "changed_ids": [
+    "EQP_THROWING_AXE_TOMAHAWK"
+  ],
+  "selection": "Owner-requested Throwing Axe metadata correction. Existing artwork and ordering are preserved."
+}
