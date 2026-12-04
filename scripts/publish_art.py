@@ -283,7 +283,7 @@ def validate_selection_item(item):
         fail("Artwork kind must be icon or artwork")
     if "presentation" in item:
         validate_presentation(item["presentation"], item["kind"])
-    allowed = {"resources", "currencies", "ammunition", "equipment", "structures"} if item["kind"] == "icon" else {
+    allowed = {"resources", "currencies", "ammunition", "equipment", "structures", "vehicles"} if item["kind"] == "icon" else {
         "concepts", "characters", "creatures", "environments", "screenshots", "illustrations"}
     if item["category"] not in allowed or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", item["group_slug"]):
         fail("Unsupported category or unsafe public slug")
@@ -409,12 +409,14 @@ def render(catalog):
     ammo_count = sum(i["category"] == "ammunition" for i in catalog["items"])
     equipment_count = sum(i["category"] == "equipment" for i in catalog["items"])
     structure_count = sum(i["category"] == "structures" for i in catalog["items"])
+    vehicle_count = sum(i["category"] == "vehicles" for i in catalog["items"])
     ammo_summary = f" · {ammo_count} ammunition icons" if ammo_count else ""
     equipment_summary = f" · {equipment_count} equipment icons" if equipment_count else ""
     structure_summary = f" · {structure_count} structure icons" if structure_count else ""
+    vehicle_summary = f" · {vehicle_count} vehicle icons" if vehicle_count else ""
     nav = [f"[{md_label(items[0]['group'])}](#{anchor(items[0])})" for _, items in buckets]
     md = ["# Into the Far Wilds — artwork catalog", "",
-          f"**{len(catalog['items'])} published artworks** · {resource_count} resource icons · {currency_count} currency icons{ammo_summary}{equipment_summary}{structure_summary}", "",
+          f"**{len(catalog['items'])} published artworks** · {resource_count} resource icons · {currency_count} currency icons{ammo_summary}{equipment_summary}{structure_summary}{vehicle_summary}", "",
           "By Crow Brain Games. Select an image to open its larger public preview.", "",
           "[Project introduction](../README.md) · [Artwork rights](../LICENSE-ARTWORK.md)", "", "## Collections", ""]
     md.extend(" · ".join(nav[i:i + 5]) for i in range(0, len(nav), 5))
@@ -434,13 +436,13 @@ def render(catalog):
     write_changed(ROOT / "docs/ARTWORK_CATALOG.md", "\n".join(md).encode())
     count = len(catalog["items"])
     title = "Resource & Currency Artwork Collection" if all(i["kind"] == "icon" for i in catalog["items"]) else "Artwork & Media Collection"
-    if ammo_count or equipment_count or structure_count:
+    if ammo_count or equipment_count or structure_count or vehicle_count:
         title = "Item Icon Artwork Collection"
     featured = [items[0] for _, items in buckets[:6]]
     readme = ["# Into the Far Wilds", "", f"## {title}", "",
               "An evolving visual identity, one material at a time.", "",
               "A curated collection of artwork for **Into the Far Wilds**, in development by **Crow Brain Games**. This showcase begins with resource and currency icons and can grow to include owner-selected concept art, environments, characters and screenshots.", "",
-              f"**{count} published artworks** · {resource_count} resource icons · {currency_count} currency and portable-valuable icons{ammo_summary}{equipment_summary}{structure_summary}", "",
+              f"**{count} published artworks** · {resource_count} resource icons · {currency_count} currency and portable-valuable icons{ammo_summary}{equipment_summary}{structure_summary}{vehicle_summary}", "",
               "**[Browse the complete labeled gallery](docs/ARTWORK_CATALOG.md)** · **[Open the interactive showcase](https://avindemar.github.io/IntoTheFarWilds-Public/)**", "",
               "Transparent previews, original family order, and larger images one click away.", "",
               "| " + " | ".join(md_label(i["display_name"]) for i in featured) + " |",

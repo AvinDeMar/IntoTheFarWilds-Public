@@ -1,0 +1,11 @@
+{
+  "release": "2026-12-04.1",
+  "date": "2026-12-04",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "VEH_CANOE",
+    "VEH_DINGHY"
+  ],
+  "published_items": 354,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}

@@ -1,6 +1,6 @@
 # Into the Far Wilds — artwork catalog
 
-**352 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 15 equipment icons · 17 structure icons
+**354 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 15 equipment icons · 17 structure icons · 2 vehicle icons
 
 By Crow Brain Games. Select an image to open its larger public preview.
 
@@ -19,6 +19,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Repair - Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Ranged - Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
 [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
 [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Structure - Building / Wall](#structures-building-wall) · [Structure - Building / Foundation](#structures-building-foundation) · [Maritime Structures](#structures-maritime-structures)
+[Personal Craft](#vehicles-personal-craft)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -612,6 +613,16 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|
 | [![Boathouse](../art/icons/structures/maritime-structures/str_boathouse-thumbnail.png?v=1d3a340b3635)](../art/icons/structures/maritime-structures/str_boathouse-preview.png?v=da198abc25af) | [![Boatyard](../art/icons/structures/maritime-structures/str_boatyard-thumbnail.png?v=fea3d079326f)](../art/icons/structures/maritime-structures/str_boatyard-preview.png?v=257754f9365e) | [![Shipyard](../art/icons/structures/maritime-structures/str_shipyard-thumbnail.png?v=d1b741a506b8)](../art/icons/structures/maritime-structures/str_shipyard-preview.png?v=e34e1b7f117b) |
 | v002 | v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="vehicles-personal-craft"></a>
+## Personal Craft
+
+| Canoe | Dinghy |
+|---|---|
+| [![Canoe](../art/icons/vehicles/personal-craft/veh_canoe-thumbnail.png?v=4303d9afcf99)](../art/icons/vehicles/personal-craft/veh_canoe-preview.png?v=136d97d22067) | [![Dinghy](../art/icons/vehicles/personal-craft/veh_dinghy-thumbnail.png?v=175f0b1f494d)](../art/icons/vehicles/personal-craft/veh_dinghy-preview.png?v=52488d9228c1) |
+| v001 | v003 |
 
 [Back to collections](#collections)
 

@@ -29,7 +29,8 @@
     "2026-12-03.6",
     "2026-12-03.7",
     "2026-12-03.8",
-    "2026-12-03.9"
+    "2026-12-03.9",
+    "2026-12-04.1"
   ],
   "items": [
     {
@@ -9622,6 +9623,74 @@
         "height": 320,
         "sha256": "e34e1b7f117b377b352b8eefbf794fafbb8dce6a820d8c91611ed14a474fc9e0"
       }
+    },
+    {
+      "id": "VEH_CANOE",
+      "name": "Canoe",
+      "display_name": "Canoe",
+      "kind": "icon",
+      "category": "vehicles",
+      "group": "Personal Craft",
+      "group_slug": "personal-craft",
+      "group_order": 58,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          96,
+          185,
+          941,
+          861
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-04.1",
+      "thumbnail": {
+        "path": "art/icons/vehicles/personal-craft/veh_canoe-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4303d9afcf995ae5e5f86d5cdba6b459b81995263ccb363f4de38c77bfb51284"
+      },
+      "preview": {
+        "path": "art/icons/vehicles/personal-craft/veh_canoe-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "136d97d220670bd9bdb5868eeff9e9856ece04260947a4aaa4450290e2fe9206"
+      }
+    },
+    {
+      "id": "VEH_DINGHY",
+      "name": "Dinghy",
+      "display_name": "Dinghy",
+      "kind": "icon",
+      "category": "vehicles",
+      "group": "Personal Craft",
+      "group_slug": "personal-craft",
+      "group_order": 58,
+      "item_order": 2,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          81,
+          225,
+          826,
+          821
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-04.1",
+      "thumbnail": {
+        "path": "art/icons/vehicles/personal-craft/veh_dinghy-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "175f0b1f494d6ff1d26c70fd29d80171fa5d49267383b851075c37f4b7bb62d0"
+      },
+      "preview": {
+        "path": "art/icons/vehicles/personal-craft/veh_dinghy-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "52488d9228c1f39b311df04a00b5cbb29ba92efec016faf5107c66f91bbc4447"
+      }
     }
   ],
   "retired": [
@@ -9632,5 +9701,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.9"
+  "latest_release": "2026-12-04.1"
 }

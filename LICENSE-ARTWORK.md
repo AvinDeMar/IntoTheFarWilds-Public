@@ -24,4 +24,9 @@ Additional references under the [Fab Standard License](https://www.fab.com/eula)
 
 Alloy Axe and Metal Pick'n'Axe are 2D renders created for the game from [Atris axes](https://www.fab.com/listings/3905779c-7035-4a17-a28d-9d215336ea53) by Petr Luchko, used under the [Fab Standard License](https://www.fab.com/eula). The model and texture files remain available from the licensor.
 
+## Personal Craft icon credits
+
+- **Canoe** adapts the hull shape and paint from [Boat](https://www.fab.com/listings/26662671-9dde-44a4-be1d-777aed37a66b) by Kamilla Kraus under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project used a render of the model as a reference to create a painted inventory illustration with its own lighting, framing, and surface treatment. CC BY 4.0 permissions for the source material remain available.
+- **Dinghy** uses [Wooden Rowboat](https://www.fab.com/listings/59573310-9be8-459f-98cb-954a66e5ef2c) by Vadim3dd under the [Fab Standard License](https://www.fab.com/eula) as the model reference for the painted inventory image. The project adjusted the oar angle and painted finish. The gallery contains the 2D previews.
+
 The separate [code license](LICENSE-CODE.md) applies only to the publishing and gallery implementation. It does **not** license the artwork, its derivatives, the artwork catalog as a collection, or game/studio branding.

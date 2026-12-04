@@ -6,7 +6,7 @@ An evolving visual identity, one material at a time.
 
 A curated collection of artwork for **Into the Far Wilds**, in development by **Crow Brain Games**. This showcase begins with resource and currency icons and can grow to include owner-selected concept art, environments, characters and screenshots.
 
-**352 published artworks** · 251 resource icons · 12 currency and portable-valuable icons · 57 ammunition icons · 15 equipment icons · 17 structure icons
+**354 published artworks** · 251 resource icons · 12 currency and portable-valuable icons · 57 ammunition icons · 15 equipment icons · 17 structure icons · 2 vehicle icons
 
 **[Browse the complete labeled gallery](docs/ARTWORK_CATALOG.md)** · **[Open the interactive showcase](https://avindemar.github.io/IntoTheFarWilds-Public/)**
 
@@ -29,6 +29,7 @@ Transparent previews, original family order, and larger images one click away.
 [Repair - Hammers](docs/ARTWORK_CATALOG.md#equipment-hammers) · [Melee / Ranged](docs/ARTWORK_CATALOG.md#equipment-melee-ranged) · [Ranged - Bows](docs/ARTWORK_CATALOG.md#equipment-bows) · [Ammunition - Bow](docs/ARTWORK_CATALOG.md#ammunition-bow) · [Ammunition - Crossbow](docs/ARTWORK_CATALOG.md#ammunition-crossbow)
 [Ammunition - Ballista](docs/ARTWORK_CATALOG.md#ammunition-ballista) · [Ammunition - Firearms (Small)](docs/ARTWORK_CATALOG.md#ammunition-pistol) · [Ammunition - Firearms (Large)](docs/ARTWORK_CATALOG.md#ammunition-rifle) · [Ammunition - Gatling](docs/ARTWORK_CATALOG.md#ammunition-gatling) · [Ammunition - Small Artillery](docs/ARTWORK_CATALOG.md#ammunition-small-artillery)
 [Ammunition - Medium Artillery](docs/ARTWORK_CATALOG.md#ammunition-medium-artillery) · [Ammunition - Large Artillery](docs/ARTWORK_CATALOG.md#ammunition-large-artillery) · [Structure - Building / Wall](docs/ARTWORK_CATALOG.md#structures-building-wall) · [Structure - Building / Foundation](docs/ARTWORK_CATALOG.md#structures-building-foundation) · [Maritime Structures](docs/ARTWORK_CATALOG.md#structures-maritime-structures)
+[Personal Craft](docs/ARTWORK_CATALOG.md#vehicles-personal-craft)
 
 ### Artwork rights
 

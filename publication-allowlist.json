@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.9",
+  "release": "2026-12-04.1",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "path": "LICENSE-ARTWORK.md",
-      "sha256": "f8d8c2e25b576078f36f2968ee8d882beb08fa5d08cb2e70051133f3f2a4f187"
+      "sha256": "712fb43ee028ae676280828269ffc3766590f57b86420c107fdceac1dfde338b"
     },
     {
       "path": "LICENSE-CODE.md",
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "a0fff2bd35caad97836940dbd6c4b140aa4aaae7200b09749c82927c61624ef9"
+      "sha256": "163648db5b9a78d8df6cbd379ecea7be0d96c16c4196e02068c8aa73b92cc159"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -2848,20 +2848,36 @@
       "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
     },
     {
+      "path": "art/icons/vehicles/personal-craft/veh_canoe-preview.png",
+      "sha256": "136d97d220670bd9bdb5868eeff9e9856ece04260947a4aaa4450290e2fe9206"
+    },
+    {
+      "path": "art/icons/vehicles/personal-craft/veh_canoe-thumbnail.png",
+      "sha256": "4303d9afcf995ae5e5f86d5cdba6b459b81995263ccb363f4de38c77bfb51284"
+    },
+    {
+      "path": "art/icons/vehicles/personal-craft/veh_dinghy-preview.png",
+      "sha256": "52488d9228c1f39b311df04a00b5cbb29ba92efec016faf5107c66f91bbc4447"
+    },
+    {
+      "path": "art/icons/vehicles/personal-craft/veh_dinghy-thumbnail.png",
+      "sha256": "175f0b1f494d6ff1d26c70fd29d80171fa5d49267383b851075c37f4b7bb62d0"
+    },
+    {
       "path": "catalog.json",
-      "sha256": "f0f098d1d9811c07c01e2ec78d63f9e6e6768aea7fca658c5dd34235d3805faa"
+      "sha256": "ec91fc6a5fbf016a16db9933785ab45eeaef03e18c76bb5f7bcce270845b731d"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "58cc5bfb451c460adc7bcca1507743347a171f4b412acd320e368e292c8003fe"
+      "sha256": "498b46ade3fdd2f7fe2301e8251052f66e5fa2d82614628e79d9522d9c00b26a"
     },
     {
       "path": "docs/PUBLISHING.md",
-      "sha256": "02e98475049995a4467db169d58afa541990d7263d95d271835a051009e09650"
+      "sha256": "5785a0575abcd2798b44e81e1500dc6cf6844cecbad362e28a3ecb18f9b336ad"
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "a99d828daff90d7c0513f5cbc403d7db3e55045a693ae7b06335b622ad111f1e"
+      "sha256": "932bb072a5c8af9d5467970a555e49c97898ec32b40b1e5cda39c313b169188a"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2972,12 +2988,16 @@
       "sha256": "b4e204c8f6c085ec19a60c3818367ec14019e217df63df930a6ea0c5b654caca"
     },
     {
+      "path": "releases/2026-12-04.1.json",
+      "sha256": "6707a92c313c599c38ed41b91b775ebc688d914e47990cf607ee465503c3eb48"
+    },
+    {
       "path": "requirements.txt",
       "sha256": "d0524439f7a0da67c1283d44683e00fcc795a0657e726f22087cfcbe198f7c89"
     },
     {
       "path": "scripts/publish_art.py",
-      "sha256": "33199e62e139460969ad4f0efd5b6af8e369af7ba05e38f07f1c0632147357cf"
+      "sha256": "86dbda2f337309e3fcf3e57e03523b2c9d079db527983f9a59cad665edf1d377"
     },
     {
       "path": "scripts/test_publishing.py",
@@ -2985,11 +3005,11 @@
     },
     {
       "path": "site/app.js",
-      "sha256": "badaee54e856f25558d604c19e954e5bd5ca3cbabb86e802b686a93e3dd2f08f"
+      "sha256": "ebeae3ebf697ab8c9d0b896d0ee7d813164f2b25969a2a0259bc210d3e36fedf"
     },
     {
       "path": "site/index.html",
-      "sha256": "ef6cad80116f780beb4f541ea501782d45fd9915c4cb54e91744a0785029c8cc"
+      "sha256": "504ef83b916bc2fdf9fa15140cb11e2a71d106d9573f555f37d081545ddaccb0"
     },
     {
       "path": "site/styles.css",
