@@ -22,4 +22,6 @@ The listed sources informed the equipment illustrations through selected model s
 
 Additional references under the [Fab Standard License](https://www.fab.com/eula) include Basic Pickaxe by REAL DEDICATED, PACK Medieval-Hammer by ogussstavo, and Dirty Metal, Hand Tools Pack, Old Pickaxe, and Worn Wooden Beam by Quixel Megascans.
 
+Alloy Axe and Metal Pick'n'Axe are 2D renders created for the game from [Atris axes](https://www.fab.com/listings/3905779c-7035-4a17-a28d-9d215336ea53) by Petr Luchko, used under the [Fab Standard License](https://www.fab.com/eula). The model and texture files remain available from the licensor.
+
 The separate [code license](LICENSE-CODE.md) applies only to the publishing and gallery implementation. It does **not** license the artwork, its derivatives, the artwork catalog as a collection, or game/studio branding.

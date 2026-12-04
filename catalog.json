@@ -28,7 +28,8 @@
     "2026-12-03.5",
     "2026-12-03.6",
     "2026-12-03.7",
-    "2026-12-03.8"
+    "2026-12-03.8",
+    "2026-12-03.9"
   ],
   "items": [
     {
@@ -6892,6 +6893,40 @@
       }
     },
     {
+      "id": "EQP_ALLOY_AXE",
+      "name": "Alloy Axe",
+      "display_name": "Alloy Axe",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Harvesting - Axes",
+      "group_slug": "axes",
+      "group_order": 39,
+      "item_order": 2,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          -3,
+          100,
+          1027,
+          924
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.9",
+      "thumbnail": {
+        "path": "art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d67c0816d5b19811bd59d5403a32decb612fc2bb0afc6e1bd97f75f686c3b040"
+      },
+      "preview": {
+        "path": "art/icons/equipment/axes/eqp_alloy_axe-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ca849178d74a20fc38093acfb90622dade25979727f8d773ab2bf94e42ea5f02"
+      }
+    },
+    {
       "id": "EQP_STONE_PICK",
       "name": "Stone Pick",
       "display_name": "Stone Pick",
@@ -6994,6 +7029,40 @@
         "width": 400,
         "height": 320,
         "sha256": "644e51845cc45170b7bb26df23af5c10538a9f9cc7e854a9f87eebdd75ef276b"
+      }
+    },
+    {
+      "id": "EQP_METAL_PICKNAXE",
+      "name": "Metal Pick'n'Axe",
+      "display_name": "Metal Pick'n'Axe",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Harvesting - Picks",
+      "group_slug": "picks",
+      "group_order": 40,
+      "item_order": 3,
+      "version": "v004",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          -3,
+          100,
+          1027,
+          924
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.9",
+      "thumbnail": {
+        "path": "art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b232004fd8bcf234d47672a722c2c97ae9ffab6f8d54ee8e9f66342c64dc0dd2"
+      },
+      "preview": {
+        "path": "art/icons/equipment/picks/eqp_metal_picknaxe-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "bba73a42f3ae15be620ec170cd64a5ee2dda3d4b956ccc340bc6492f3d03ab59"
       }
     },
     {
@@ -9563,5 +9632,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.8"
+  "latest_release": "2026-12-03.9"
 }

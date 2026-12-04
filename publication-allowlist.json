@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.8",
+  "release": "2026-12-03.9",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "path": "LICENSE-ARTWORK.md",
-      "sha256": "77085e0b7e9017292db2528e88c3a910659a92cfd0a626b78ed87dd5c56930d4"
+      "sha256": "f8d8c2e25b576078f36f2968ee8d882beb08fa5d08cb2e70051133f3f2a4f187"
     },
     {
       "path": "LICENSE-CODE.md",
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "3c3731e249cb84a38548cd48a623813c9a418bdc37b29ec309194caa48ef8df5"
+      "sha256": "a0fff2bd35caad97836940dbd6c4b140aa4aaae7200b09749c82927c61624ef9"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -584,6 +584,14 @@
       "sha256": "1d9f15bacaff3ea159b17456887b54a54f1048a7ddc3d7fb3e94fb7a857efc72"
     },
     {
+      "path": "art/icons/equipment/axes/eqp_alloy_axe-preview.png",
+      "sha256": "ca849178d74a20fc38093acfb90622dade25979727f8d773ab2bf94e42ea5f02"
+    },
+    {
+      "path": "art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png",
+      "sha256": "d67c0816d5b19811bd59d5403a32decb612fc2bb0afc6e1bd97f75f686c3b040"
+    },
+    {
       "path": "art/icons/equipment/axes/eqp_metal_axe-preview.png",
       "sha256": "5c04ac08c558351bee00e930b07399b6cfd926d7eebbe315c25e52f89f70c868"
     },
@@ -670,6 +678,14 @@
     {
       "path": "art/icons/equipment/picks/eqp_metal_pick-thumbnail.png",
       "sha256": "f9b339dd1b3f7661e170ea20b366315049c28f6449f5e6acc1a67ab94211b2f4"
+    },
+    {
+      "path": "art/icons/equipment/picks/eqp_metal_picknaxe-preview.png",
+      "sha256": "bba73a42f3ae15be620ec170cd64a5ee2dda3d4b956ccc340bc6492f3d03ab59"
+    },
+    {
+      "path": "art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png",
+      "sha256": "b232004fd8bcf234d47672a722c2c97ae9ffab6f8d54ee8e9f66342c64dc0dd2"
     },
     {
       "path": "art/icons/equipment/picks/eqp_stone_pick-preview.png",
@@ -2833,11 +2849,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "4398817f12ae839e8ad06007eef83d9189cf6b0557f1dacc9bf998c56129e001"
+      "sha256": "f0f098d1d9811c07c01e2ec78d63f9e6e6768aea7fca658c5dd34235d3805faa"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "b68c12a96f1d8f6c58b570a9b3789ea922630b39a7490a9b5e5ea9301928e09f"
+      "sha256": "58cc5bfb451c460adc7bcca1507743347a171f4b412acd320e368e292c8003fe"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2845,7 +2861,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "e4065f82e3b4ae784dc3c4e0c2abf3d0ffe5e1b31cd782ae0f63bceba476d181"
+      "sha256": "a99d828daff90d7c0513f5cbc403d7db3e55045a693ae7b06335b622ad111f1e"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2950,6 +2966,10 @@
     {
       "path": "releases/2026-12-03.8.json",
       "sha256": "127a35d973cf36b1ae978dcc2ab76cf92a38508a3eb00336b6a0e0f016f2ee19"
+    },
+    {
+      "path": "releases/2026-12-03.9.json",
+      "sha256": "b4e204c8f6c085ec19a60c3818367ec14019e217df63df930a6ea0c5b654caca"
     },
     {
       "path": "requirements.txt",

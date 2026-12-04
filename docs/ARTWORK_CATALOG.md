@@ -1,6 +1,6 @@
 # Into the Far Wilds — artwork catalog
 
-**350 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 13 equipment icons · 17 structure icons
+**352 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 15 equipment icons · 17 structure icons
 
 By Crow Brain Games. Select an image to open its larger public preview.
 
@@ -423,20 +423,20 @@ By Crow Brain Games. Select an image to open its larger public preview.
 <a id="equipment-axes"></a>
 ## Harvesting - Axes
 
-| Stone Axe | Metal Axe |
-|---|---|
-| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=6b28277d2316)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=4870a5db560f) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=55637a3d4687)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=5c04ac08c558) |
-| v001 | v001 |
+| Stone Axe | Metal Axe | Alloy Axe |
+|---|---|---|
+| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=6b28277d2316)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=4870a5db560f) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=55637a3d4687)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=5c04ac08c558) | [![Alloy Axe](../art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png?v=d67c0816d5b1)](../art/icons/equipment/axes/eqp_alloy_axe-preview.png?v=ca849178d74a) |
+| v001 | v001 | v003 |
 
 [Back to collections](#collections)
 
 <a id="equipment-picks"></a>
 ## Harvesting - Picks
 
-| Stone Pick | Metal Pick | Alloy Pick |
-|---|---|---|
-| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) |
-| v001 | v001 | v001 |
+| Stone Pick | Metal Pick | Alloy Pick | Metal Pick&#x27;n&#x27;Axe |
+|---|---|---|---|
+| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) | [![Metal Pick&#x27;n&#x27;Axe](../art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png?v=b232004fd8bc)](../art/icons/equipment/picks/eqp_metal_picknaxe-preview.png?v=bba73a42f3ae) |
+| v001 | v001 | v001 | v004 |
 
 [Back to collections](#collections)
 
