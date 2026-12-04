@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.7",
+  "release": "2026-12-03.8",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -2353,11 +2353,11 @@
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_bricks-preview.png",
-      "sha256": "6b021a0153e8817a118e24d5cf1c1745225ee5c377248f518e1a1f86f27c1976"
+      "sha256": "46dad8a067ea171858d064bb9a524af20a16b1aa7f896ddf9f04860c7b2c5a7f"
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_bricks-thumbnail.png",
-      "sha256": "8d397458f36fb9cc3e1bf39d461619a4d7167434227e66b486ddf042e11e1337"
+      "sha256": "f81e48c7ca583f8d74940b94f9669d91cb67d9e5b2c65fab3db2205c1fea3d99"
     },
     {
       "path": "art/icons/resources/31-crafted-utility/res_canvas-preview.png",
@@ -2633,19 +2633,19 @@
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_ashen_brick-preview.png",
-      "sha256": "bf6dcad5de1b7e063852b7aea24a9baed9c60e675b684199d306a20b4c91bfc4"
+      "sha256": "3bb0a325e6b2e44db7746d85e162366f4df0bf9e78658de5ffca66db5fb715b3"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_ashen_brick-thumbnail.png",
-      "sha256": "6f5dd7a6a0c83bfa5868dc88e8a23b598370aedb0f4ef64a07c5d1bc358f6177"
+      "sha256": "a9ef7bb03fbc999e4a05f6cc448310e39fe8d390a446163ddc213e56cf6a223b"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_blue_brick-preview.png",
-      "sha256": "1434404a5d6104faaa04fb772de2e5fa1e9a1dec0aa2b1fe80b150ad91d51e86"
+      "sha256": "aa2c0edce365684c5561d81568c4666f445caf6b8d00344b92c67fa88bc6a16b"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_blue_brick-thumbnail.png",
-      "sha256": "d27a2978cb3c992250326e1b0a342eea230e605552ce4a2216a07434e7326607"
+      "sha256": "9e90669854abf7cc8ff575e7515c48feed45f3219ab3678f06806c7a1af208d2"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_clay_jug-preview.png",
@@ -2665,35 +2665,35 @@
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-preview.png",
-      "sha256": "a700c46e62bf4c6dbebdb55aeaffc0c6101696d9d1b4e2496b0a60b1c822b106"
+      "sha256": "9a186fe8e6cdd696b246fc577d9acf829c85dd3f54eb89f2ce8c782e11df4306"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-thumbnail.png",
-      "sha256": "13a14dd0ddd048a40f5524cbe8f46b162a003a73a0fa97c16bd5e01d62b6b976"
+      "sha256": "b0e0d54647a85bc0896e200335a8daef86c7bfa95402972ab332b8d6fd583652"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_red_brick-preview.png",
-      "sha256": "2984c58428fd5fb0f83533ff09d59cb606514778e4e9c32dba980361b14315ad"
+      "sha256": "8a3636e0486ed34d1eea6207e9cfe026ff6c9c4ed1811f18e183b33a1bbb01b5"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_red_brick-thumbnail.png",
-      "sha256": "19ffb44cb424764c7304a7aa661c52db7d78c14ff6a51a2e60f8de8699bf8dac"
+      "sha256": "c70752ba3e7c543318398f4d53ff8be4f7933379ac2acc9d0837555ad87e702f"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_sand_brick-preview.png",
-      "sha256": "212aad15b97299181b6eff4b4937d462252cae0d89612ed857436089e5584269"
+      "sha256": "f9ad6d307731b14231c9d32500408ebcbfaef8ef5fef9db318dae09c9cc2f13d"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_sand_brick-thumbnail.png",
-      "sha256": "3de79f62ab1d1d05dede3132d9f9d6c1a16324ac593061ec117925bc8706303a"
+      "sha256": "9440158c86f1cd40064c4d2ef4926973c18de32c987806b4beab473c1883f54f"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_white_brick-preview.png",
-      "sha256": "a9e0faa9609d8e240d654f84ba8cdddd53e9f1d7578d7b6c6721d6b2cc2f7d94"
+      "sha256": "b9d77732d654a9279769e838e19675949c1e59e18b62f2b4063a024dbf266b73"
     },
     {
       "path": "art/icons/resources/36-kiln-furnace-products/res_white_brick-thumbnail.png",
-      "sha256": "dea73349dd29207a33b91568f21f72df2206530e0dc5330e18853ede4d7a2d5e"
+      "sha256": "dc1f50161b9a16565367146e9df34c4eea220fa9dab6437a314e74349273c2db"
     },
     {
       "path": "art/icons/structures/maritime-structures/str_boathouse-preview.png",
@@ -2833,11 +2833,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "8fa5e97a10b17c0507a854c3a1ae02a85516a60dd7c7d9739809361b9adf6c06"
+      "sha256": "4398817f12ae839e8ad06007eef83d9189cf6b0557f1dacc9bf998c56129e001"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "9633d8e4056e0b2bdb02baa41e4c6e7abb7901c04a9968fd162b554f8a1fbe9d"
+      "sha256": "b68c12a96f1d8f6c58b570a9b3789ea922630b39a7490a9b5e5ea9301928e09f"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2845,7 +2845,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "d31546ff22217b19e15a2a49637855cc2616fe1ae712e78f9f4d401716950ffa"
+      "sha256": "e4065f82e3b4ae784dc3c4e0c2abf3d0ffe5e1b31cd782ae0f63bceba476d181"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2946,6 +2946,10 @@
     {
       "path": "releases/2026-12-03.7.json",
       "sha256": "12bf2f614bc539f684553eecf8859e7c201ea2774cde9c8aa811102425ac29b5"
+    },
+    {
+      "path": "releases/2026-12-03.8.json",
+      "sha256": "127a35d973cf36b1ae978dcc2ab76cf92a38508a3eb00336b6a0e0f016f2ee19"
     },
     {
       "path": "requirements.txt",

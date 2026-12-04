@@ -1,0 +1,16 @@
+{
+  "release": "2026-12-03.8",
+  "date": "2026-12-03",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "RES_BRICKS",
+    "RES_WHITE_BRICK",
+    "RES_GREEN_GLAZE_BRICK",
+    "RES_SAND_BRICK",
+    "RES_BLUE_BRICK",
+    "RES_RED_BRICK",
+    "RES_ASHEN_BRICK"
+  ],
+  "published_items": 350,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}
