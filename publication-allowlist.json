@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-04.3",
+  "release": "2026-12-04.4",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -609,11 +609,11 @@
     },
     {
       "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png",
-      "sha256": "e4bad7bae794c9b1a984122ab2dd0c0865858cf43b61bb63ec98153fc70435ed"
+      "sha256": "d44c22c64d150e843c3aff80d312b3043e9f71d70599dbc05a1eb8186c2fceac"
     },
     {
       "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png",
-      "sha256": "d53c2b5818a1764bcf54af1d214494f853867e7237004dfceb00e5e3e1099bb9"
+      "sha256": "a36a9e5f8650f788e13e418f4224002324fcc48966e0751d278cdce59e9ad5ac"
     },
     {
       "path": "art/icons/equipment/bows/eqp_long_bow-preview.png",
@@ -2865,11 +2865,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "c296fa219a5875ec8e8a079a4bb81ae6d35e61d482e705500f0ad0e3a07c3677"
+      "sha256": "7b3395042d6e9da606c64756fb9872f81e4407a3545e6561f2a227e61cd4ff1b"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "518dd7fb10ba6fbdbe7573faae96f968eb5e4c0c37e038266bdd33fb339204cc"
+      "sha256": "214ac805f0db9844a9be09afcb4cc017e80e354febc3f5950762bc6446055402"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2877,7 +2877,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "3a147adf80a54b9ea528706402486647f5e41ee841f18d855583397ceb019842"
+      "sha256": "e4d251a8774623a9d26826d64213d366ecd3fd85de39deef86eca703de2cf117"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2998,6 +2998,10 @@
     {
       "path": "releases/2026-12-04.3.json",
       "sha256": "6340fee90b0418f02e802516d0dd14938b5e00057af183df270b5d54ca6a6543"
+    },
+    {
+      "path": "releases/2026-12-04.4.json",
+      "sha256": "3bc6594c70c3e3899db2acd4409bf1e1233fc0cdd6a03445bcd5559d83785612"
     },
     {
       "path": "requirements.txt",

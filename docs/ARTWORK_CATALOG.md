@@ -456,7 +456,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Simple Spear | Throwing Axe |
 |---|---|
-| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=39d606f68183)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=ea5d973608f7) | [![Throwing Axe](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=d53c2b5818a1)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=e4bad7bae794) |
+| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=39d606f68183)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=ea5d973608f7) | [![Throwing Axe](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=a36a9e5f8650)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=d44c22c64d15) |
 | v002 | v001 |
 
 [Back to collections](#collections)

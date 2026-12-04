@@ -32,7 +32,8 @@
     "2026-12-03.9",
     "2026-12-04.1",
     "2026-12-04.2",
-    "2026-12-04.3"
+    "2026-12-04.3",
+    "2026-12-04.4"
   ],
   "items": [
     {
@@ -7231,20 +7232,21 @@
           1096,
           950
         ],
-        "resampling": "float-lanczos"
+        "resampling": "float-lanczos",
+        "mirror_x": true
       },
-      "publication_version": "2026-12-04.3",
+      "publication_version": "2026-12-04.4",
       "thumbnail": {
         "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "d53c2b5818a1764bcf54af1d214494f853867e7237004dfceb00e5e3e1099bb9"
+        "sha256": "a36a9e5f8650f788e13e418f4224002324fcc48966e0751d278cdce59e9ad5ac"
       },
       "preview": {
         "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "e4bad7bae794c9b1a984122ab2dd0c0865858cf43b61bb63ec98153fc70435ed"
+        "sha256": "d44c22c64d150e843c3aff80d312b3043e9f71d70599dbc05a1eb8186c2fceac"
       }
     },
     {
@@ -9712,5 +9714,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-04.3"
+  "latest_release": "2026-12-04.4"
 }
