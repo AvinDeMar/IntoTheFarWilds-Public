@@ -15,8 +15,8 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Fertilizer](#resources-21-fertilizer) · [Shards](#resources-22-shards) · [Fabric](#resources-23-fabric) · [Leather](#resources-24-leather) · [Glass](#resources-25-glass)
 [Alloy](#resources-26-alloy) · [Soil Additives](#resources-27-soil-additives) · [Royal Currency](#currencies-01-royal) · [Lawless / Pirate Currency](#currencies-02-lawless) · [Faction-Neutral Currency and Valuables](#currencies-03-neutral)
 [Chopped Products](#resources-31-chopper-products) · [Weaved Products](#resources-32-weaved-products) · [Tanned &amp; Dried Products](#resources-33-tanned-dried-products) · [Milled Products](#resources-34-milled-products) · [Mixed Products](#resources-35-mixer-products)
-[Heated Products - Metal](#resources-heated-products-metal) · [Heated Products - Clay / Masonry](#resources-heated-products-clay-masonry) · [Heated Products - Glass / Crystal](#resources-heated-products-glass-crystal) · [Axes](#equipment-axes) · [Picks](#equipment-picks)
-[Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
+[Heated Products - Metal](#resources-heated-products-metal) · [Heated Products - Clay / Masonry](#resources-heated-products-clay-masonry) · [Heated Products - Glass / Crystal](#resources-heated-products-glass-crystal) · [Harvesting - Axes](#equipment-axes) · [Harvesting - Picks](#equipment-picks)
+[Repair - Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Ranged - Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
 [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
 [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Structure - Building / Wall](#structures-building-wall) · [Structure - Building / Foundation](#structures-building-foundation) · [Maritime Structures](#structures-maritime-structures)
 
@@ -421,7 +421,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Back to collections](#collections)
 
 <a id="equipment-axes"></a>
-## Axes
+## Harvesting - Axes
 
 | Stone Axe | Metal Axe |
 |---|---|
@@ -431,7 +431,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Back to collections](#collections)
 
 <a id="equipment-picks"></a>
-## Picks
+## Harvesting - Picks
 
 | Stone Pick | Metal Pick | Alloy Pick |
 |---|---|---|
@@ -441,7 +441,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Back to collections](#collections)
 
 <a id="equipment-hammers"></a>
-## Hammers
+## Repair - Hammers
 
 | Hand Hammer | Carpenter&#x27;s Hammer | Blacksmith&#x27;s Hammer |
 |---|---|---|
@@ -461,7 +461,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Back to collections](#collections)
 
 <a id="equipment-bows"></a>
-## Bows
+## Ranged - Bows
 
 | Simple Bow | Recurve Bow | Long Bow |
 |---|---|---|

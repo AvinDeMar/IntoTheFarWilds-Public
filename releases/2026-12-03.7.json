@@ -1,0 +1,31 @@
+{
+  "release": "2026-12-03.7",
+  "date": "2026-12-03",
+  "operation": "rename-groups",
+  "published_items": 350,
+  "changed_ids": [
+    "EQP_STONE_AXE",
+    "EQP_METAL_AXE",
+    "EQP_STONE_PICK",
+    "EQP_METAL_PICK",
+    "EQP_ALLOY_PICK",
+    "EQP_HAND_HAMMER",
+    "EQP_CARPENTERS_HAMMER",
+    "EQP_BLACKSMITHS_HAMMER",
+    "EQP_SIMPLE_BOW",
+    "EQP_RECURVE_BOW",
+    "EQP_LONG_BOW"
+  ],
+  "equipment_groups": [
+    "Harvesting - Axes",
+    "Harvesting - Picks",
+    "Repair - Hammers",
+    "Melee / Ranged",
+    "Ranged - Bows"
+  ],
+  "future_equipment_group": {
+    "name": "Ranged - Firearms",
+    "placement": "After Ranged - Bows and before Ammunition"
+  },
+  "selection": "Owner-authorized public labels. Existing image bytes, item ordering and URLs are preserved."
+}
