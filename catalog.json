@@ -24,7 +24,8 @@
     "2026-12-03.1",
     "2026-12-03.2",
     "2026-12-03.3",
-    "2026-12-03.4"
+    "2026-12-03.4",
+    "2026-12-03.5"
   ],
   "items": [
     {
@@ -6307,14 +6308,39 @@
       }
     },
     {
+      "id": "RES_CHAIN",
+      "name": "Chain",
+      "display_name": "Chain",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products - Metal",
+      "group_slug": "heated-products-metal",
+      "group_order": 36,
+      "item_order": 1,
+      "version": "v001",
+      "publication_version": "2026-12-03.2",
+      "thumbnail": {
+        "path": "art/icons/resources/31-crafted-utility/res_chain-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "88cc9d8d69f545e64758a7a98055de8de26eb55b6c263c7cdb838d64ebb0b6ba"
+      },
+      "preview": {
+        "path": "art/icons/resources/31-crafted-utility/res_chain-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "247378d72c32d3c301994ccbd87562aea25d5c116b43eab69da84b5619970877"
+      }
+    },
+    {
       "id": "RES_CERAMIC_VESSEL",
       "name": "Ceramic Vessel",
       "display_name": "Ceramic Vessel",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
       "item_order": 1,
       "version": "v001",
       "publication_version": "2026-10-17.1",
@@ -6337,9 +6363,9 @@
       "display_name": "Mug",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
       "item_order": 2,
       "version": "v001",
       "publication_version": "2026-10-17.1",
@@ -6362,9 +6388,9 @@
       "display_name": "Clay Jar",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
       "item_order": 3,
       "version": "v001",
       "publication_version": "2026-10-17.1",
@@ -6387,9 +6413,9 @@
       "display_name": "Clay Jug",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
       "item_order": 4,
       "version": "v001",
       "publication_version": "2026-10-17.4",
@@ -6407,90 +6433,15 @@
       }
     },
     {
-      "id": "AMM_EMPTY_VIAL",
-      "name": "Empty Vial",
-      "display_name": "Empty Vial",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 5,
-      "version": "v002",
-      "publication_version": "2026-10-17.1",
-      "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/amm_empty_vial-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "6130a526c0f32ce7a7d09d1e6db6c5ecb39ff65b19cdf8eaa7856f2ea9ef7dd3"
-      },
-      "preview": {
-        "path": "art/icons/resources/31-crafted-utility/amm_empty_vial-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "a09cf2ddbeb090644b90ed1d24755dea9cb151b115e984814312a86b00817087"
-      }
-    },
-    {
-      "id": "RES_GLASS_BOTTLE",
-      "name": "Glass Bottle",
-      "display_name": "Glass Bottle",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 6,
-      "version": "v001",
-      "publication_version": "2026-10-17.4",
-      "thumbnail": {
-        "path": "art/icons/resources/36-kiln-furnace-products/res_glass_bottle-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "f955ac4d85597c3e1f1864da9a1638090eacb9259f3a14a1e9d3e19878c392ee"
-      },
-      "preview": {
-        "path": "art/icons/resources/36-kiln-furnace-products/res_glass_bottle-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "f9ab3ce3846077cb412e89e0dbb52b7cb2ddbaeb08703ce76897410ff24ba625"
-      }
-    },
-    {
-      "id": "RES_GLASS_JARS",
-      "name": "Glass Jar",
-      "display_name": "Glass Jar",
-      "kind": "icon",
-      "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 7,
-      "version": "v002",
-      "publication_version": "2026-10-17.1",
-      "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/res_glass_jars-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "e0a40d183df00e7c9d46ba912ddfd1c8a1bf4923f64aec941dd7702134a5e688"
-      },
-      "preview": {
-        "path": "art/icons/resources/31-crafted-utility/res_glass_jars-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "ab824dedc7feb9894ab7391ac0da9a4f79c3961fed244d7f47766d7f2291b1f2"
-      }
-    },
-    {
       "id": "RES_SHELL_LIME",
       "name": "Shell Lime",
       "display_name": "Shell Lime",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 8,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 5,
       "version": "v002",
       "publication_version": "2026-10-17.1",
       "thumbnail": {
@@ -6512,10 +6463,10 @@
       "display_name": "Bricks",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 9,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 6,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6546,10 +6497,10 @@
       "display_name": "White Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 10,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 7,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6580,10 +6531,10 @@
       "display_name": "Green Glaze Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 11,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 8,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6614,10 +6565,10 @@
       "display_name": "Sand Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 12,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 9,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6648,10 +6599,10 @@
       "display_name": "Blue Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 13,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 10,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6682,10 +6633,10 @@
       "display_name": "Red Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 14,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 11,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6716,10 +6667,10 @@
       "display_name": "Ashen Brick",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 15,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 12,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -6750,10 +6701,10 @@
       "display_name": "Quicklime",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 16,
+      "group": "Heated Products - Clay / Masonry",
+      "group_slug": "heated-products-clay-masonry",
+      "group_order": 37,
+      "item_order": 13,
       "version": "v003",
       "publication_version": "2026-12-03.2",
       "thumbnail": {
@@ -6770,28 +6721,78 @@
       }
     },
     {
-      "id": "RES_CHAIN",
-      "name": "Chain",
-      "display_name": "Chain",
+      "id": "AMM_EMPTY_VIAL",
+      "name": "Empty Vial",
+      "display_name": "Empty Vial",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 17,
-      "version": "v001",
-      "publication_version": "2026-12-03.2",
+      "group": "Heated Products - Glass / Crystal",
+      "group_slug": "heated-products-glass-crystal",
+      "group_order": 38,
+      "item_order": 1,
+      "version": "v002",
+      "publication_version": "2026-10-17.1",
       "thumbnail": {
-        "path": "art/icons/resources/31-crafted-utility/res_chain-thumbnail.png",
+        "path": "art/icons/resources/31-crafted-utility/amm_empty_vial-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "88cc9d8d69f545e64758a7a98055de8de26eb55b6c263c7cdb838d64ebb0b6ba"
+        "sha256": "6130a526c0f32ce7a7d09d1e6db6c5ecb39ff65b19cdf8eaa7856f2ea9ef7dd3"
       },
       "preview": {
-        "path": "art/icons/resources/31-crafted-utility/res_chain-preview.png",
+        "path": "art/icons/resources/31-crafted-utility/amm_empty_vial-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "247378d72c32d3c301994ccbd87562aea25d5c116b43eab69da84b5619970877"
+        "sha256": "a09cf2ddbeb090644b90ed1d24755dea9cb151b115e984814312a86b00817087"
+      }
+    },
+    {
+      "id": "RES_GLASS_BOTTLE",
+      "name": "Glass Bottle",
+      "display_name": "Glass Bottle",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products - Glass / Crystal",
+      "group_slug": "heated-products-glass-crystal",
+      "group_order": 38,
+      "item_order": 2,
+      "version": "v001",
+      "publication_version": "2026-10-17.4",
+      "thumbnail": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_glass_bottle-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f955ac4d85597c3e1f1864da9a1638090eacb9259f3a14a1e9d3e19878c392ee"
+      },
+      "preview": {
+        "path": "art/icons/resources/36-kiln-furnace-products/res_glass_bottle-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "f9ab3ce3846077cb412e89e0dbb52b7cb2ddbaeb08703ce76897410ff24ba625"
+      }
+    },
+    {
+      "id": "RES_GLASS_JARS",
+      "name": "Glass Jar",
+      "display_name": "Glass Jar",
+      "kind": "icon",
+      "category": "resources",
+      "group": "Heated Products - Glass / Crystal",
+      "group_slug": "heated-products-glass-crystal",
+      "group_order": 38,
+      "item_order": 3,
+      "version": "v002",
+      "publication_version": "2026-10-17.1",
+      "thumbnail": {
+        "path": "art/icons/resources/31-crafted-utility/res_glass_jars-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "e0a40d183df00e7c9d46ba912ddfd1c8a1bf4923f64aec941dd7702134a5e688"
+      },
+      "preview": {
+        "path": "art/icons/resources/31-crafted-utility/res_glass_jars-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ab824dedc7feb9894ab7391ac0da9a4f79c3961fed244d7f47766d7f2291b1f2"
       }
     },
     {
@@ -6800,10 +6801,10 @@
       "display_name": "Magic Crystal",
       "kind": "icon",
       "category": "resources",
-      "group": "Heated Products",
-      "group_slug": "36-kiln-furnace-products",
-      "group_order": 36,
-      "item_order": 18,
+      "group": "Heated Products - Glass / Crystal",
+      "group_slug": "heated-products-glass-crystal",
+      "group_order": 38,
+      "item_order": 4,
       "version": "v002",
       "publication_version": "2026-12-03.2",
       "thumbnail": {
@@ -6827,7 +6828,7 @@
       "category": "equipment",
       "group": "Axes",
       "group_slug": "axes",
-      "group_order": 37,
+      "group_order": 39,
       "item_order": 0,
       "version": "v001",
       "presentation": {
@@ -6861,7 +6862,7 @@
       "category": "equipment",
       "group": "Axes",
       "group_slug": "axes",
-      "group_order": 37,
+      "group_order": 39,
       "item_order": 1,
       "version": "v001",
       "presentation": {
@@ -6895,7 +6896,7 @@
       "category": "equipment",
       "group": "Picks",
       "group_slug": "picks",
-      "group_order": 38,
+      "group_order": 40,
       "item_order": 0,
       "version": "v001",
       "presentation": {
@@ -6930,7 +6931,7 @@
       "category": "equipment",
       "group": "Picks",
       "group_slug": "picks",
-      "group_order": 38,
+      "group_order": 40,
       "item_order": 1,
       "version": "v001",
       "presentation": {
@@ -6965,7 +6966,7 @@
       "category": "equipment",
       "group": "Picks",
       "group_slug": "picks",
-      "group_order": 38,
+      "group_order": 40,
       "item_order": 2,
       "version": "v001",
       "presentation": {
@@ -7000,7 +7001,7 @@
       "category": "equipment",
       "group": "Hammers",
       "group_slug": "hammers",
-      "group_order": 39,
+      "group_order": 41,
       "item_order": 0,
       "version": "v001",
       "presentation": {
@@ -7034,7 +7035,7 @@
       "category": "equipment",
       "group": "Hammers",
       "group_slug": "hammers",
-      "group_order": 39,
+      "group_order": 41,
       "item_order": 1,
       "version": "v001",
       "presentation": {
@@ -7068,7 +7069,7 @@
       "category": "equipment",
       "group": "Hammers",
       "group_slug": "hammers",
-      "group_order": 39,
+      "group_order": 41,
       "item_order": 2,
       "version": "v001",
       "presentation": {
@@ -7102,7 +7103,7 @@
       "category": "equipment",
       "group": "Melee / Ranged",
       "group_slug": "melee-ranged",
-      "group_order": 40,
+      "group_order": 42,
       "item_order": 0,
       "version": "v002",
       "presentation": {
@@ -7136,7 +7137,7 @@
       "category": "equipment",
       "group": "Melee / Ranged",
       "group_slug": "melee-ranged",
-      "group_order": 40,
+      "group_order": 42,
       "item_order": 1,
       "version": "v001",
       "presentation": {
@@ -7170,7 +7171,7 @@
       "category": "equipment",
       "group": "Bows",
       "group_slug": "bows",
-      "group_order": 41,
+      "group_order": 43,
       "item_order": 0,
       "version": "v001",
       "presentation": {
@@ -7205,7 +7206,7 @@
       "category": "equipment",
       "group": "Bows",
       "group_slug": "bows",
-      "group_order": 41,
+      "group_order": 43,
       "item_order": 1,
       "version": "v002",
       "presentation": {
@@ -7240,7 +7241,7 @@
       "category": "equipment",
       "group": "Bows",
       "group_slug": "bows",
-      "group_order": 41,
+      "group_order": 43,
       "item_order": 2,
       "version": "v002",
       "presentation": {
@@ -7275,7 +7276,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 0,
       "version": "v004",
       "publication_version": "2026-11-23.2",
@@ -7300,7 +7301,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 1,
       "version": "v004",
       "publication_version": "2026-11-23.2",
@@ -7325,7 +7326,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 2,
       "version": "v005",
       "presentation": {
@@ -7358,7 +7359,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 3,
       "version": "v001",
       "presentation": {
@@ -7391,7 +7392,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 4,
       "version": "v006",
       "publication_version": "2026-11-24.2",
@@ -7416,7 +7417,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 5,
       "version": "v005",
       "publication_version": "2026-11-24.2",
@@ -7441,7 +7442,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 6,
       "version": "v006",
       "presentation": {
@@ -7474,7 +7475,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 7,
       "version": "v001",
       "presentation": {
@@ -7507,7 +7508,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 8,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7532,7 +7533,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 9,
       "version": "v006",
       "publication_version": "2026-11-24.2",
@@ -7557,7 +7558,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 10,
       "version": "v005",
       "presentation": {
@@ -7590,7 +7591,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 11,
       "version": "v001",
       "presentation": {
@@ -7623,7 +7624,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 12,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7648,7 +7649,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 13,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7673,7 +7674,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 14,
       "version": "v004",
       "presentation": {
@@ -7706,7 +7707,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 43,
+      "group_order": 45,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -7739,7 +7740,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 12,
       "version": "v006",
       "presentation": {
@@ -7767,7 +7768,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 13,
       "version": "v004",
       "presentation": {
@@ -7795,7 +7796,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 14,
       "version": "v006",
       "presentation": {
@@ -7829,7 +7830,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -7863,7 +7864,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 16,
       "version": "v005",
       "presentation": {
@@ -7891,7 +7892,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 17,
       "version": "v006",
       "presentation": {
@@ -7919,7 +7920,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 18,
       "version": "v007",
       "presentation": {
@@ -7953,7 +7954,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 19,
       "version": "v001",
       "presentation": {
@@ -7987,7 +7988,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 20,
       "version": "v007",
       "presentation": {
@@ -8015,7 +8016,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 21,
       "version": "v006",
       "presentation": {
@@ -8043,7 +8044,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 22,
       "version": "v008",
       "presentation": {
@@ -8077,7 +8078,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 44,
+      "group_order": 46,
       "item_order": 23,
       "version": "v001",
       "presentation": {
@@ -8111,7 +8112,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 21,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8136,7 +8137,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 22,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8161,7 +8162,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 23,
       "version": "v003",
       "presentation": {
@@ -8194,7 +8195,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 24,
       "version": "v001",
       "presentation": {
@@ -8227,7 +8228,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 25,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8252,7 +8253,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 26,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8277,7 +8278,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 27,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8302,7 +8303,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 28,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8327,7 +8328,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 29,
       "version": "v001",
       "presentation": {
@@ -8360,7 +8361,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 30,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8385,7 +8386,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 31,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8410,7 +8411,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 32,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8435,7 +8436,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 33,
       "version": "v003",
       "presentation": {
@@ -8468,7 +8469,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 34,
       "version": "v001",
       "presentation": {
@@ -8501,7 +8502,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 45,
+      "group_order": 47,
       "item_order": 35,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8526,14 +8527,14 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Small)",
       "group_slug": "pistol",
-      "group_order": 47,
+      "group_order": 49,
       "item_order": 33,
       "version": "v007",
       "additional_groups": [
         {
           "group": "Ammunition - Firearms (Large)",
           "group_slug": "rifle",
-          "group_order": 48,
+          "group_order": 50,
           "item_order": 33
         }
       ],
@@ -8568,7 +8569,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Small)",
       "group_slug": "pistol",
-      "group_order": 47,
+      "group_order": 49,
       "item_order": 34,
       "version": "v005",
       "presentation": {
@@ -8602,7 +8603,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 48,
+      "group_order": 50,
       "item_order": 35,
       "version": "v005",
       "presentation": {
@@ -8636,7 +8637,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 48,
+      "group_order": 50,
       "item_order": 36,
       "version": "v005",
       "presentation": {
@@ -8670,7 +8671,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 48,
+      "group_order": 50,
       "item_order": 37,
       "version": "v005",
       "presentation": {
@@ -8704,7 +8705,7 @@
       "category": "ammunition",
       "group": "Ammunition - Gatling",
       "group_slug": "gatling",
-      "group_order": 49,
+      "group_order": 51,
       "item_order": 38,
       "version": "v002",
       "presentation": {
@@ -8738,7 +8739,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 50,
+      "group_order": 52,
       "item_order": 39,
       "version": "v002",
       "presentation": {
@@ -8772,7 +8773,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 50,
+      "group_order": 52,
       "item_order": 40,
       "version": "v003",
       "publication_version": "2026-11-23.4",
@@ -8797,7 +8798,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 50,
+      "group_order": 52,
       "item_order": 42,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8822,13 +8823,13 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 40,
       "version": "v002",
       "additional_groups": [
         {
           "group": "Ammunition - Large Artillery",
-          "group_order": 52,
+          "group_order": 54,
           "group_slug": "large-artillery",
           "item_order": 40
         }
@@ -8855,13 +8856,13 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 41,
       "version": "v002",
       "additional_groups": [
         {
           "group": "Ammunition - Large Artillery",
-          "group_order": 52,
+          "group_order": 54,
           "group_slug": "large-artillery",
           "item_order": 41
         }
@@ -8897,7 +8898,7 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 43,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8922,7 +8923,7 @@
       "category": "ammunition",
       "group": "Ammunition - Large Artillery",
       "group_slug": "large-artillery",
-      "group_order": 52,
+      "group_order": 54,
       "item_order": 44,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8947,7 +8948,7 @@
       "category": "ammunition",
       "group": "Ammunition - Large Artillery",
       "group_slug": "large-artillery",
-      "group_order": 52,
+      "group_order": 54,
       "item_order": 45,
       "version": "v002",
       "presentation": {
@@ -8973,14 +8974,252 @@
       }
     },
     {
+      "id": "ART_MARITIME_WALL_WOOD",
+      "name": "Wood Wall",
+      "display_name": "Wood Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 1,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3dd198c8fc845b0f27116a910393e56f8525c5fcadd9d97216c22d039bb5b68d"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_WHITE_OAK",
+      "name": "White Oak Wall",
+      "display_name": "White Oak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 2,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9cae741be9ea16aa2707b3d624bab840289c059edb9848885a2286126968f24c"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a8fbd54b04de64e1f304d44bbb05864ee1ed99279a94d09e80f916e277e5e088"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_RED_CEDAR",
+      "name": "Red Cedar Wall",
+      "display_name": "Red Cedar Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 3,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "267a8a3fcccc47658b1752a8af9fe8945e633135415cc1cfa628ba81dc4fe2d2"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5c1b94a90af659c878171153fd64be849b9b60edaec1a1790218a47a06f1aa00"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_PITCH_PINE",
+      "name": "Pitch Pine Wall",
+      "display_name": "Pitch Pine Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 4,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "30096edaa42019f042e2b9a5e84d227efca8b88295d34022171733f6a30f19b8"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "213f685489439f8b5bd5eb3ee77c437e99a0af75722c45bf658a057cbc745a9f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_BALD_CYPRESS",
+      "name": "Bald Cypress Wall",
+      "display_name": "Bald Cypress Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 5,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4b6f6e27058f038321cea99d3800fdcbfe5e2d0ba76c369cb08332ef34a12b2d"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "4283ebe896b9422a82e68ad0a23de5809988498d456a46ef4337cf92681734f9"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_TEAK",
+      "name": "Teak Wall",
+      "display_name": "Teak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 6,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9a0286d6db6d2e2d3babb2b4aada6081f15f99e2ca8c5325bcb512b2f3a8f986"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "233ad0547122a86c83c5677d4609cd21e6b1bbb9827a8e58ac86d84e9a327e62"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_COCONUT_PALM",
+      "name": "Coconut Palm Wall",
+      "display_name": "Coconut Palm Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Structure - Building / Wall",
+      "group_slug": "building-wall",
+      "group_order": 55,
+      "item_order": 7,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-03.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ac48afaef1b458b96e2975f75f85d818f67d68f333d43691cda851e64fd53c20"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
+      }
+    },
+    {
       "id": "ART_MARITIME_FOUNDATION_WOOD",
       "name": "Wood Foundation",
       "display_name": "Wood Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 1,
       "version": "v002",
       "presentation": {
@@ -9012,9 +9251,9 @@
       "display_name": "White Oak Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 2,
       "version": "v001",
       "presentation": {
@@ -9046,9 +9285,9 @@
       "display_name": "Red Cedar Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 3,
       "version": "v001",
       "presentation": {
@@ -9080,9 +9319,9 @@
       "display_name": "Pitch Pine Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 4,
       "version": "v001",
       "presentation": {
@@ -9114,9 +9353,9 @@
       "display_name": "Bald Cypress Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 5,
       "version": "v001",
       "presentation": {
@@ -9148,9 +9387,9 @@
       "display_name": "Teak Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 6,
       "version": "v001",
       "presentation": {
@@ -9182,9 +9421,9 @@
       "display_name": "Coconut Palm Foundation",
       "kind": "icon",
       "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
+      "group": "Structure - Building / Foundation",
+      "group_slug": "building-foundation",
+      "group_order": 56,
       "item_order": 7,
       "version": "v001",
       "presentation": {
@@ -9209,244 +9448,6 @@
         "height": 320,
         "sha256": "9f55ad94f335a15fd8a29b0513b2c9c53071e3075daa14772ee8e16c5a1d0e7e"
       }
-    },
-    {
-      "id": "ART_MARITIME_WALL_WOOD",
-      "name": "Wood Wall",
-      "display_name": "Wood Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 8,
-      "version": "v003",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "3dd198c8fc845b0f27116a910393e56f8525c5fcadd9d97216c22d039bb5b68d"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_WHITE_OAK",
-      "name": "White Oak Wall",
-      "display_name": "White Oak Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 9,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "9cae741be9ea16aa2707b3d624bab840289c059edb9848885a2286126968f24c"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "a8fbd54b04de64e1f304d44bbb05864ee1ed99279a94d09e80f916e277e5e088"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_RED_CEDAR",
-      "name": "Red Cedar Wall",
-      "display_name": "Red Cedar Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 10,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "267a8a3fcccc47658b1752a8af9fe8945e633135415cc1cfa628ba81dc4fe2d2"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "5c1b94a90af659c878171153fd64be849b9b60edaec1a1790218a47a06f1aa00"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_PITCH_PINE",
-      "name": "Pitch Pine Wall",
-      "display_name": "Pitch Pine Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 11,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "30096edaa42019f042e2b9a5e84d227efca8b88295d34022171733f6a30f19b8"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "213f685489439f8b5bd5eb3ee77c437e99a0af75722c45bf658a057cbc745a9f"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_BALD_CYPRESS",
-      "name": "Bald Cypress Wall",
-      "display_name": "Bald Cypress Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 12,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "4b6f6e27058f038321cea99d3800fdcbfe5e2d0ba76c369cb08332ef34a12b2d"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "4283ebe896b9422a82e68ad0a23de5809988498d456a46ef4337cf92681734f9"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_TEAK",
-      "name": "Teak Wall",
-      "display_name": "Teak Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 13,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "9a0286d6db6d2e2d3babb2b4aada6081f15f99e2ca8c5325bcb512b2f3a8f986"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "233ad0547122a86c83c5677d4609cd21e6b1bbb9827a8e58ac86d84e9a327e62"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_COCONUT_PALM",
-      "name": "Coconut Palm Wall",
-      "display_name": "Coconut Palm Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structures - Buildings",
-      "group_slug": "structures-buildings",
-      "group_order": 53,
-      "item_order": 14,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "ac48afaef1b458b96e2975f75f85d818f67d68f333d43691cda851e64fd53c20"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
-      }
     }
   ],
   "retired": [
@@ -9457,5 +9458,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.4"
+  "latest_release": "2026-12-03.5"
 }

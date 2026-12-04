@@ -15,10 +15,10 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Fertilizer](#resources-21-fertilizer) · [Shards](#resources-22-shards) · [Fabric](#resources-23-fabric) · [Leather](#resources-24-leather) · [Glass](#resources-25-glass)
 [Alloy](#resources-26-alloy) · [Soil Additives](#resources-27-soil-additives) · [Royal Currency](#currencies-01-royal) · [Lawless / Pirate Currency](#currencies-02-lawless) · [Faction-Neutral Currency and Valuables](#currencies-03-neutral)
 [Chopped Products](#resources-31-chopper-products) · [Weaved Products](#resources-32-weaved-products) · [Tanned &amp; Dried Products](#resources-33-tanned-dried-products) · [Milled Products](#resources-34-milled-products) · [Mixed Products](#resources-35-mixer-products)
-[Heated Products](#resources-36-kiln-furnace-products) · [Axes](#equipment-axes) · [Picks](#equipment-picks) · [Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged)
-[Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow) · [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol)
-[Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery) · [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery)
-[Structures - Buildings](#structures-structures-buildings)
+[Heated Products - Metal](#resources-heated-products-metal) · [Heated Products - Clay / Masonry](#resources-heated-products-clay-masonry) · [Heated Products - Glass / Crystal](#resources-heated-products-glass-crystal) · [Axes](#equipment-axes) · [Picks](#equipment-picks)
+[Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
+[Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
+[Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Structure - Building / Wall](#structures-building-wall) · [Structure - Building / Foundation](#structures-building-foundation)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -385,23 +385,38 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
-<a id="resources-36-kiln-furnace-products"></a>
-## Heated Products
+<a id="resources-heated-products-metal"></a>
+## Heated Products - Metal
 
-| Ceramic Vessel | Mug | Clay Jar | Clay Jug | Empty Vial | Glass Bottle | Glass Jar |
+| Chain |
+|---|
+| [![Chain](../art/icons/resources/31-crafted-utility/res_chain-thumbnail.png?v=88cc9d8d69f5)](../art/icons/resources/31-crafted-utility/res_chain-preview.png?v=247378d72c32) |
+| v001 |
+
+[Back to collections](#collections)
+
+<a id="resources-heated-products-clay-masonry"></a>
+## Heated Products - Clay / Masonry
+
+| Ceramic Vessel | Mug | Clay Jar | Clay Jug | Shell Lime | Bricks | White Brick |
 |---|---|---|---|---|---|---|
-| [![Ceramic Vessel](../art/icons/resources/31-crafted-utility/res_ceramic_vessel-thumbnail.png?v=a30d5b514408)](../art/icons/resources/31-crafted-utility/res_ceramic_vessel-preview.png?v=c5402ba9d359) | [![Mug](../art/icons/resources/31-crafted-utility/res_mug-thumbnail.png?v=2cc233b0e2bf)](../art/icons/resources/31-crafted-utility/res_mug-preview.png?v=2f2bb3945aed) | [![Clay Jar](../art/icons/resources/31-crafted-utility/res_clay_jars-thumbnail.png?v=fbe680ae8f33)](../art/icons/resources/31-crafted-utility/res_clay_jars-preview.png?v=371e34af9825) | [![Clay Jug](../art/icons/resources/36-kiln-furnace-products/res_clay_jug-thumbnail.png?v=9aa3c4933e4c)](../art/icons/resources/36-kiln-furnace-products/res_clay_jug-preview.png?v=81bbcc2977ef) | [![Empty Vial](../art/icons/resources/31-crafted-utility/amm_empty_vial-thumbnail.png?v=6130a526c0f3)](../art/icons/resources/31-crafted-utility/amm_empty_vial-preview.png?v=a09cf2ddbeb0) | [![Glass Bottle](../art/icons/resources/36-kiln-furnace-products/res_glass_bottle-thumbnail.png?v=f955ac4d8559)](../art/icons/resources/36-kiln-furnace-products/res_glass_bottle-preview.png?v=f9ab3ce38460) | [![Glass Jar](../art/icons/resources/31-crafted-utility/res_glass_jars-thumbnail.png?v=e0a40d183df0)](../art/icons/resources/31-crafted-utility/res_glass_jars-preview.png?v=ab824dedc7fe) |
-| v001 | v001 | v001 | v001 | v002 | v001 | v002 |
+| [![Ceramic Vessel](../art/icons/resources/31-crafted-utility/res_ceramic_vessel-thumbnail.png?v=a30d5b514408)](../art/icons/resources/31-crafted-utility/res_ceramic_vessel-preview.png?v=c5402ba9d359) | [![Mug](../art/icons/resources/31-crafted-utility/res_mug-thumbnail.png?v=2cc233b0e2bf)](../art/icons/resources/31-crafted-utility/res_mug-preview.png?v=2f2bb3945aed) | [![Clay Jar](../art/icons/resources/31-crafted-utility/res_clay_jars-thumbnail.png?v=fbe680ae8f33)](../art/icons/resources/31-crafted-utility/res_clay_jars-preview.png?v=371e34af9825) | [![Clay Jug](../art/icons/resources/36-kiln-furnace-products/res_clay_jug-thumbnail.png?v=9aa3c4933e4c)](../art/icons/resources/36-kiln-furnace-products/res_clay_jug-preview.png?v=81bbcc2977ef) | [![Shell Lime](../art/icons/resources/31-crafted-utility/res_shell_lime-thumbnail.png?v=5318e9b1e142)](../art/icons/resources/31-crafted-utility/res_shell_lime-preview.png?v=5bbbe5cdf31f) | [![Bricks](../art/icons/resources/31-crafted-utility/res_bricks-thumbnail.png?v=8d397458f36f)](../art/icons/resources/31-crafted-utility/res_bricks-preview.png?v=6b021a0153e8) | [![White Brick](../art/icons/resources/36-kiln-furnace-products/res_white_brick-thumbnail.png?v=dea73349dd29)](../art/icons/resources/36-kiln-furnace-products/res_white_brick-preview.png?v=a9e0faa9609d) |
+| v001 | v001 | v001 | v001 | v002 | v002 | v001 |
 
-| Shell Lime | Bricks | White Brick | Green Glaze Brick | Sand Brick | Blue Brick | Red Brick |
-|---|---|---|---|---|---|---|
-| [![Shell Lime](../art/icons/resources/31-crafted-utility/res_shell_lime-thumbnail.png?v=5318e9b1e142)](../art/icons/resources/31-crafted-utility/res_shell_lime-preview.png?v=5bbbe5cdf31f) | [![Bricks](../art/icons/resources/31-crafted-utility/res_bricks-thumbnail.png?v=8d397458f36f)](../art/icons/resources/31-crafted-utility/res_bricks-preview.png?v=6b021a0153e8) | [![White Brick](../art/icons/resources/36-kiln-furnace-products/res_white_brick-thumbnail.png?v=dea73349dd29)](../art/icons/resources/36-kiln-furnace-products/res_white_brick-preview.png?v=a9e0faa9609d) | [![Green Glaze Brick](../art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-thumbnail.png?v=13a14dd0ddd0)](../art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-preview.png?v=a700c46e62bf) | [![Sand Brick](../art/icons/resources/36-kiln-furnace-products/res_sand_brick-thumbnail.png?v=3de79f62ab1d)](../art/icons/resources/36-kiln-furnace-products/res_sand_brick-preview.png?v=212aad15b972) | [![Blue Brick](../art/icons/resources/36-kiln-furnace-products/res_blue_brick-thumbnail.png?v=d27a2978cb3c)](../art/icons/resources/36-kiln-furnace-products/res_blue_brick-preview.png?v=1434404a5d61) | [![Red Brick](../art/icons/resources/36-kiln-furnace-products/res_red_brick-thumbnail.png?v=19ffb44cb424)](../art/icons/resources/36-kiln-furnace-products/res_red_brick-preview.png?v=2984c58428fd) |
-| v002 | v002 | v001 | v001 | v001 | v001 | v001 |
+| Green Glaze Brick | Sand Brick | Blue Brick | Red Brick | Ashen Brick | Quicklime |
+|---|---|---|---|---|---|
+| [![Green Glaze Brick](../art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-thumbnail.png?v=13a14dd0ddd0)](../art/icons/resources/36-kiln-furnace-products/res_green_glaze_brick-preview.png?v=a700c46e62bf) | [![Sand Brick](../art/icons/resources/36-kiln-furnace-products/res_sand_brick-thumbnail.png?v=3de79f62ab1d)](../art/icons/resources/36-kiln-furnace-products/res_sand_brick-preview.png?v=212aad15b972) | [![Blue Brick](../art/icons/resources/36-kiln-furnace-products/res_blue_brick-thumbnail.png?v=d27a2978cb3c)](../art/icons/resources/36-kiln-furnace-products/res_blue_brick-preview.png?v=1434404a5d61) | [![Red Brick](../art/icons/resources/36-kiln-furnace-products/res_red_brick-thumbnail.png?v=19ffb44cb424)](../art/icons/resources/36-kiln-furnace-products/res_red_brick-preview.png?v=2984c58428fd) | [![Ashen Brick](../art/icons/resources/36-kiln-furnace-products/res_ashen_brick-thumbnail.png?v=6f5dd7a6a0c8)](../art/icons/resources/36-kiln-furnace-products/res_ashen_brick-preview.png?v=bf6dcad5de1b) | [![Quicklime](../art/icons/resources/31-crafted-utility/res_quicklime-thumbnail.png?v=77dbbdc8ac4b)](../art/icons/resources/31-crafted-utility/res_quicklime-preview.png?v=b4d3c318d6a7) |
+| v001 | v001 | v001 | v001 | v001 | v003 |
 
-| Ashen Brick | Quicklime | Chain | Magic Crystal |
+[Back to collections](#collections)
+
+<a id="resources-heated-products-glass-crystal"></a>
+## Heated Products - Glass / Crystal
+
+| Empty Vial | Glass Bottle | Glass Jar | Magic Crystal |
 |---|---|---|---|
-| [![Ashen Brick](../art/icons/resources/36-kiln-furnace-products/res_ashen_brick-thumbnail.png?v=6f5dd7a6a0c8)](../art/icons/resources/36-kiln-furnace-products/res_ashen_brick-preview.png?v=bf6dcad5de1b) | [![Quicklime](../art/icons/resources/31-crafted-utility/res_quicklime-thumbnail.png?v=77dbbdc8ac4b)](../art/icons/resources/31-crafted-utility/res_quicklime-preview.png?v=b4d3c318d6a7) | [![Chain](../art/icons/resources/31-crafted-utility/res_chain-thumbnail.png?v=88cc9d8d69f5)](../art/icons/resources/31-crafted-utility/res_chain-preview.png?v=247378d72c32) | [![Magic Crystal](../art/icons/resources/31-crafted-utility/res_magic_crystal-thumbnail.png?v=27aa35ea1125)](../art/icons/resources/31-crafted-utility/res_magic_crystal-preview.png?v=4aad247f91eb) |
-| v001 | v003 | v001 | v002 |
+| [![Empty Vial](../art/icons/resources/31-crafted-utility/amm_empty_vial-thumbnail.png?v=6130a526c0f3)](../art/icons/resources/31-crafted-utility/amm_empty_vial-preview.png?v=a09cf2ddbeb0) | [![Glass Bottle](../art/icons/resources/36-kiln-furnace-products/res_glass_bottle-thumbnail.png?v=f955ac4d8559)](../art/icons/resources/36-kiln-furnace-products/res_glass_bottle-preview.png?v=f9ab3ce38460) | [![Glass Jar](../art/icons/resources/31-crafted-utility/res_glass_jars-thumbnail.png?v=e0a40d183df0)](../art/icons/resources/31-crafted-utility/res_glass_jars-preview.png?v=ab824dedc7fe) | [![Magic Crystal](../art/icons/resources/31-crafted-utility/res_magic_crystal-thumbnail.png?v=27aa35ea1125)](../art/icons/resources/31-crafted-utility/res_magic_crystal-preview.png?v=4aad247f91eb) |
+| v002 | v001 | v002 | v002 |
 
 [Back to collections](#collections)
 
@@ -570,18 +585,23 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
-<a id="structures-structures-buildings"></a>
-## Structures - Buildings
-
-| Wood Foundation | White Oak Foundation | Red Cedar Foundation | Pitch Pine Foundation | Bald Cypress Foundation | Teak Foundation | Coconut Palm Foundation |
-|---|---|---|---|---|---|---|
-| [![Wood Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png?v=26d565cb1927)](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png?v=9cca33391131) | [![White Oak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png?v=a19760f54128)](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png?v=6d6bd67d231d) | [![Red Cedar Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png?v=740494653dbd)](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png?v=526abda9a596) | [![Pitch Pine Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png?v=3b96079f1417)](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png?v=c520ed271cfd) | [![Bald Cypress Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png?v=d5b17e68cc7f)](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png?v=955d905edbb4) | [![Teak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png?v=c73326eac623)](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png?v=862b2e43af20) | [![Coconut Palm Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png?v=cb320ed08ef4)](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png?v=9f55ad94f335) |
-| v002 | v001 | v001 | v001 | v001 | v001 | v001 |
+<a id="structures-building-wall"></a>
+## Structure - Building / Wall
 
 | Wood Wall | White Oak Wall | Red Cedar Wall | Pitch Pine Wall | Bald Cypress Wall | Teak Wall | Coconut Palm Wall |
 |---|---|---|---|---|---|---|
 | [![Wood Wall](../art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png?v=b7f125729530)](../art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png?v=3dd198c8fc84) | [![White Oak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png?v=9cae741be9ea)](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png?v=a8fbd54b04de) | [![Red Cedar Wall](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png?v=267a8a3fcccc)](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png?v=5c1b94a90af6) | [![Pitch Pine Wall](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png?v=30096edaa420)](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png?v=213f68548943) | [![Bald Cypress Wall](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png?v=4b6f6e27058f)](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png?v=4283ebe896b9) | [![Teak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png?v=9a0286d6db6d)](../art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png?v=233ad0547122) | [![Coconut Palm Wall](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png?v=ac48afaef1b4)](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png?v=2e5519d37cde) |
 | v003 | v002 | v002 | v002 | v002 | v002 | v002 |
+
+[Back to collections](#collections)
+
+<a id="structures-building-foundation"></a>
+## Structure - Building / Foundation
+
+| Wood Foundation | White Oak Foundation | Red Cedar Foundation | Pitch Pine Foundation | Bald Cypress Foundation | Teak Foundation | Coconut Palm Foundation |
+|---|---|---|---|---|---|---|
+| [![Wood Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png?v=26d565cb1927)](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png?v=9cca33391131) | [![White Oak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png?v=a19760f54128)](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png?v=6d6bd67d231d) | [![Red Cedar Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png?v=740494653dbd)](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png?v=526abda9a596) | [![Pitch Pine Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png?v=3b96079f1417)](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png?v=c520ed271cfd) | [![Bald Cypress Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png?v=d5b17e68cc7f)](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png?v=955d905edbb4) | [![Teak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png?v=c73326eac623)](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png?v=862b2e43af20) | [![Coconut Palm Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png?v=cb320ed08ef4)](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png?v=9f55ad94f335) |
+| v002 | v001 | v001 | v001 | v001 | v001 | v001 |
 
 [Back to collections](#collections)
 
