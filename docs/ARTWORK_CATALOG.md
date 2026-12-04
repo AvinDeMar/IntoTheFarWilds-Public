@@ -1,6 +1,6 @@
 # Into the Far Wilds — artwork catalog
 
-**347 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 13 equipment icons · 14 structure icons
+**350 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 13 equipment icons · 17 structure icons
 
 By Crow Brain Games. Select an image to open its larger public preview.
 
@@ -18,7 +18,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Heated Products - Metal](#resources-heated-products-metal) · [Heated Products - Clay / Masonry](#resources-heated-products-clay-masonry) · [Heated Products - Glass / Crystal](#resources-heated-products-glass-crystal) · [Axes](#equipment-axes) · [Picks](#equipment-picks)
 [Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
 [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
-[Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Structure - Building / Wall](#structures-building-wall) · [Structure - Building / Foundation](#structures-building-foundation)
+[Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Structure - Building / Wall](#structures-building-wall) · [Structure - Building / Foundation](#structures-building-foundation) · [Maritime Structures](#structures-maritime-structures)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -602,6 +602,16 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|---|---|---|---|
 | [![Wood Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png?v=26d565cb1927)](../art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png?v=9cca33391131) | [![White Oak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png?v=a19760f54128)](../art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png?v=6d6bd67d231d) | [![Red Cedar Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png?v=740494653dbd)](../art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png?v=526abda9a596) | [![Pitch Pine Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png?v=3b96079f1417)](../art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png?v=c520ed271cfd) | [![Bald Cypress Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png?v=d5b17e68cc7f)](../art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png?v=955d905edbb4) | [![Teak Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png?v=c73326eac623)](../art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png?v=862b2e43af20) | [![Coconut Palm Foundation](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png?v=cb320ed08ef4)](../art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png?v=9f55ad94f335) |
 | v002 | v001 | v001 | v001 | v001 | v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="structures-maritime-structures"></a>
+## Maritime Structures
+
+| Boathouse | Boatyard | Shipyard |
+|---|---|---|
+| [![Boathouse](../art/icons/structures/maritime-structures/str_boathouse-thumbnail.png?v=1d3a340b3635)](../art/icons/structures/maritime-structures/str_boathouse-preview.png?v=da198abc25af) | [![Boatyard](../art/icons/structures/maritime-structures/str_boatyard-thumbnail.png?v=fea3d079326f)](../art/icons/structures/maritime-structures/str_boatyard-preview.png?v=257754f9365e) | [![Shipyard](../art/icons/structures/maritime-structures/str_shipyard-thumbnail.png?v=d1b741a506b8)](../art/icons/structures/maritime-structures/str_shipyard-preview.png?v=e34e1b7f117b) |
+| v002 | v001 | v001 |
 
 [Back to collections](#collections)
 

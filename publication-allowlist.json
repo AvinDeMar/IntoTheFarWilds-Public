@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.5",
+  "release": "2026-12-03.6",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "7686c44b65adc5038fd6ba47e28d539c8461659730b7a195527fd2df1f5fd529"
+      "sha256": "3fc9166bb63b9762abbb3f15860a55f0a8f478875357bf5e38effb06b682bd14"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -2696,6 +2696,30 @@
       "sha256": "dea73349dd29207a33b91568f21f72df2206530e0dc5330e18853ede4d7a2d5e"
     },
     {
+      "path": "art/icons/structures/maritime-structures/str_boathouse-preview.png",
+      "sha256": "da198abc25afc752b193f285d6a562e1252eabbf3ff84d71ae6c126d2a90285a"
+    },
+    {
+      "path": "art/icons/structures/maritime-structures/str_boathouse-thumbnail.png",
+      "sha256": "1d3a340b36356e02fcd21f778e9d5cb90e59f21cc397b6a3e685c42a29ee5859"
+    },
+    {
+      "path": "art/icons/structures/maritime-structures/str_boatyard-preview.png",
+      "sha256": "257754f9365e64bdb1d720de6e33b3b3512235f464a26981cb76c955936739e0"
+    },
+    {
+      "path": "art/icons/structures/maritime-structures/str_boatyard-thumbnail.png",
+      "sha256": "fea3d079326fdacf2cb09b04883904a0887628d289fd64fc374ecabcc6ba6a41"
+    },
+    {
+      "path": "art/icons/structures/maritime-structures/str_shipyard-preview.png",
+      "sha256": "e34e1b7f117b377b352b8eefbf794fafbb8dce6a820d8c91611ed14a474fc9e0"
+    },
+    {
+      "path": "art/icons/structures/maritime-structures/str_shipyard-thumbnail.png",
+      "sha256": "d1b741a506b82352503bd1f01e0573cab24fe2afd16809c0d9bb8a55f9ed9f7f"
+    },
+    {
       "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png",
       "sha256": "955d905edbb4c57e1d5482ab1e393f01dc4b5cd305168859715255b48c2e6a0a"
     },
@@ -2809,11 +2833,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "0358d6e9437a38f36f96b75667bd3a5eb34bf97ead697780fc655ecd510102f3"
+      "sha256": "d40e92ceca4a38794e75e02b35cd8627e01ea682a2f177dfbc4dee2278268fb5"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "86466c6a477863089e8446c9395a0ad9ac47a6da7ade00a126bea6152ced6b09"
+      "sha256": "9355fd6afd734e7cb7d4784d4f650b529d6e1d706ac245343386603e120cbfcf"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2821,7 +2845,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "9ba021f03ca2e33c7f044f90d4734cff01ade98785a16fc983e7c1bbd6a68a6b"
+      "sha256": "c833842726f2ae1b7529fb42fc73c3b1315b85286997bc0f89709ae2f04d249f"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2914,6 +2938,10 @@
     {
       "path": "releases/2026-12-03.5.json",
       "sha256": "e931f6e611e5072854a8c6eb1349bb0dd85ce53096d84e84b108817c3e1c818c"
+    },
+    {
+      "path": "releases/2026-12-03.6.json",
+      "sha256": "6f5e804b065200167b0b0c21930c9d9d97808985d4ccfd8db2b3ec6a43f1f190"
     },
     {
       "path": "requirements.txt",
