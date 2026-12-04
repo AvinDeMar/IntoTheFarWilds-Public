@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-04.3",
+  "date": "2026-12-04",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "EQP_STONE_AXE",
+    "EQP_METAL_AXE",
+    "EQP_ALLOY_AXE",
+    "EQP_METAL_PICKNAXE",
+    "EQP_HAND_HAMMER",
+    "EQP_CARPENTERS_HAMMER",
+    "EQP_BLACKSMITHS_HAMMER",
+    "EQP_SIMPLE_SPEAR",
+    "EQP_THROWING_AXE_TOMAHAWK"
+  ],
+  "published_items": 354,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}

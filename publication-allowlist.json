@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-04.2",
+  "release": "2026-12-04.3",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -585,35 +585,35 @@
     },
     {
       "path": "art/icons/equipment/axes/eqp_alloy_axe-preview.png",
-      "sha256": "ca849178d74a20fc38093acfb90622dade25979727f8d773ab2bf94e42ea5f02"
+      "sha256": "b85aa3599c5bad0655876e68d67952383e41e6d3854561a86be1ff6a75ec6725"
     },
     {
       "path": "art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png",
-      "sha256": "d67c0816d5b19811bd59d5403a32decb612fc2bb0afc6e1bd97f75f686c3b040"
+      "sha256": "0f15335cbb65b554cc328bdc387ee7d8a025edb44fd3190f807b7291f8a72d89"
     },
     {
       "path": "art/icons/equipment/axes/eqp_metal_axe-preview.png",
-      "sha256": "5c04ac08c558351bee00e930b07399b6cfd926d7eebbe315c25e52f89f70c868"
+      "sha256": "2020b43f8bee351632855a8ec2e0eaf9b83748c0026b8e7879c54f6ab3f95564"
     },
     {
       "path": "art/icons/equipment/axes/eqp_metal_axe-thumbnail.png",
-      "sha256": "55637a3d4687fd56d2307a2c65d04d09b3016a0d3483026cf95369b7745adf3f"
+      "sha256": "60d5ed89be4b89c7c03b7a2d01c36769ce6e5516465a82569100911226ab26c6"
     },
     {
       "path": "art/icons/equipment/axes/eqp_stone_axe-preview.png",
-      "sha256": "4870a5db560fb1f757622312b8ce52d30392bb84c7f3083d8da33f6307ed88e6"
+      "sha256": "8f2eb090fe40f1db625b4f00ff7c35799f29c67fe2eb5b352e8e85b2db75771e"
     },
     {
       "path": "art/icons/equipment/axes/eqp_stone_axe-thumbnail.png",
-      "sha256": "6b28277d2316aa3d9ff9ce4f226c7797fbf1bcf24034207315eff3121c11b2d6"
+      "sha256": "4e59ac3e8c44a33465ff14d89fd8debff679d9cda7ab8fce44183947d124c74f"
     },
     {
       "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png",
-      "sha256": "cb6d0769ea8b05fe23da617682be82e69ca8dd0532a2b302cc7c23b71db457b9"
+      "sha256": "e4bad7bae794c9b1a984122ab2dd0c0865858cf43b61bb63ec98153fc70435ed"
     },
     {
       "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png",
-      "sha256": "65d229e4825982c5b08c4c8b46530cf88ed6b8760455b1f2fd37f8bf08cce576"
+      "sha256": "d53c2b5818a1764bcf54af1d214494f853867e7237004dfceb00e5e3e1099bb9"
     },
     {
       "path": "art/icons/equipment/bows/eqp_long_bow-preview.png",
@@ -641,27 +641,27 @@
     },
     {
       "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png",
-      "sha256": "ef49447076d265b377775be690678a147db35f23ff04f18df1e9d2b3a955b39c"
+      "sha256": "cc3a1f9786cf041a5a004c4662d60b225b89195709297d543c83e55ddd4eaa8b"
     },
     {
       "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png",
-      "sha256": "5454e854a5e491d8adcbefb9c220429331d7cb3ab5983fbce104e995ed4ffa7b"
+      "sha256": "86f161538399e45f50b0ba3c14f061e1176675582b6be7f62690093bac951e6a"
     },
     {
       "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png",
-      "sha256": "71b6dc1add5a98faeb1cf02491be41d0ce6faf24584dd1a7ea18c2469cd28d50"
+      "sha256": "4c67fea042d40c265a40dbc76586863d009d046539574e7468f28554f312937a"
     },
     {
       "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png",
-      "sha256": "d8e672c20b629c595852192e78051fa14224bae7bf7d3f293a095dfb5ab0c0f2"
+      "sha256": "e701bd9215068f87f7aec96cdcba038a1e5637084656cc2a00e044d56a9701f8"
     },
     {
       "path": "art/icons/equipment/hammers/eqp_hand_hammer-preview.png",
-      "sha256": "2a09d29237b934260eb6fc7c300a69efb7d32262358d0d5ebf414d124a6cd129"
+      "sha256": "1cf9851334000bce16e0e19c384e733f051fea502573a8651eea50575b53419c"
     },
     {
       "path": "art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png",
-      "sha256": "c8cc09eb6944a86c03e4ad1ba0f428d9088fcda3256d3c034e1996cdca220ff3"
+      "sha256": "83c3fb939dc5623bf333e9121085c5fc2eb874eba04c0b0afabc71aa9064d55d"
     },
     {
       "path": "art/icons/equipment/picks/eqp_alloy_pick-preview.png",
@@ -681,11 +681,11 @@
     },
     {
       "path": "art/icons/equipment/picks/eqp_metal_picknaxe-preview.png",
-      "sha256": "bba73a42f3ae15be620ec170cd64a5ee2dda3d4b956ccc340bc6492f3d03ab59"
+      "sha256": "2ef1d6fb07a1ff4c99752eb60cd23a805f604515c7e6f4949bb427623b3225b5"
     },
     {
       "path": "art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png",
-      "sha256": "b232004fd8bcf234d47672a722c2c97ae9ffab6f8d54ee8e9f66342c64dc0dd2"
+      "sha256": "1112ffb255113e197c3fb8b1a3a1bbff3f17ab3809d77fab9e55c6aa161cbfc3"
     },
     {
       "path": "art/icons/equipment/picks/eqp_stone_pick-preview.png",
@@ -697,11 +697,11 @@
     },
     {
       "path": "art/icons/equipment/spears/eqp_simple_spear-preview.png",
-      "sha256": "b79b20e73767aba5d95103cd588dae46e083e63ac2e7d5588805bb472e0bced3"
+      "sha256": "ea5d973608f7d8e392bd3203dcf562ecdfb27d166e30cdde9bdc0354c3d37733"
     },
     {
       "path": "art/icons/equipment/spears/eqp_simple_spear-thumbnail.png",
-      "sha256": "b97f1771de765835634da7847f2c2edef34aa8d3df6c1d679faa615d9a95727e"
+      "sha256": "39d606f68183e42415a2d0465701933ebd653f1e4bfc1a1302b89ec88acc5e6e"
     },
     {
       "path": "art/icons/resources/01-fiber/res_cotton-preview.png",
@@ -2865,11 +2865,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "d8b7a83ac72e95c893e6f2c462b18e471114ac5f8b3794f1494aa3d96aadeae5"
+      "sha256": "c296fa219a5875ec8e8a079a4bb81ae6d35e61d482e705500f0ad0e3a07c3677"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "498b46ade3fdd2f7fe2301e8251052f66e5fa2d82614628e79d9522d9c00b26a"
+      "sha256": "518dd7fb10ba6fbdbe7573faae96f968eb5e4c0c37e038266bdd33fb339204cc"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2877,7 +2877,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "e502abc72b8de3220123c6bc4a4a3f125554c184439037c4c5f0720210eb8308"
+      "sha256": "3a147adf80a54b9ea528706402486647f5e41ee841f18d855583397ceb019842"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2994,6 +2994,10 @@
     {
       "path": "releases/2026-12-04.2.json",
       "sha256": "7cc60ceede5c0a21b786f182c9b7c1d1fc0d37296476e859f84672619c261e51"
+    },
+    {
+      "path": "releases/2026-12-04.3.json",
+      "sha256": "6340fee90b0418f02e802516d0dd14938b5e00057af183df270b5d54ca6a6543"
     },
     {
       "path": "requirements.txt",

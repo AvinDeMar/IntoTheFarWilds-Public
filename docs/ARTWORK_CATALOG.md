@@ -426,7 +426,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Stone Axe | Metal Axe | Alloy Axe |
 |---|---|---|
-| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=6b28277d2316)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=4870a5db560f) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=55637a3d4687)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=5c04ac08c558) | [![Alloy Axe](../art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png?v=d67c0816d5b1)](../art/icons/equipment/axes/eqp_alloy_axe-preview.png?v=ca849178d74a) |
+| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=4e59ac3e8c44)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=8f2eb090fe40) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=60d5ed89be4b)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=2020b43f8bee) | [![Alloy Axe](../art/icons/equipment/axes/eqp_alloy_axe-thumbnail.png?v=0f15335cbb65)](../art/icons/equipment/axes/eqp_alloy_axe-preview.png?v=b85aa3599c5b) |
 | v001 | v001 | v003 |
 
 [Back to collections](#collections)
@@ -436,7 +436,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Stone Pick | Metal Pick | Alloy Pick | Metal Pick&#x27;n&#x27;Axe |
 |---|---|---|---|
-| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) | [![Metal Pick&#x27;n&#x27;Axe](../art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png?v=b232004fd8bc)](../art/icons/equipment/picks/eqp_metal_picknaxe-preview.png?v=bba73a42f3ae) |
+| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) | [![Metal Pick&#x27;n&#x27;Axe](../art/icons/equipment/picks/eqp_metal_picknaxe-thumbnail.png?v=1112ffb25511)](../art/icons/equipment/picks/eqp_metal_picknaxe-preview.png?v=2ef1d6fb07a1) |
 | v001 | v001 | v001 | v004 |
 
 [Back to collections](#collections)
@@ -446,7 +446,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Hand Hammer | Carpenter&#x27;s Hammer | Blacksmith&#x27;s Hammer |
 |---|---|---|
-| [![Hand Hammer](../art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png?v=c8cc09eb6944)](../art/icons/equipment/hammers/eqp_hand_hammer-preview.png?v=2a09d29237b9) | [![Carpenter&#x27;s Hammer](../art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png?v=d8e672c20b62)](../art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png?v=71b6dc1add5a) | [![Blacksmith&#x27;s Hammer](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png?v=5454e854a5e4)](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png?v=ef49447076d2) |
+| [![Hand Hammer](../art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png?v=83c3fb939dc5)](../art/icons/equipment/hammers/eqp_hand_hammer-preview.png?v=1cf985133400) | [![Carpenter&#x27;s Hammer](../art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png?v=e701bd921506)](../art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png?v=4c67fea042d4) | [![Blacksmith&#x27;s Hammer](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png?v=86f161538399)](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png?v=cc3a1f9786cf) |
 | v001 | v001 | v001 |
 
 [Back to collections](#collections)
@@ -456,7 +456,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Simple Spear | Throwing Axe |
 |---|---|
-| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=b97f1771de76)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=b79b20e73767) | [![Throwing Axe](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=65d229e48259)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=cb6d0769ea8b) |
+| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=39d606f68183)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=ea5d973608f7) | [![Throwing Axe](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=d53c2b5818a1)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=e4bad7bae794) |
 | v002 | v001 |
 
 [Back to collections](#collections)
