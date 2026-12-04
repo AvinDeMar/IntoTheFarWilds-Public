@@ -15,10 +15,10 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Fertilizer](#resources-21-fertilizer) · [Shards](#resources-22-shards) · [Fabric](#resources-23-fabric) · [Leather](#resources-24-leather) · [Glass](#resources-25-glass)
 [Alloy](#resources-26-alloy) · [Soil Additives](#resources-27-soil-additives) · [Royal Currency](#currencies-01-royal) · [Lawless / Pirate Currency](#currencies-02-lawless) · [Faction-Neutral Currency and Valuables](#currencies-03-neutral)
 [Chopped Products](#resources-31-chopper-products) · [Weaved Products](#resources-32-weaved-products) · [Tanned &amp; Dried Products](#resources-33-tanned-dried-products) · [Milled Products](#resources-34-milled-products) · [Mixed Products](#resources-35-mixer-products)
-[Heated Products](#resources-36-kiln-furnace-products) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow) · [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol)
+[Heated Products](#resources-36-kiln-furnace-products) · [Axes](#equipment-axes) · [Picks](#equipment-picks) · [Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged)
+[Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow) · [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol)
 [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery) · [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery)
-[Axes](#equipment-axes) · [Picks](#equipment-picks) · [Bows](#equipment-bows) · [Hammers](#equipment-hammers) · [Structures - Buildings](#structures-structures-buildings)
-[Spears](#equipment-spears)
+[Structures - Buildings](#structures-structures-buildings)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -405,6 +405,56 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
+<a id="equipment-axes"></a>
+## Axes
+
+| Stone Axe | Metal Axe |
+|---|---|
+| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=6b28277d2316)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=4870a5db560f) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=55637a3d4687)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=5c04ac08c558) |
+| v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="equipment-picks"></a>
+## Picks
+
+| Stone Pick | Metal Pick | Alloy Pick |
+|---|---|---|
+| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) |
+| v001 | v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="equipment-hammers"></a>
+## Hammers
+
+| Hand Hammer | Carpenter&#x27;s Hammer | Blacksmith&#x27;s Hammer |
+|---|---|---|
+| [![Hand Hammer](../art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png?v=c8cc09eb6944)](../art/icons/equipment/hammers/eqp_hand_hammer-preview.png?v=2a09d29237b9) | [![Carpenter&#x27;s Hammer](../art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png?v=d8e672c20b62)](../art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png?v=71b6dc1add5a) | [![Blacksmith&#x27;s Hammer](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png?v=5454e854a5e4)](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png?v=ef49447076d2) |
+| v001 | v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="equipment-melee-ranged"></a>
+## Melee / Ranged
+
+| Simple Spear | Throwing Axe |
+|---|---|
+| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=b97f1771de76)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=b79b20e73767) | [![Throwing Axe](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=65d229e48259)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=cb6d0769ea8b) |
+| v002 | v001 |
+
+[Back to collections](#collections)
+
+<a id="equipment-bows"></a>
+## Bows
+
+| Simple Bow | Recurve Bow | Long Bow |
+|---|---|---|
+| [![Simple Bow](../art/icons/equipment/bows/eqp_simple_bow-thumbnail.png?v=a424213ff4a8)](../art/icons/equipment/bows/eqp_simple_bow-preview.png?v=93cbbe2aa71e) | [![Recurve Bow](../art/icons/equipment/bows/eqp_recurve_bow-thumbnail.png?v=4c363887325d)](../art/icons/equipment/bows/eqp_recurve_bow-preview.png?v=b45822cdef09) | [![Long Bow](../art/icons/equipment/bows/eqp_long_bow-thumbnail.png?v=8358e3aafd11)](../art/icons/equipment/bows/eqp_long_bow-preview.png?v=64f8d4e00410) |
+| v001 | v002 | v002 |
+
+[Back to collections](#collections)
+
 <a id="ammunition-bow"></a>
 ## Ammunition - Bow
 
@@ -520,46 +570,6 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
-<a id="equipment-axes"></a>
-## Axes
-
-| Stone Axe | Metal Axe | Throwing Axe (Tomahawk) |
-|---|---|---|
-| [![Stone Axe](../art/icons/equipment/axes/eqp_stone_axe-thumbnail.png?v=6b28277d2316)](../art/icons/equipment/axes/eqp_stone_axe-preview.png?v=4870a5db560f) | [![Metal Axe](../art/icons/equipment/axes/eqp_metal_axe-thumbnail.png?v=55637a3d4687)](../art/icons/equipment/axes/eqp_metal_axe-preview.png?v=5c04ac08c558) | [![Throwing Axe (Tomahawk)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png?v=65d229e48259)](../art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png?v=cb6d0769ea8b) |
-| v001 | v001 | v001 |
-
-[Back to collections](#collections)
-
-<a id="equipment-picks"></a>
-## Picks
-
-| Stone Pick | Metal Pick | Alloy Pick |
-|---|---|---|
-| [![Stone Pick](../art/icons/equipment/picks/eqp_stone_pick-thumbnail.png?v=318a4fe9a6da)](../art/icons/equipment/picks/eqp_stone_pick-preview.png?v=ac6b1f50461e) | [![Metal Pick](../art/icons/equipment/picks/eqp_metal_pick-thumbnail.png?v=f9b339dd1b3f)](../art/icons/equipment/picks/eqp_metal_pick-preview.png?v=1a2c449f1ea6) | [![Alloy Pick](../art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png?v=389c77d42892)](../art/icons/equipment/picks/eqp_alloy_pick-preview.png?v=644e51845cc4) |
-| v001 | v001 | v001 |
-
-[Back to collections](#collections)
-
-<a id="equipment-bows"></a>
-## Bows
-
-| Simple Bow | Recurve Bow | Long Bow |
-|---|---|---|
-| [![Simple Bow](../art/icons/equipment/bows/eqp_simple_bow-thumbnail.png?v=a424213ff4a8)](../art/icons/equipment/bows/eqp_simple_bow-preview.png?v=93cbbe2aa71e) | [![Recurve Bow](../art/icons/equipment/bows/eqp_recurve_bow-thumbnail.png?v=4c363887325d)](../art/icons/equipment/bows/eqp_recurve_bow-preview.png?v=b45822cdef09) | [![Long Bow](../art/icons/equipment/bows/eqp_long_bow-thumbnail.png?v=8358e3aafd11)](../art/icons/equipment/bows/eqp_long_bow-preview.png?v=64f8d4e00410) |
-| v001 | v002 | v002 |
-
-[Back to collections](#collections)
-
-<a id="equipment-hammers"></a>
-## Hammers
-
-| Hand Hammer | Carpenter&#x27;s Hammer | Blacksmith&#x27;s Hammer |
-|---|---|---|
-| [![Hand Hammer](../art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png?v=c8cc09eb6944)](../art/icons/equipment/hammers/eqp_hand_hammer-preview.png?v=2a09d29237b9) | [![Carpenter&#x27;s Hammer](../art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png?v=d8e672c20b62)](../art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png?v=71b6dc1add5a) | [![Blacksmith&#x27;s Hammer](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png?v=5454e854a5e4)](../art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png?v=ef49447076d2) |
-| v001 | v001 | v001 |
-
-[Back to collections](#collections)
-
 <a id="structures-structures-buildings"></a>
 ## Structures - Buildings
 
@@ -572,16 +582,6 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|---|---|---|---|
 | [![Wood Wall](../art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png?v=b7f125729530)](../art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png?v=3dd198c8fc84) | [![White Oak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png?v=9cae741be9ea)](../art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png?v=a8fbd54b04de) | [![Red Cedar Wall](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png?v=267a8a3fcccc)](../art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png?v=5c1b94a90af6) | [![Pitch Pine Wall](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png?v=30096edaa420)](../art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png?v=213f68548943) | [![Bald Cypress Wall](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png?v=4b6f6e27058f)](../art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png?v=4283ebe896b9) | [![Teak Wall](../art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png?v=9a0286d6db6d)](../art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png?v=233ad0547122) | [![Coconut Palm Wall](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png?v=ac48afaef1b4)](../art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png?v=2e5519d37cde) |
 | v003 | v002 | v002 | v002 | v002 | v002 | v002 |
-
-[Back to collections](#collections)
-
-<a id="equipment-spears"></a>
-## Spears
-
-| Simple Spear |
-|---|
-| [![Simple Spear](../art/icons/equipment/spears/eqp_simple_spear-thumbnail.png?v=b97f1771de76)](../art/icons/equipment/spears/eqp_simple_spear-preview.png?v=b79b20e73767) |
-| v002 |
 
 [Back to collections](#collections)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-03.3",
+  "release": "2026-12-03.4",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8152b0a87441f4e0d9b2109fcdcc675323d388de87ebb721200773c526645831"
+      "sha256": "fc1adf523c4a5c065149a442eff5b9e485323870a72ebe336a2f56569d9fc001"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -2809,11 +2809,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "94c240ac5eb123d7d1e2ae1c58f889b54ff853b9575b420b89bd9edcccef094f"
+      "sha256": "30358ffb5cf6549f9ddac58d3300a09ffb145e4e51d11d9982a6bd7eade64f2b"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "8eb2a03c1e8d64d034380e301bf2810cbf1222c6532642d3019055abbfa32440"
+      "sha256": "3ad1bdf95f7543c78f24bddfecbda32020fccbbd0b874b1a504a5d2d288ec2b7"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -2821,7 +2821,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "23ae15dca22384a32f64de9df9498d896454543abb61762668c55db22bc66ef5"
+      "sha256": "0896bcb28286d8517e136765fecf460c8ff141d07611060c833e2c2c674739a4"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -2906,6 +2906,10 @@
     {
       "path": "releases/2026-12-03.3.json",
       "sha256": "bf91da559c0bf0a3c5e1cff4a67ef88e4d0de4b82ac8b2349e872f4384119d56"
+    },
+    {
+      "path": "releases/2026-12-03.4.json",
+      "sha256": "d52b77091f0928ff178fe0335b3002ce0bed2006cd1df95c713540fabcc6294d"
     },
     {
       "path": "requirements.txt",

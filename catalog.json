@@ -23,7 +23,8 @@
     "2026-12-02.1",
     "2026-12-03.1",
     "2026-12-03.2",
-    "2026-12-03.3"
+    "2026-12-03.3",
+    "2026-12-03.4"
   ],
   "items": [
     {
@@ -6819,6 +6820,454 @@
       }
     },
     {
+      "id": "EQP_STONE_AXE",
+      "name": "Stone Axe",
+      "display_name": "Stone Axe",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Axes",
+      "group_slug": "axes",
+      "group_order": 37,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          73,
+          147,
+          993,
+          883
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/axes/eqp_stone_axe-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6b28277d2316aa3d9ff9ce4f226c7797fbf1bcf24034207315eff3121c11b2d6"
+      },
+      "preview": {
+        "path": "art/icons/equipment/axes/eqp_stone_axe-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "4870a5db560fb1f757622312b8ce52d30392bb84c7f3083d8da33f6307ed88e6"
+      }
+    },
+    {
+      "id": "EQP_METAL_AXE",
+      "name": "Metal axe",
+      "display_name": "Metal Axe",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Axes",
+      "group_slug": "axes",
+      "group_order": 37,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          122,
+          181,
+          972,
+          861
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/axes/eqp_metal_axe-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "55637a3d4687fd56d2307a2c65d04d09b3016a0d3483026cf95369b7745adf3f"
+      },
+      "preview": {
+        "path": "art/icons/equipment/axes/eqp_metal_axe-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5c04ac08c558351bee00e930b07399b6cfd926d7eebbe315c25e52f89f70c868"
+      }
+    },
+    {
+      "id": "EQP_STONE_PICK",
+      "name": "Stone Pick",
+      "display_name": "Stone Pick",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Picks",
+      "group_slug": "picks",
+      "group_order": 38,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          295,
+          363,
+          950,
+          887
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": -17.91171918699783
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/picks/eqp_stone_pick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "318a4fe9a6da0c49f4f93f8596767bc82055565c26bd3791dabd0b0f4dc51d13"
+      },
+      "preview": {
+        "path": "art/icons/equipment/picks/eqp_stone_pick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ac6b1f50461e06ffa189d0f78f9d2610f284a7f5bb211801c0ae114547694a4f"
+      }
+    },
+    {
+      "id": "EQP_METAL_PICK",
+      "name": "Metal pick",
+      "display_name": "Metal Pick",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Picks",
+      "group_slug": "picks",
+      "group_order": 38,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          251,
+          267,
+          1046,
+          903
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": -16.784483035555006
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/picks/eqp_metal_pick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f9b339dd1b3f7661e170ea20b366315049c28f6449f5e6acc1a67ab94211b2f4"
+      },
+      "preview": {
+        "path": "art/icons/equipment/picks/eqp_metal_pick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "1a2c449f1ea6599c0d48d63e12b1196beac08a022cd6994fb87dfac7253a6fb6"
+      }
+    },
+    {
+      "id": "EQP_ALLOY_PICK",
+      "name": "Alloy Pick",
+      "display_name": "Alloy Pick",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Picks",
+      "group_slug": "picks",
+      "group_order": 38,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          318,
+          358,
+          988,
+          894
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": -19.798264616644225
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "389c77d4289254bba745d8cf24365796e3bcbc99d78fe02ed3bd97fb668d90dd"
+      },
+      "preview": {
+        "path": "art/icons/equipment/picks/eqp_alloy_pick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "644e51845cc45170b7bb26df23af5c10538a9f9cc7e854a9f87eebdd75ef276b"
+      }
+    },
+    {
+      "id": "EQP_HAND_HAMMER",
+      "name": "Hand Hammer",
+      "display_name": "Hand Hammer",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Hammers",
+      "group_slug": "hammers",
+      "group_order": 39,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          130,
+          987,
+          862
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "c8cc09eb6944a86c03e4ad1ba0f428d9088fcda3256d3c034e1996cdca220ff3"
+      },
+      "preview": {
+        "path": "art/icons/equipment/hammers/eqp_hand_hammer-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2a09d29237b934260eb6fc7c300a69efb7d32262358d0d5ebf414d124a6cd129"
+      }
+    },
+    {
+      "id": "EQP_CARPENTERS_HAMMER",
+      "name": "Carpenter's hammer",
+      "display_name": "Carpenter's Hammer",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Hammers",
+      "group_slug": "hammers",
+      "group_order": 39,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          183,
+          247,
+          883,
+          807
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d8e672c20b629c595852192e78051fa14224bae7bf7d3f293a095dfb5ab0c0f2"
+      },
+      "preview": {
+        "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "71b6dc1add5a98faeb1cf02491be41d0ce6faf24584dd1a7ea18c2469cd28d50"
+      }
+    },
+    {
+      "id": "EQP_BLACKSMITHS_HAMMER",
+      "name": "Blacksmith's hammer",
+      "display_name": "Blacksmith's Hammer",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Hammers",
+      "group_slug": "hammers",
+      "group_order": 39,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          99,
+          169,
+          979,
+          873
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "5454e854a5e491d8adcbefb9c220429331d7cb3ab5983fbce104e995ed4ffa7b"
+      },
+      "preview": {
+        "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ef49447076d265b377775be690678a147db35f23ff04f18df1e9d2b3a955b39c"
+      }
+    },
+    {
+      "id": "EQP_SIMPLE_SPEAR",
+      "name": "Simple spear",
+      "display_name": "Simple Spear",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Melee / Ranged",
+      "group_slug": "melee-ranged",
+      "group_order": 40,
+      "item_order": 0,
+      "version": "v002",
+      "presentation": {
+        "resampling": "float-lanczos",
+        "crop_xyxy_exclusive": [
+          29,
+          132,
+          994,
+          904
+        ]
+      },
+      "publication_version": "2026-12-03.3",
+      "thumbnail": {
+        "path": "art/icons/equipment/spears/eqp_simple_spear-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b97f1771de765835634da7847f2c2edef34aa8d3df6c1d679faa615d9a95727e"
+      },
+      "preview": {
+        "path": "art/icons/equipment/spears/eqp_simple_spear-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b79b20e73767aba5d95103cd588dae46e083e63ac2e7d5588805bb472e0bced3"
+      }
+    },
+    {
+      "id": "EQP_THROWING_AXE_TOMAHAWK",
+      "name": "Throwing axe (tomahawk)",
+      "display_name": "Throwing Axe",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Melee / Ranged",
+      "group_slug": "melee-ranged",
+      "group_order": 40,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          123,
+          175,
+          998,
+          875
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "65d229e4825982c5b08c4c8b46530cf88ed6b8760455b1f2fd37f8bf08cce576"
+      },
+      "preview": {
+        "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "cb6d0769ea8b05fe23da617682be82e69ca8dd0532a2b302cc7c23b71db457b9"
+      }
+    },
+    {
+      "id": "EQP_SIMPLE_BOW",
+      "name": "Simple bow",
+      "display_name": "Simple Bow",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Bows",
+      "group_slug": "bows",
+      "group_order": 41,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          163,
+          250,
+          1003,
+          922
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": 98.23014133448635
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/bows/eqp_simple_bow-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a424213ff4a85752fdb6fc0b8aafb9e4fd6af3da6f6142c2eb34a26784f49587"
+      },
+      "preview": {
+        "path": "art/icons/equipment/bows/eqp_simple_bow-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "93cbbe2aa71ec4f487f9b1e80a6f3b27a09812eab85950bae0831958b3280b93"
+      }
+    },
+    {
+      "id": "EQP_RECURVE_BOW",
+      "name": "Recurve bow",
+      "display_name": "Recurve Bow",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Bows",
+      "group_slug": "bows",
+      "group_order": 41,
+      "item_order": 1,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          277,
+          336,
+          797,
+          752
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": 87.33153855304693
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/bows/eqp_recurve_bow-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4c363887325df2632ec410f3c39b2e95222924f0f134f895c677307500886145"
+      },
+      "preview": {
+        "path": "art/icons/equipment/bows/eqp_recurve_bow-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b45822cdef095dd5152ec7f23f7d82b62205ffa7182c5707bdbf875008c8d7f2"
+      }
+    },
+    {
+      "id": "EQP_LONG_BOW",
+      "name": "Long bow",
+      "display_name": "Long Bow",
+      "kind": "icon",
+      "category": "equipment",
+      "group": "Bows",
+      "group_slug": "bows",
+      "group_order": 41,
+      "item_order": 2,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          266,
+          335,
+          851,
+          803
+        ],
+        "resampling": "float-lanczos",
+        "rotation_degrees_ccw": 95.35126663429986
+      },
+      "publication_version": "2026-12-02.1",
+      "thumbnail": {
+        "path": "art/icons/equipment/bows/eqp_long_bow-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "8358e3aafd11c7d048874ac46ee16ad5001c38aaa5111499890d57efab6e8373"
+      },
+      "preview": {
+        "path": "art/icons/equipment/bows/eqp_long_bow-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "64f8d4e004104187ec7ded08c12452385aaa14aa6c139d57b7b3473b2a85cc33"
+      }
+    },
+    {
       "id": "AMM_SIMPLE_ARROW",
       "name": "simple arrow",
       "display_name": "Simple Arrow",
@@ -6826,7 +7275,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 0,
       "version": "v004",
       "publication_version": "2026-11-23.2",
@@ -6851,7 +7300,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 1,
       "version": "v004",
       "publication_version": "2026-11-23.2",
@@ -6876,7 +7325,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 2,
       "version": "v005",
       "presentation": {
@@ -6909,7 +7358,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 3,
       "version": "v001",
       "presentation": {
@@ -6942,7 +7391,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 4,
       "version": "v006",
       "publication_version": "2026-11-24.2",
@@ -6967,7 +7416,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 5,
       "version": "v005",
       "publication_version": "2026-11-24.2",
@@ -6992,7 +7441,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 6,
       "version": "v006",
       "presentation": {
@@ -7025,7 +7474,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 7,
       "version": "v001",
       "presentation": {
@@ -7058,7 +7507,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 8,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7083,7 +7532,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 9,
       "version": "v006",
       "publication_version": "2026-11-24.2",
@@ -7108,7 +7557,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 10,
       "version": "v005",
       "presentation": {
@@ -7141,7 +7590,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 11,
       "version": "v001",
       "presentation": {
@@ -7174,7 +7623,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 12,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7199,7 +7648,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 13,
       "version": "v004",
       "publication_version": "2026-11-24.2",
@@ -7224,7 +7673,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 14,
       "version": "v004",
       "presentation": {
@@ -7257,7 +7706,7 @@
       "category": "ammunition",
       "group": "Ammunition - Bow",
       "group_slug": "bow",
-      "group_order": 37,
+      "group_order": 43,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -7290,7 +7739,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 12,
       "version": "v006",
       "presentation": {
@@ -7318,7 +7767,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 13,
       "version": "v004",
       "presentation": {
@@ -7346,7 +7795,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 14,
       "version": "v006",
       "presentation": {
@@ -7380,7 +7829,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -7414,7 +7863,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 16,
       "version": "v005",
       "presentation": {
@@ -7442,7 +7891,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 17,
       "version": "v006",
       "presentation": {
@@ -7470,7 +7919,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 18,
       "version": "v007",
       "presentation": {
@@ -7504,7 +7953,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 19,
       "version": "v001",
       "presentation": {
@@ -7538,7 +7987,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 20,
       "version": "v007",
       "presentation": {
@@ -7566,7 +8015,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 21,
       "version": "v006",
       "presentation": {
@@ -7594,7 +8043,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 22,
       "version": "v008",
       "presentation": {
@@ -7628,7 +8077,7 @@
       "category": "ammunition",
       "group": "Ammunition - Crossbow",
       "group_slug": "crossbow",
-      "group_order": 38,
+      "group_order": 44,
       "item_order": 23,
       "version": "v001",
       "presentation": {
@@ -7662,7 +8111,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 21,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -7687,7 +8136,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 22,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -7712,7 +8161,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 23,
       "version": "v003",
       "presentation": {
@@ -7745,7 +8194,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 24,
       "version": "v001",
       "presentation": {
@@ -7778,7 +8227,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 25,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7803,7 +8252,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 26,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7828,7 +8277,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 27,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7853,7 +8302,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 28,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7878,7 +8327,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 29,
       "version": "v001",
       "presentation": {
@@ -7911,7 +8360,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 30,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7936,7 +8385,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 31,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7961,7 +8410,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 32,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -7986,7 +8435,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 33,
       "version": "v003",
       "presentation": {
@@ -8019,7 +8468,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 34,
       "version": "v001",
       "presentation": {
@@ -8052,7 +8501,7 @@
       "category": "ammunition",
       "group": "Ammunition - Ballista",
       "group_slug": "ballista",
-      "group_order": 39,
+      "group_order": 45,
       "item_order": 35,
       "version": "v002",
       "publication_version": "2026-11-24.2",
@@ -8077,14 +8526,14 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Small)",
       "group_slug": "pistol",
-      "group_order": 41,
+      "group_order": 47,
       "item_order": 33,
       "version": "v007",
       "additional_groups": [
         {
           "group": "Ammunition - Firearms (Large)",
           "group_slug": "rifle",
-          "group_order": 42,
+          "group_order": 48,
           "item_order": 33
         }
       ],
@@ -8119,7 +8568,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Small)",
       "group_slug": "pistol",
-      "group_order": 41,
+      "group_order": 47,
       "item_order": 34,
       "version": "v005",
       "presentation": {
@@ -8153,7 +8602,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 42,
+      "group_order": 48,
       "item_order": 35,
       "version": "v005",
       "presentation": {
@@ -8187,7 +8636,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 42,
+      "group_order": 48,
       "item_order": 36,
       "version": "v005",
       "presentation": {
@@ -8221,7 +8670,7 @@
       "category": "ammunition",
       "group": "Ammunition - Firearms (Large)",
       "group_slug": "rifle",
-      "group_order": 42,
+      "group_order": 48,
       "item_order": 37,
       "version": "v005",
       "presentation": {
@@ -8255,7 +8704,7 @@
       "category": "ammunition",
       "group": "Ammunition - Gatling",
       "group_slug": "gatling",
-      "group_order": 43,
+      "group_order": 49,
       "item_order": 38,
       "version": "v002",
       "presentation": {
@@ -8289,7 +8738,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 44,
+      "group_order": 50,
       "item_order": 39,
       "version": "v002",
       "presentation": {
@@ -8323,7 +8772,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 44,
+      "group_order": 50,
       "item_order": 40,
       "version": "v003",
       "publication_version": "2026-11-23.4",
@@ -8348,7 +8797,7 @@
       "category": "ammunition",
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
-      "group_order": 44,
+      "group_order": 50,
       "item_order": 42,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8373,13 +8822,13 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 45,
+      "group_order": 51,
       "item_order": 40,
       "version": "v002",
       "additional_groups": [
         {
           "group": "Ammunition - Large Artillery",
-          "group_order": 46,
+          "group_order": 52,
           "group_slug": "large-artillery",
           "item_order": 40
         }
@@ -8406,13 +8855,13 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 45,
+      "group_order": 51,
       "item_order": 41,
       "version": "v002",
       "additional_groups": [
         {
           "group": "Ammunition - Large Artillery",
-          "group_order": 46,
+          "group_order": 52,
           "group_slug": "large-artillery",
           "item_order": 41
         }
@@ -8448,7 +8897,7 @@
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
       "group_slug": "medium-artillery",
-      "group_order": 45,
+      "group_order": 51,
       "item_order": 43,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8473,7 +8922,7 @@
       "category": "ammunition",
       "group": "Ammunition - Large Artillery",
       "group_slug": "large-artillery",
-      "group_order": 46,
+      "group_order": 52,
       "item_order": 44,
       "version": "v002",
       "publication_version": "2026-11-23.2",
@@ -8498,7 +8947,7 @@
       "category": "ammunition",
       "group": "Ammunition - Large Artillery",
       "group_slug": "large-artillery",
-      "group_order": 46,
+      "group_order": 52,
       "item_order": 45,
       "version": "v002",
       "presentation": {
@@ -8524,420 +8973,6 @@
       }
     },
     {
-      "id": "EQP_STONE_AXE",
-      "name": "Stone Axe",
-      "display_name": "Stone Axe",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Axes",
-      "group_slug": "axes",
-      "group_order": 47,
-      "item_order": 0,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          73,
-          147,
-          993,
-          883
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/axes/eqp_stone_axe-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "6b28277d2316aa3d9ff9ce4f226c7797fbf1bcf24034207315eff3121c11b2d6"
-      },
-      "preview": {
-        "path": "art/icons/equipment/axes/eqp_stone_axe-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "4870a5db560fb1f757622312b8ce52d30392bb84c7f3083d8da33f6307ed88e6"
-      }
-    },
-    {
-      "id": "EQP_METAL_AXE",
-      "name": "Metal axe",
-      "display_name": "Metal Axe",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Axes",
-      "group_slug": "axes",
-      "group_order": 47,
-      "item_order": 1,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          122,
-          181,
-          972,
-          861
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/axes/eqp_metal_axe-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "55637a3d4687fd56d2307a2c65d04d09b3016a0d3483026cf95369b7745adf3f"
-      },
-      "preview": {
-        "path": "art/icons/equipment/axes/eqp_metal_axe-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "5c04ac08c558351bee00e930b07399b6cfd926d7eebbe315c25e52f89f70c868"
-      }
-    },
-    {
-      "id": "EQP_THROWING_AXE_TOMAHAWK",
-      "name": "Throwing axe (tomahawk)",
-      "display_name": "Throwing Axe (Tomahawk)",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Axes",
-      "group_slug": "axes",
-      "group_order": 47,
-      "item_order": 2,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          123,
-          175,
-          998,
-          875
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "65d229e4825982c5b08c4c8b46530cf88ed6b8760455b1f2fd37f8bf08cce576"
-      },
-      "preview": {
-        "path": "art/icons/equipment/axes/eqp_throwing_axe_tomahawk-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "cb6d0769ea8b05fe23da617682be82e69ca8dd0532a2b302cc7c23b71db457b9"
-      }
-    },
-    {
-      "id": "EQP_STONE_PICK",
-      "name": "Stone Pick",
-      "display_name": "Stone Pick",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Picks",
-      "group_slug": "picks",
-      "group_order": 48,
-      "item_order": 0,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          295,
-          363,
-          950,
-          887
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": -17.91171918699783
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/picks/eqp_stone_pick-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "318a4fe9a6da0c49f4f93f8596767bc82055565c26bd3791dabd0b0f4dc51d13"
-      },
-      "preview": {
-        "path": "art/icons/equipment/picks/eqp_stone_pick-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "ac6b1f50461e06ffa189d0f78f9d2610f284a7f5bb211801c0ae114547694a4f"
-      }
-    },
-    {
-      "id": "EQP_METAL_PICK",
-      "name": "Metal pick",
-      "display_name": "Metal Pick",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Picks",
-      "group_slug": "picks",
-      "group_order": 48,
-      "item_order": 1,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          251,
-          267,
-          1046,
-          903
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": -16.784483035555006
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/picks/eqp_metal_pick-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "f9b339dd1b3f7661e170ea20b366315049c28f6449f5e6acc1a67ab94211b2f4"
-      },
-      "preview": {
-        "path": "art/icons/equipment/picks/eqp_metal_pick-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "1a2c449f1ea6599c0d48d63e12b1196beac08a022cd6994fb87dfac7253a6fb6"
-      }
-    },
-    {
-      "id": "EQP_ALLOY_PICK",
-      "name": "Alloy Pick",
-      "display_name": "Alloy Pick",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Picks",
-      "group_slug": "picks",
-      "group_order": 48,
-      "item_order": 2,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          318,
-          358,
-          988,
-          894
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": -19.798264616644225
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/picks/eqp_alloy_pick-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "389c77d4289254bba745d8cf24365796e3bcbc99d78fe02ed3bd97fb668d90dd"
-      },
-      "preview": {
-        "path": "art/icons/equipment/picks/eqp_alloy_pick-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "644e51845cc45170b7bb26df23af5c10538a9f9cc7e854a9f87eebdd75ef276b"
-      }
-    },
-    {
-      "id": "EQP_SIMPLE_BOW",
-      "name": "Simple bow",
-      "display_name": "Simple Bow",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Bows",
-      "group_slug": "bows",
-      "group_order": 49,
-      "item_order": 0,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          163,
-          250,
-          1003,
-          922
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": 98.23014133448635
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/bows/eqp_simple_bow-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "a424213ff4a85752fdb6fc0b8aafb9e4fd6af3da6f6142c2eb34a26784f49587"
-      },
-      "preview": {
-        "path": "art/icons/equipment/bows/eqp_simple_bow-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "93cbbe2aa71ec4f487f9b1e80a6f3b27a09812eab85950bae0831958b3280b93"
-      }
-    },
-    {
-      "id": "EQP_RECURVE_BOW",
-      "name": "Recurve bow",
-      "display_name": "Recurve Bow",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Bows",
-      "group_slug": "bows",
-      "group_order": 49,
-      "item_order": 1,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          277,
-          336,
-          797,
-          752
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": 87.33153855304693
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/bows/eqp_recurve_bow-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "4c363887325df2632ec410f3c39b2e95222924f0f134f895c677307500886145"
-      },
-      "preview": {
-        "path": "art/icons/equipment/bows/eqp_recurve_bow-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "b45822cdef095dd5152ec7f23f7d82b62205ffa7182c5707bdbf875008c8d7f2"
-      }
-    },
-    {
-      "id": "EQP_LONG_BOW",
-      "name": "Long bow",
-      "display_name": "Long Bow",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Bows",
-      "group_slug": "bows",
-      "group_order": 49,
-      "item_order": 2,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          266,
-          335,
-          851,
-          803
-        ],
-        "resampling": "float-lanczos",
-        "rotation_degrees_ccw": 95.35126663429986
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/bows/eqp_long_bow-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "8358e3aafd11c7d048874ac46ee16ad5001c38aaa5111499890d57efab6e8373"
-      },
-      "preview": {
-        "path": "art/icons/equipment/bows/eqp_long_bow-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "64f8d4e004104187ec7ded08c12452385aaa14aa6c139d57b7b3473b2a85cc33"
-      }
-    },
-    {
-      "id": "EQP_HAND_HAMMER",
-      "name": "Hand Hammer",
-      "display_name": "Hand Hammer",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Hammers",
-      "group_slug": "hammers",
-      "group_order": 50,
-      "item_order": 0,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          72,
-          130,
-          987,
-          862
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/hammers/eqp_hand_hammer-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "c8cc09eb6944a86c03e4ad1ba0f428d9088fcda3256d3c034e1996cdca220ff3"
-      },
-      "preview": {
-        "path": "art/icons/equipment/hammers/eqp_hand_hammer-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "2a09d29237b934260eb6fc7c300a69efb7d32262358d0d5ebf414d124a6cd129"
-      }
-    },
-    {
-      "id": "EQP_CARPENTERS_HAMMER",
-      "name": "Carpenter's hammer",
-      "display_name": "Carpenter's Hammer",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Hammers",
-      "group_slug": "hammers",
-      "group_order": 50,
-      "item_order": 1,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          183,
-          247,
-          883,
-          807
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "d8e672c20b629c595852192e78051fa14224bae7bf7d3f293a095dfb5ab0c0f2"
-      },
-      "preview": {
-        "path": "art/icons/equipment/hammers/eqp_carpenters_hammer-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "71b6dc1add5a98faeb1cf02491be41d0ce6faf24584dd1a7ea18c2469cd28d50"
-      }
-    },
-    {
-      "id": "EQP_BLACKSMITHS_HAMMER",
-      "name": "Blacksmith's hammer",
-      "display_name": "Blacksmith's Hammer",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Hammers",
-      "group_slug": "hammers",
-      "group_order": 50,
-      "item_order": 2,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          99,
-          169,
-          979,
-          873
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-02.1",
-      "thumbnail": {
-        "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "5454e854a5e491d8adcbefb9c220429331d7cb3ab5983fbce104e995ed4ffa7b"
-      },
-      "preview": {
-        "path": "art/icons/equipment/hammers/eqp_blacksmiths_hammer-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "ef49447076d265b377775be690678a147db35f23ff04f18df1e9d2b3a955b39c"
-      }
-    },
-    {
       "id": "ART_MARITIME_FOUNDATION_WOOD",
       "name": "Wood Foundation",
       "display_name": "Wood Foundation",
@@ -8945,7 +8980,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 1,
       "version": "v002",
       "presentation": {
@@ -8979,7 +9014,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 2,
       "version": "v001",
       "presentation": {
@@ -9013,7 +9048,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 3,
       "version": "v001",
       "presentation": {
@@ -9047,7 +9082,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 4,
       "version": "v001",
       "presentation": {
@@ -9081,7 +9116,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 5,
       "version": "v001",
       "presentation": {
@@ -9115,7 +9150,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 6,
       "version": "v001",
       "presentation": {
@@ -9149,7 +9184,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 7,
       "version": "v001",
       "presentation": {
@@ -9183,7 +9218,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 8,
       "version": "v003",
       "presentation": {
@@ -9217,7 +9252,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 9,
       "version": "v002",
       "presentation": {
@@ -9251,7 +9286,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 10,
       "version": "v002",
       "presentation": {
@@ -9285,7 +9320,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 11,
       "version": "v002",
       "presentation": {
@@ -9319,7 +9354,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 12,
       "version": "v002",
       "presentation": {
@@ -9353,7 +9388,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 13,
       "version": "v002",
       "presentation": {
@@ -9387,7 +9422,7 @@
       "category": "structures",
       "group": "Structures - Buildings",
       "group_slug": "structures-buildings",
-      "group_order": 51,
+      "group_order": 53,
       "item_order": 14,
       "version": "v002",
       "presentation": {
@@ -9412,40 +9447,6 @@
         "height": 320,
         "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
       }
-    },
-    {
-      "id": "EQP_SIMPLE_SPEAR",
-      "name": "Simple spear",
-      "display_name": "Simple Spear",
-      "kind": "icon",
-      "category": "equipment",
-      "group": "Spears",
-      "group_slug": "spears",
-      "group_order": 52,
-      "item_order": 0,
-      "version": "v002",
-      "presentation": {
-        "resampling": "float-lanczos",
-        "crop_xyxy_exclusive": [
-          29,
-          132,
-          994,
-          904
-        ]
-      },
-      "publication_version": "2026-12-03.3",
-      "thumbnail": {
-        "path": "art/icons/equipment/spears/eqp_simple_spear-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "b97f1771de765835634da7847f2c2edef34aa8d3df6c1d679faa615d9a95727e"
-      },
-      "preview": {
-        "path": "art/icons/equipment/spears/eqp_simple_spear-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "b79b20e73767aba5d95103cd588dae46e083e63ac2e7d5588805bb472e0bced3"
-      }
     }
   ],
   "retired": [
@@ -9456,5 +9457,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-03.3"
+  "latest_release": "2026-12-03.4"
 }
