@@ -33,7 +33,8 @@
     "2026-12-04.1",
     "2026-12-04.2",
     "2026-12-04.3",
-    "2026-12-04.4"
+    "2026-12-04.4",
+    "2026-12-10.1"
   ],
   "items": [
     {
@@ -9060,482 +9061,6 @@
       }
     },
     {
-      "id": "ART_MARITIME_WALL_WOOD",
-      "name": "Wood Wall",
-      "display_name": "Wood Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 1,
-      "version": "v003",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "3dd198c8fc845b0f27116a910393e56f8525c5fcadd9d97216c22d039bb5b68d"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_WHITE_OAK",
-      "name": "White Oak Wall",
-      "display_name": "White Oak Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 2,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "9cae741be9ea16aa2707b3d624bab840289c059edb9848885a2286126968f24c"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "a8fbd54b04de64e1f304d44bbb05864ee1ed99279a94d09e80f916e277e5e088"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_RED_CEDAR",
-      "name": "Red Cedar Wall",
-      "display_name": "Red Cedar Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 3,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "267a8a3fcccc47658b1752a8af9fe8945e633135415cc1cfa628ba81dc4fe2d2"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "5c1b94a90af659c878171153fd64be849b9b60edaec1a1790218a47a06f1aa00"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_PITCH_PINE",
-      "name": "Pitch Pine Wall",
-      "display_name": "Pitch Pine Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 4,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "30096edaa42019f042e2b9a5e84d227efca8b88295d34022171733f6a30f19b8"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "213f685489439f8b5bd5eb3ee77c437e99a0af75722c45bf658a057cbc745a9f"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_BALD_CYPRESS",
-      "name": "Bald Cypress Wall",
-      "display_name": "Bald Cypress Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 5,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "4b6f6e27058f038321cea99d3800fdcbfe5e2d0ba76c369cb08332ef34a12b2d"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "4283ebe896b9422a82e68ad0a23de5809988498d456a46ef4337cf92681734f9"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_TEAK",
-      "name": "Teak Wall",
-      "display_name": "Teak Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 6,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "9a0286d6db6d2e2d3babb2b4aada6081f15f99e2ca8c5325bcb512b2f3a8f986"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "233ad0547122a86c83c5677d4609cd21e6b1bbb9827a8e58ac86d84e9a327e62"
-      }
-    },
-    {
-      "id": "ART_MARITIME_WALL_COCONUT_PALM",
-      "name": "Coconut Palm Wall",
-      "display_name": "Coconut Palm Wall",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Wall",
-      "group_slug": "building-wall",
-      "group_order": 55,
-      "item_order": 7,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          82,
-          170,
-          942,
-          858
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "ac48afaef1b458b96e2975f75f85d818f67d68f333d43691cda851e64fd53c20"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_WOOD",
-      "name": "Wood Foundation",
-      "display_name": "Wood Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 1,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          72,
-          188,
-          952,
-          892
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "26d565cb192731056b6ef1c352b9a5922759e2d752bf5c7bdd70889a6103f599"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "9cca33391131aa189922bac20c997aa7b74fa3abf5bbf945822ad2b949f72b9d"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_WHITE_OAK",
-      "name": "White Oak Foundation",
-      "display_name": "White Oak Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 2,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          71,
-          188,
-          951,
-          892
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "a19760f54128dabd8675a26f502f7a433fe3619294e80222deb0afb986810157"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "6d6bd67d231dacfaf645379ca4c593c9eca4fa52d067becb5a6c14b21117ba18"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_RED_CEDAR",
-      "name": "Red Cedar Foundation",
-      "display_name": "Red Cedar Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 3,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          71,
-          189,
-          951,
-          893
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "740494653dbd57e88831ecd65d9ba6e6aae3a3cfe9928f5e76910c67ef7b2311"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "526abda9a596114cf6aa994c40f26bd78b4728438d1cfc28c8ce77f59c61030f"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_PITCH_PINE",
-      "name": "Pitch Pine Foundation",
-      "display_name": "Pitch Pine Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 4,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          71,
-          189,
-          951,
-          893
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "3b96079f1417e4e770f0cfdf3d5bcb991d0e96883c873378f8e120617bc21b8b"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "c520ed271cfd63045f4410794e03aab62734bf0f52a659d44775229c895b615f"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_BALD_CYPRESS",
-      "name": "Bald Cypress Foundation",
-      "display_name": "Bald Cypress Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 5,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          72,
-          188,
-          952,
-          892
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "d5b17e68cc7f9e0fe33ee4722c2c04c611e0571be8396d865438aa2269146b30"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "955d905edbb4c57e1d5482ab1e393f01dc4b5cd305168859715255b48c2e6a0a"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_TEAK",
-      "name": "Teak Foundation",
-      "display_name": "Teak Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 6,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          71,
-          189,
-          951,
-          893
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "c73326eac623c1229d4fb74293e7a56aefdd7a7ce98efce8a340c6464eb280e1"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "862b2e43af204ba46b072424e24cd29992af6d7058900febd7b82d777891741b"
-      }
-    },
-    {
-      "id": "ART_MARITIME_FOUNDATION_COCONUT_PALM",
-      "name": "Coconut Palm Foundation",
-      "display_name": "Coconut Palm Foundation",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Structure - Building / Foundation",
-      "group_slug": "building-foundation",
-      "group_order": 56,
-      "item_order": 7,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          72,
-          188,
-          952,
-          892
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-03.1",
-      "thumbnail": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "cb320ed08ef4c65d33922cd8b0648979c013ae5eb67a0d310f4ee7fc214d244b"
-      },
-      "preview": {
-        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "9f55ad94f335a15fd8a29b0513b2c9c53071e3075daa14772ee8e16c5a1d0e7e"
-      }
-    },
-    {
       "id": "STR_BOATHOUSE",
       "name": "Boathouse",
       "display_name": "Boathouse",
@@ -9704,6 +9229,3338 @@
         "height": 320,
         "sha256": "52488d9228c1f39b311df04a00b5cbb29ba92efec016faf5107c66f91bbc4447"
       }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR",
+      "name": "thatch floor",
+      "display_name": "Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          201,
+          929,
+          869
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f3f3d5430f83176452104611bc41f5353c3a8a500c451b3c8661aaf9cf04397c"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "af47ba081e5a78f6fbbfc971be1d74217b7183a4089b9db8a8b7b4c5bbb52750"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_STRAW",
+      "name": "straw thatch floor",
+      "display_name": "Straw Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          201,
+          929,
+          869
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_straw-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "344987cb29695454e178901ed1f875d1fb86928cfd8f47b200f1d4c3280297d3"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_straw-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "7320926a8065415f221a2a5c4c2c9a5fc7d51df2282d5e760cb3c2fabaf8771d"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_RIVER_REED",
+      "name": "river reed thatch floor",
+      "display_name": "River Reed Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          202,
+          929,
+          870
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_river_reed-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6151fd26dbc3c6a151a6a1a9989d3634e89e27129008db3577054abfe09c1b8e"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_river_reed-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c2dcd29409ca97f583db674f6b77a61af190dbb7ebed6cfb98c09ddb0821b2b9"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_PALM_FRONDS",
+      "name": "palm fronds thatch floor",
+      "display_name": "Palm Fronds Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 3,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          201,
+          929,
+          869
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_palm_fronds-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d320ff40f9119887bd2c47262ab3f7897ab0f1bc0bd0f562de490e81e9cf9c6d"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_palm_fronds-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "034cb2c90ee59670ea15f4cae67b70b4ee51dcb52b56e98c44d16b96547eaaa7"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_CANE_STALKS",
+      "name": "cane stalks thatch floor",
+      "display_name": "Cane Stalks Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 4,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          202,
+          929,
+          870
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_cane_stalks-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d2a2a1cd46851114973c36c9649353418d96b711d924d3fd9286df45628bb6b3"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_cane_stalks-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b2a54f5771d3d1e0fc3ab0c7b57aadbdad21afa045c63f530d2c7ebf45f0ef6a"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_BARK_STRIPS",
+      "name": "bark strips thatch floor",
+      "display_name": "Bark Strips Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 5,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          94,
+          200,
+          929,
+          868
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_bark_strips-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "142e525413e4b345752ef899a422f7dae75f937b6fe5c893daeff7a2d5b81b1d"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_bark_strips-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5ce899c464ef52d4380f930b64eef6766b8582ddeb90c4b5c2ad094b691f9708"
+      }
+    },
+    {
+      "id": "STR_THATCH_CEILING_FLOOR_BRUSHWOOD",
+      "name": "brushwood thatch floor",
+      "display_name": "Brushwood Thatch Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 6,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          93,
+          202,
+          928,
+          870
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_brushwood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6c19d690d0c32d74a42a0bcaabe6a70a992299288c1f891d3c168b07b0074d1a"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_brushwood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c8cb9a69a40b27d3c06fa4cb1cd9c0a3055bec6565bd23de9b47aff63b70d841"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL",
+      "name": "thatch wall",
+      "display_name": "Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 7,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          175,
+          942,
+          863
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "2dd97b09b1e36bd4942c971785210efe0dd66789b7c2866a50f6b6e8154bf6e8"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3f64ca0dc69e77b326cedd7cb08bb70bde651211024ae71ece4f5da8805dfeaf"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_STRAW",
+      "name": "straw thatch wall",
+      "display_name": "Straw Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 8,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          175,
+          942,
+          863
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_straw-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ae145d555a9397f4501a9dc9afcd1f3345b6fe442552bf256ea9595a4b5ab9a1"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_straw-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "f01aca08c862e54f6eea53b1596d7baebb638f59bedf8062b1c51e7646b7971b"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_RIVER_REED",
+      "name": "river reed thatch wall",
+      "display_name": "River Reed Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 9,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          79,
+          173,
+          944,
+          865
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_river_reed-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "20337e3a057a26d9839c05e24b9d882bf92ee726e033b0fab914f94332eafa11"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_river_reed-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "564e9b14eb70e2cbaaaf923088161ade2bbffcac9d43464e8609aaa5499fe264"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_PALM_FRONDS",
+      "name": "palm fronds thatch wall",
+      "display_name": "Palm Fronds Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 10,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          80,
+          173,
+          945,
+          865
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_palm_fronds-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "dccc4b5975322e45f8ebd7b48e59db41f33e4e3758d6ea6739aea2e5873a94e7"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_palm_fronds-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "cf77660174db94e125768a4782a8779e3f5b902dc2db92137854be9c783f9df2"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_CANE_STALKS",
+      "name": "cane stalks thatch wall",
+      "display_name": "Cane Stalks Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 11,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          78,
+          172,
+          943,
+          864
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_cane_stalks-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "7852e7e56ef458017cd5312536411462f95671c301986f38d8aeaaf7ab3881ba"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_cane_stalks-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3b28639fd33f46b4b5c03d77de1364ee7dcf40a4dcf6662d7a5982b28a893f21"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_BARK_STRIPS",
+      "name": "bark strips thatch wall",
+      "display_name": "Bark Strips Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 12,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          79,
+          173,
+          944,
+          865
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_bark_strips-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "207a8194805a8982ed4fbf0af222fad62c70388c69bf933a58b077cf88e74242"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_bark_strips-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "795b995df03267c529641496f2095918d57bd991317ea377f526e0bb0ca1a9b7"
+      }
+    },
+    {
+      "id": "STR_THATCH_WALL_BRUSHWOOD",
+      "name": "brushwood thatch wall",
+      "display_name": "Brushwood Thatch Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 13,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          175,
+          942,
+          863
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_brushwood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a1789b85032c364e8643450e648872e9a2541f19cb509c1266954b371d1b9a8a"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_wall_brushwood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a74f81d25bc12691c962f173f95400bbc1a0388e36c49b8a785cb7e76c31b7ce"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION",
+      "name": "thatch foundation",
+      "display_name": "Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 14,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          149,
+          267,
+          869,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "00aad0b6fd52473a6c0ddb7c551da20710e3b753ac3a67acd7e54d9a2bf554d9"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "1d29fa7cfe5e78023636048c7a387c882f3e21fb85337393e9338ed243bc7469"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_STRAW",
+      "name": "straw thatch foundation",
+      "display_name": "Straw Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 15,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          150,
+          267,
+          870,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_straw-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "64e344061108aafd0ab0bd5c600d674710963d6e4195fa510e36d629f531c731"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_straw-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "58857f4fed869580db01a1f81b059f4d3d884921ba6d488ef683a867bc4e71a4"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_RIVER_REED",
+      "name": "river reed thatch foundation",
+      "display_name": "River Reed Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 16,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          149,
+          267,
+          869,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_river_reed-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "312613f8b68e40ded80544c7281c5f0fe3e7e5b08e04d7714616f7fa16dc73df"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_river_reed-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "aa9aefe0ad5929789063e35c4dd7459015448cf3d8721793bc894c517d8bb72c"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_PALM_FRONDS",
+      "name": "palm fronds thatch foundation",
+      "display_name": "Palm Fronds Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 17,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          150,
+          267,
+          870,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_palm_fronds-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d2838c4deb300536ce3f44a67ba19a87f8594246e7f4eff6f58570d0cdc6b44b"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_palm_fronds-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3b2f527e7a05a743ecf1265fc6f471638111ef3c2d871ebaf19fa1e8e751ef7b"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_CANE_STALKS",
+      "name": "cane stalks thatch foundation",
+      "display_name": "Cane Stalks Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 18,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          150,
+          267,
+          870,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_cane_stalks-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "782e81cfc59942541fa66a921486e1b0a2a2b22dbd4eade4e02f9d9e27c85ca9"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_cane_stalks-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "54c0a4db3ac86c192d365461ad3077a6d8eddbb425d8baffe9f6f4b666ac3615"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_BARK_STRIPS",
+      "name": "bark strips thatch foundation",
+      "display_name": "Bark Strips Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 19,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          150,
+          268,
+          870,
+          844
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_bark_strips-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "066ac1dae372c20abc981a7085f77373d30294466f1ed3f2a18244d7dc58853b"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_bark_strips-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c743d826ffe340adf67186610b793e58852c66cdffd89017b58c3241c8e7ba49"
+      }
+    },
+    {
+      "id": "STR_THATCH_FOUNDATION_BRUSHWOOD",
+      "name": "brushwood thatch foundation",
+      "display_name": "Brushwood Thatch Foundation (Raised)",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Thatch",
+      "group_slug": "thatch",
+      "group_order": 59,
+      "item_order": 20,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          150,
+          267,
+          870,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_brushwood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a29e0b887d3cf2328739db998e62c5bb387cfaa5b0367b3d6e9513ac3565da0c"
+      },
+      "preview": {
+        "path": "art/icons/structures/thatch/str_thatch_foundation_brushwood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "fb9617fab23bb3900c3cdaa017e9c381b80912cd34c36e6fa762e77d1c298fbf"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_WOOD",
+      "name": "Wood Wall",
+      "display_name": "Wood Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 0,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b7f1257295308cb29f3b3c573378183f80c18f1d34838de8735ec4a945c447ff"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3dd198c8fc845b0f27116a910393e56f8525c5fcadd9d97216c22d039bb5b68d"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_WHITE_OAK",
+      "name": "White Oak Wall",
+      "display_name": "White Oak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 1,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9cae741be9ea16aa2707b3d624bab840289c059edb9848885a2286126968f24c"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a8fbd54b04de64e1f304d44bbb05864ee1ed99279a94d09e80f916e277e5e088"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_RED_CEDAR",
+      "name": "Red Cedar Wall",
+      "display_name": "Red Cedar Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 2,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "267a8a3fcccc47658b1752a8af9fe8945e633135415cc1cfa628ba81dc4fe2d2"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5c1b94a90af659c878171153fd64be849b9b60edaec1a1790218a47a06f1aa00"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_PITCH_PINE",
+      "name": "Pitch Pine Wall",
+      "display_name": "Pitch Pine Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 3,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "30096edaa42019f042e2b9a5e84d227efca8b88295d34022171733f6a30f19b8"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "213f685489439f8b5bd5eb3ee77c437e99a0af75722c45bf658a057cbc745a9f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_BALD_CYPRESS",
+      "name": "Bald Cypress Wall",
+      "display_name": "Bald Cypress Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 4,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4b6f6e27058f038321cea99d3800fdcbfe5e2d0ba76c369cb08332ef34a12b2d"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "4283ebe896b9422a82e68ad0a23de5809988498d456a46ef4337cf92681734f9"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_TEAK",
+      "name": "Teak Wall",
+      "display_name": "Teak Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 5,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9a0286d6db6d2e2d3babb2b4aada6081f15f99e2ca8c5325bcb512b2f3a8f986"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "233ad0547122a86c83c5677d4609cd21e6b1bbb9827a8e58ac86d84e9a327e62"
+      }
+    },
+    {
+      "id": "ART_MARITIME_WALL_COCONUT_PALM",
+      "name": "Coconut Palm Wall",
+      "display_name": "Coconut Palm Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 6,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          82,
+          170,
+          942,
+          858
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ac48afaef1b458b96e2975f75f85d818f67d68f333d43691cda851e64fd53c20"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2e5519d37cdee569e51487ea18c00ef644ec6fadb8fe7ab7eddd2cc5d512564b"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_WOOD",
+      "name": "Wood Foundation",
+      "display_name": "Wood Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 7,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "26d565cb192731056b6ef1c352b9a5922759e2d752bf5c7bdd70889a6103f599"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9cca33391131aa189922bac20c997aa7b74fa3abf5bbf945822ad2b949f72b9d"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_WHITE_OAK",
+      "name": "White Oak Foundation",
+      "display_name": "White Oak Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 8,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          188,
+          951,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a19760f54128dabd8675a26f502f7a433fe3619294e80222deb0afb986810157"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "6d6bd67d231dacfaf645379ca4c593c9eca4fa52d067becb5a6c14b21117ba18"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_RED_CEDAR",
+      "name": "Red Cedar Foundation",
+      "display_name": "Red Cedar Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 9,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "740494653dbd57e88831ecd65d9ba6e6aae3a3cfe9928f5e76910c67ef7b2311"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "526abda9a596114cf6aa994c40f26bd78b4728438d1cfc28c8ce77f59c61030f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_PITCH_PINE",
+      "name": "Pitch Pine Foundation",
+      "display_name": "Pitch Pine Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 10,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "3b96079f1417e4e770f0cfdf3d5bcb991d0e96883c873378f8e120617bc21b8b"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c520ed271cfd63045f4410794e03aab62734bf0f52a659d44775229c895b615f"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_BALD_CYPRESS",
+      "name": "Bald Cypress Foundation",
+      "display_name": "Bald Cypress Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 11,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d5b17e68cc7f9e0fe33ee4722c2c04c611e0571be8396d865438aa2269146b30"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "955d905edbb4c57e1d5482ab1e393f01dc4b5cd305168859715255b48c2e6a0a"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_TEAK",
+      "name": "Teak Foundation",
+      "display_name": "Teak Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 12,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          189,
+          951,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "c73326eac623c1229d4fb74293e7a56aefdd7a7ce98efce8a340c6464eb280e1"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "862b2e43af204ba46b072424e24cd29992af6d7058900febd7b82d777891741b"
+      }
+    },
+    {
+      "id": "ART_MARITIME_FOUNDATION_COCONUT_PALM",
+      "name": "Coconut Palm Foundation",
+      "display_name": "Coconut Palm Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 13,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          72,
+          188,
+          952,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "cb320ed08ef4c65d33922cd8b0648979c013ae5eb67a0d310f4ee7fc214d244b"
+      },
+      "preview": {
+        "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9f55ad94f335a15fd8a29b0513b2c9c53071e3075daa14772ee8e16c5a1d0e7e"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR",
+      "name": "half-timber floor",
+      "display_name": "Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 0,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          228,
+          884,
+          824
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "41477327cb3bcc67c97bd021ce527dae6bf13c41cfdbdb68686a36b43a496b86"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "67f640fb1c6cdaf0e6f8f6fb233bc5f51a3c7a2818b89921dfcfbc6970e1aac6"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_WHITE_OAK_TIMBER",
+      "name": "White Oak Timber half-timber floor",
+      "display_name": "White Oak Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          138,
+          227,
+          883,
+          823
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_white_oak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "0da84cc1f7bf843ce48733d910059799a49a1f8085ddf3b674ede1d53ab55eec"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_white_oak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5dd2e32f241b73cde202f06034cbff5d8f0f2d90ca60045f6203f69dd0de0423"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_RED_CEDAR_TIMBER",
+      "name": "Red Cedar Timber half-timber floor",
+      "display_name": "Red Cedar Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          227,
+          884,
+          823
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_red_cedar_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "229ad7c3d357c182a0fec6dff0baa68a5153816b3ae3caae980c2681584735e5"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_red_cedar_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "235dc0545fc539c03a7aee76d6374ff56f605a547e8a55d548d6090daf3ad41f"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_PITCH_PINE_TIMBER",
+      "name": "Pitch Pine Timber half-timber floor",
+      "display_name": "Pitch Pine Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 3,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          228,
+          884,
+          824
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_pitch_pine_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "61903f7c063198f884eb8f2846dddddd2910711d74733c5f4697ee04a641af49"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_pitch_pine_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "d040ae8481aa0a0042df5e1dd03d1a7ab22fa85a6fe9c3d989fe4e701928dce0"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_BALD_CYPRESS_TIMBER",
+      "name": "Bald Cypress Timber half-timber floor",
+      "display_name": "Bald Cypress Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 4,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          228,
+          884,
+          824
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_bald_cypress_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "241b952e470bef6752a11f5014e19869babeedf75e24516a66789dfe7f6ae959"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_bald_cypress_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9883588cf76a43b35bc9a75aff9da3c5394b1ff445142b6a9c9949ead3b1d8f5"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_TEAK_TIMBER",
+      "name": "Teak Timber half-timber floor",
+      "display_name": "Teak Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 5,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          228,
+          884,
+          824
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_teak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6dfba8612ceb15e13fa83c2d968305b57d43d94766e5e7b5b97fa661650a7938"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_teak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "f08075f54070a6c6790e8bb9f239619b5e9398a6335ecdcc2bfed2c83e8c1957"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_CEILING_FLOOR_COCONUT_PALM_TIMBER",
+      "name": "Coconut Palm Timber half-timber floor",
+      "display_name": "Coconut Palm Timber Half-Timber Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 6,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          228,
+          884,
+          824
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_coconut_palm_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "53e6a09b3dc63b9dbb6d0e80ce3e01f80d412f5ff1962556ce5ec0bcad852a70"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_coconut_palm_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3e9c9c50d5f4a3586847920d78fa5b5bbbb57a8cc4870abdd31b70a686f17e02"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL",
+      "name": "half-timber wall",
+      "display_name": "Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 7,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          65,
+          159,
+          955,
+          871
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "71bbcd3cd8a39035a73eef04f83da047addf316768ed186388898a6f31b760f3"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "eda08d91376e9d39fe065ac2bba2778a470eea4251be9d1e16bcb4576784ec5e"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_WHITE_OAK_TIMBER",
+      "name": "White Oak Timber half-timber wall",
+      "display_name": "White Oak Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 8,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          62,
+          157,
+          957,
+          873
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_white_oak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "abc3e45177cfbaaab8028195470a6025b2b658b47234f7dc4cfada32adbda7ed"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_white_oak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "60f2dc46ba0cfa39a7cfe74910d4f99bd39a204aaa89a65c14f80005c4a7209b"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_RED_CEDAR_TIMBER",
+      "name": "Red Cedar Timber half-timber wall",
+      "display_name": "Red Cedar Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 9,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          62,
+          157,
+          957,
+          873
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_red_cedar_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "13c89ae1f4b82457fdd953deeb017bf48fbc7b0d88275fa85ba8265796ee4df2"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_red_cedar_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3653ec8aba56aed71efc03ce170cc9d0ea4bfb9a15aaf9760a2c4c18c2944506"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_PITCH_PINE_TIMBER",
+      "name": "Pitch Pine Timber half-timber wall",
+      "display_name": "Pitch Pine Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 10,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          65,
+          160,
+          955,
+          872
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_pitch_pine_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "34cca11e700e1261e945edbf579ca943df1b9ebf2742c9fbc9bd47b1d692cd56"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_pitch_pine_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "0b47348758c9decaffa25784747e87f8996290214e4adf2bb102949cf45d076f"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_BALD_CYPRESS_TIMBER",
+      "name": "Bald Cypress Timber half-timber wall",
+      "display_name": "Bald Cypress Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 11,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          63,
+          158,
+          958,
+          874
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_bald_cypress_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a2ff50882b0315b6918aa453c8b19fb19a6fb2f46c1e0413b737314d8ff9b2d0"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_bald_cypress_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2a6c6cde442c0b2234f01c3e5323203d88e82a83fa70d7eb969baf15056c802e"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_TEAK_TIMBER",
+      "name": "Teak Timber half-timber wall",
+      "display_name": "Teak Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 12,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          63,
+          157,
+          958,
+          873
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_teak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "5f0b7dd14b4d7e0f56cad47e16baf1b3f7f063b8a9e893d6e2fbab9ac779f2a9"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_teak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "f6accc123bf5cabadd4794f70572eff9dcf77bf6a4378dcee8d895cf565ea6fb"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_WALL_COCONUT_PALM_TIMBER",
+      "name": "Coconut Palm Timber half-timber wall",
+      "display_name": "Coconut Palm Timber Half-Timber Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 13,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          62,
+          157,
+          957,
+          873
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_coconut_palm_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "8ac3a41af5c0a4930e53a2f2690422ef11e7c5859061d5430b83d2addf534fe6"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_wall_coconut_palm_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "0806431944c1381060ecee4711f15853f362c0894bbb8777e219230c2ef5a99d"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION",
+      "name": "half-timber foundation",
+      "display_name": "Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 14,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          129,
+          257,
+          894,
+          869
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "49edbdd361157bd16932274533718fd9c6d0aea091599da642401e50384d5f4a"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "8f707346da5c9a33a3a98d0ebce8cbbf958901f248f1cc59b6849e453f55164e"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_WHITE_OAK_TIMBER",
+      "name": "White Oak Timber half-timber foundation",
+      "display_name": "White Oak Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 15,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          127,
+          256,
+          897,
+          872
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_white_oak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f0aabf7313ebfd91e2ddf0aa93ceb6246a9725c1a122683a25f9da902f8019b1"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_white_oak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "aca98c0acceb3500f56beb7da7af18c7faa6d010a0f7ba96684b4b9bc50008eb"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_RED_CEDAR_TIMBER",
+      "name": "Red Cedar Timber half-timber foundation",
+      "display_name": "Red Cedar Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 16,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          127,
+          256,
+          897,
+          872
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_red_cedar_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d156cad2e476c89944a9dfdd641d54b5cf0a5a52c62e572eaac5b4808e0b838f"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_red_cedar_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "8681efffef69553e891b3acc68e61f6f656dbccdee6cded31557d2a66201083e"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_PITCH_PINE_TIMBER",
+      "name": "Pitch Pine Timber half-timber foundation",
+      "display_name": "Pitch Pine Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 17,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          127,
+          255,
+          897,
+          871
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_pitch_pine_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "8ccfddc87412d55910e8bd0c1562d4ef252702889edf6a2c95e5f0a223ea9716"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_pitch_pine_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "8cff248fe10a62a1d565e9e6570ed50728ee9fe92730d09d3f43e4a186e6c25f"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_BALD_CYPRESS_TIMBER",
+      "name": "Bald Cypress Timber half-timber foundation",
+      "display_name": "Bald Cypress Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 18,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          127,
+          256,
+          897,
+          872
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_bald_cypress_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ba5e5a38e213eaea3470a87e2373e30cbcd31a5549489a09d8647dc9cdbb9b66"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_bald_cypress_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "40559abce5bc17c2d95b0fd2bdccaacd59c41b55baf12537b1a1955867c58bd9"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_TEAK_TIMBER",
+      "name": "Teak Timber half-timber foundation",
+      "display_name": "Teak Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 19,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          129,
+          258,
+          894,
+          870
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_teak_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9cfc7a1fff177d15ff460f9e4cefedfeb0c1fa9f893282a64bfa8e42f269d834"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_teak_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "f26983af45ab0d5de56c2f6b32155ff42112cd5d6f25a5b16954259a66ee0bbd"
+      }
+    },
+    {
+      "id": "STR_HALF_TIMBER_FOUNDATION_COCONUT_PALM_TIMBER",
+      "name": "Coconut Palm Timber half-timber foundation",
+      "display_name": "Coconut Palm Timber Half-Timber Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Half-Timber",
+      "group_slug": "half-timber",
+      "group_order": 61,
+      "item_order": 20,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          127,
+          255,
+          897,
+          871
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_coconut_palm_timber-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "0f7a1fba1d5b0760e70f3ce82284ac5275972c6fc49389fc2e8b733d0e5b071c"
+      },
+      "preview": {
+        "path": "art/icons/structures/half-timber/str_half_timber_foundation_coconut_palm_timber-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "56b42323736d3a083d6993ed3282cbbf8a9ea6fe148c76e06c59a34f4c59e06d"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR",
+      "name": "cobble floor",
+      "display_name": "Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          117,
+          200,
+          907,
+          832
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f5e7563a045ebd54bad92b48ef27385d015b5e7f7b54e334d95488cce89dc635"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "d4386759f1b24591c746163b28520f274555e80babb62d59c372b79100c1ca02"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_LIMESTONE",
+      "name": "limestone cobble floor",
+      "display_name": "Limestone Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          117,
+          200,
+          907,
+          832
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_limestone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "1df0c25f0f37882c8015fa5ca68aafbbb1831ac8e4cb208622be9504796be476"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_limestone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "2803edc13c588bee7c42501c825414af3581dfa60fbac2d462eda8921a4c16e3"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_SANDSTONE",
+      "name": "sandstone cobble floor",
+      "display_name": "Sandstone Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          116,
+          200,
+          906,
+          832
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_sandstone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "508d27b8c2544480eea74c56e490ada0b2006305f2cc72e1b22daaadd5f7f885"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_sandstone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a4be9baa25cbff3339bf0c1133bcab3c308f038a05d5a9dc9a5036ab63e288ce"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_GRANITE",
+      "name": "granite cobble floor",
+      "display_name": "Granite Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 3,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          119,
+          203,
+          904,
+          831
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_granite-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6149b8b4fb69aeb571c6974a657b945aed52f086d2ae4a14c029c17296ef5c69"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_granite-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ec376fa201184d68b50987984c62fcbaa92466a4a886fda119cb9d3215ff3711"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_BASALT",
+      "name": "basalt cobble floor",
+      "display_name": "Basalt Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 4,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          117,
+          201,
+          907,
+          833
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_basalt-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4c6f6694f9704332194b60a9e80bbc55887f970276069849825c27f105a16df5"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_basalt-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "7721c7ac9bf3830767c739be039445b53fe9b1622c20e2f3eca8adb208076569"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_TRAVERTINE",
+      "name": "travertine cobble floor",
+      "display_name": "Travertine Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 5,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          117,
+          200,
+          907,
+          832
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_travertine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "42defce537f9e254c201e90b89a00772f9e8cab6b4114f2f4970c6352946585c"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_travertine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "3b08c9381946df9e16dc43b2c4534a12f298e33fb4ea83c495fc692eec3431af"
+      }
+    },
+    {
+      "id": "STR_COBBLE_CEILING_FLOOR_ONYX",
+      "name": "onyx cobble floor",
+      "display_name": "Onyx Cobble Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 6,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          119,
+          203,
+          904,
+          831
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_onyx-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "5c9b54fdb9ecf1890d14e4665a189a4c709b808e19a4be95e14fad05651cbf84"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_onyx-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "98fc7a23b136191e2d01015be32a9f4739f0cc19578541afb3ebcafc250eeba6"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL",
+      "name": "cobble wall",
+      "display_name": "Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 7,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          54,
+          154,
+          969,
+          886
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "272c8d4932122d2ac2fb207737235de2416e36a46316395f10237aa9a95fa0dc"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "206f9c53a31092c97be53a49b3907b2a0c4f6100f7bf817d4e260b6c50b5f26d"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_LIMESTONE",
+      "name": "limestone cobble wall",
+      "display_name": "Limestone Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 8,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          26,
+          113,
+          996,
+          889
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_limestone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ed4fe89b770460665fc2ed321174e980043522249716f810b3d383170fe370c5"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_limestone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "be17f2fb6bb286dfa0035b7bd6f0da32fc83a6c9ea210769588eb80624b3f900"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_SANDSTONE",
+      "name": "sandstone cobble wall",
+      "display_name": "Sandstone Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 9,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          55,
+          154,
+          970,
+          886
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_sandstone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f45bf102968aeefa83910d0061401614ccccaaf40bbf1a233e66fa85d48f8eb1"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_sandstone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "45bd37d2a8b57ee60a7cb8171806fe0e147f4dfa5159fda93c7374173733beda"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_GRANITE",
+      "name": "granite cobble wall",
+      "display_name": "Granite Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 10,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          57,
+          156,
+          967,
+          884
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_granite-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "74d7536606f1558d287e72817968ffa507be2b13717c1d93d21e0f78fa2943b3"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_granite-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "54e82db828ba1995989ce17b6576d3d7689fd6b3a31c9e272daf5ee835e647b8"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_BASALT",
+      "name": "basalt cobble wall",
+      "display_name": "Basalt Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 11,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          55,
+          154,
+          970,
+          886
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_basalt-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "c3210454048af226ec6b2de986d6e8a0c31a14e176d8378cafa8821798f41f9d"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_basalt-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a4abc22e7bdb35673b8db46a061ea8f4193fd943e864601e5f3f116c6800fa3a"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_TRAVERTINE",
+      "name": "travertine cobble wall",
+      "display_name": "Travertine Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 12,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          150,
+          967,
+          886
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_travertine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a0a061d857a3b9e3b408ef211faa92725f3439904898a432b7be914efe99eb6c"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_travertine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "451630674714181ea82311f18be4167e0bef8af2523de214c178365fa6332c53"
+      }
+    },
+    {
+      "id": "STR_COBBLE_WALL_ONYX",
+      "name": "onyx cobble wall",
+      "display_name": "Onyx Cobble Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 13,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          54,
+          154,
+          969,
+          886
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_onyx-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f7362eff1f233982715013c44b580e3b4a4194dd5c91af66e9b8e6a24a5b1698"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_wall_onyx-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "027e7ae4471d80f68c03815522f220b8797794b9ef3b95de8be0e82662cfd8f6"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION",
+      "name": "cobble foundation",
+      "display_name": "Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 14,
+      "version": "v004",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          95,
+          181,
+          925,
+          845
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ba664a3378a2cfb404ce390cac92e86016970670176c1c9d74e20c696984b8b4"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "a71ac27dbef31a27e628de269d15d3bef3e4fbb738b3cf025e926a0520e1bd16"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_LIMESTONE",
+      "name": "limestone cobble foundation",
+      "display_name": "Limestone Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 15,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          98,
+          183,
+          923,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_limestone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "00e908956bb5faf53b3ab4f706948595a465e7e9b6c9ad23345df15462281c20"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_limestone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "77891172d61df46610add6112770accb0c0b9d0ca66d47431155b3963679d5ff"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_SANDSTONE",
+      "name": "sandstone cobble foundation",
+      "display_name": "Sandstone Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 16,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          89,
+          180,
+          934,
+          856
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_sandstone-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "8bf506a79277700bb1d635d5e2637aa952b34b1d971afc55f3eac3da2c3fe6e2"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_sandstone-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "530055e003a8f632b08ac909e20965cbc9d0fff34cb59795cca327c46e95b091"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_GRANITE",
+      "name": "granite cobble foundation",
+      "display_name": "Granite Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 17,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          95,
+          181,
+          925,
+          845
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_granite-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "6b04ab10e7565509b2240567c0e6c531673e19cb3edcece86c3fbef68b304377"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_granite-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "b31e8bdb64840f9395f6c5ea5abfb3a89c53f0322297f75ba477316d7e92a975"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_BASALT",
+      "name": "basalt cobble foundation",
+      "display_name": "Basalt Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 18,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          95,
+          180,
+          925,
+          844
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_basalt-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "b645506ee7c3e2ddd2a47772c3c4719e89457e089830a3c34a1268d8874935c0"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_basalt-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9469ceacece8790ac284250a8320d21f887bc8be14cac05ffad4733d58abee83"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_TRAVERTINE",
+      "name": "travertine cobble foundation",
+      "display_name": "Travertine Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 19,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          95,
+          181,
+          925,
+          845
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_travertine-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "227a82bbb6006ff03c9794f6cec86a19ae5f20d5932f439b8a3f171865df1340"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_travertine-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "36d343be78a6425a61679db996ebe5b011ee34204cc322f7e8e241a103ed94e8"
+      }
+    },
+    {
+      "id": "STR_COBBLE_FOUNDATION_ONYX",
+      "name": "onyx cobble foundation",
+      "display_name": "Onyx Cobble Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Cobble",
+      "group_slug": "cobble",
+      "group_order": 62,
+      "item_order": 20,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          95,
+          181,
+          925,
+          845
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_onyx-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "00cd3a49396d0f725693d1e2eca175e7f3d33b6663406053c19be5966c08acfa"
+      },
+      "preview": {
+        "path": "art/icons/structures/cobble/str_cobble_foundation_onyx-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "8d982ad3153a877ef04faf3a65ca784de22c35cca1fb390baef3b6bae1c812f8"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR",
+      "name": "brick floor",
+      "display_name": "Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 0,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          225,
+          884,
+          821
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "05db7a34320a650673c7133074eec80574b024a6e9f2e52f283c8463ae8c1d96"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "7b0cfa128fff91cb5b8853da69dc362df7fdfa39e7acd08b42af233a9371500b"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_WHITE_BRICK",
+      "name": "white brick floor",
+      "display_name": "White Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 1,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          224,
+          884,
+          820
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_white_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f4f1a1bea8fae5e03253775cdb250202d25057c9c2bc9ceb0af01b1ab14732cb"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_white_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "65d62e4428b518f2bbd73afc29726c35cb1629e97e12f2f029b6661f23f2dcd0"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_GREEN_GLAZE_BRICK",
+      "name": "green glaze brick floor",
+      "display_name": "Green Glaze Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 2,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          103,
+          195,
+          913,
+          843
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_green_glaze_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "e45200f629c80148bedb52cb51676d2fab9119fa221e6a70e18f16ef24cc1d03"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_green_glaze_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "cde5b90fccd13830b209e5c813ab20e4553afb58bd5673258c46e8798df01c15"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_SAND_BRICK",
+      "name": "sand brick floor",
+      "display_name": "Sand Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 3,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          224,
+          884,
+          820
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a08115710649f032972455f2ad2539102fd3dec0d104d4c249c5eb96ab5c16fe"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "ee8d52c8c0e5db53ac4fbf4c9c1d27679a585620e11d68853c5cfc5734b260ba"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_BLUE_BRICK",
+      "name": "blue brick floor",
+      "display_name": "Blue Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 4,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          225,
+          884,
+          821
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_blue_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4ae9dc9a3acc69f5a7dac6ae3e0d7a343731604c11ba2a6e101085766ccb5680"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_blue_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "082ae937285d6ba3cf52da16c4cf3fa500c8a5a2eb932b1d1cae67efd46ccaea"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_RED_BRICK",
+      "name": "red brick floor",
+      "display_name": "Red Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 5,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          143,
+          229,
+          878,
+          817
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_red_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "bf6d4a3f38f17120fdb1db5a91759910e71386dc9993dfe4e32237fd1ad914c3"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_red_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "1aece22f4a04a3aabd76b37c8258a5587d3531c848881255504c40db50d0cb6f"
+      }
+    },
+    {
+      "id": "STR_BRICK_CEILING_FLOOR_ASHEN_BRICK",
+      "name": "ashen brick floor",
+      "display_name": "Ashen Brick Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 6,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          139,
+          224,
+          884,
+          820
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_ashen_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "20fb306930b1b04f872363052cb1444769d41b61eae5c029cb3c961c51aeb823"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_ceiling_floor_ashen_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "aa349327c98d871c9436b1abc73a55f11f76205facbf34169c081ba7b4f45870"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL",
+      "name": "brick wall",
+      "display_name": "Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 7,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          149,
+          977,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "d42cf426511a9140991b52a2814ab3db8866622242ac555df807a9b4e632e1de"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "5b81f3e0a72ebe63d31995dcfd9fe063cf989bbd6354d97bc32380c5c612233b"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_WHITE_BRICK",
+      "name": "white brick wall",
+      "display_name": "White Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 8,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          148,
+          977,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_white_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "be3e948600172221909b4f241405c4245e7e4db6d04ed7ae27ee2bd5f6ebd514"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_white_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "0c2bbfcdb92947d8ae75f79277249d5382180688cd0e72cf0e7c9dbcef7d18da"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_GREEN_GLAZE_BRICK",
+      "name": "green glaze brick wall",
+      "display_name": "Green Glaze Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 9,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          149,
+          977,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_green_glaze_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "410a226c371a07c882b743431d99407c9b5749f1ba9f6c92f27054ecb2a9a0fc"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_green_glaze_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "96d34d198567852330284321420a9283310723fa6f23c750b193f2d392a77d87"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_SAND_BRICK",
+      "name": "sand brick wall",
+      "display_name": "Sand Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 10,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          149,
+          977,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_sand_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "c992c32bed9e55d4716ee360ed076f07e1b3471cf199d6b3f87486014c3f7635"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_sand_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "6e81f7e064d43035aba51f9e75c45d5910ef464e93b34ab7479304b6b217ffbc"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_BLUE_BRICK",
+      "name": "blue brick wall",
+      "display_name": "Blue Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 11,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          148,
+          977,
+          892
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_blue_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "e79f2262c33bf36154f9f993350523111a45d110febc2f8ef5809a9ca6dd4397"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_blue_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "7fcb8c06dbcdbb40946b155056fc8504d1bfd6894c44779d88807414cc2c0a62"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_RED_BRICK",
+      "name": "red brick wall",
+      "display_name": "Red Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 12,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          44,
+          147,
+          979,
+          895
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_red_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4d9f1c2d8722f1b633528451c93ea2e69fb03eb652915237bf1907f84c6ac68a"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_red_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "79f1983f4c66d593ffe545866343ddb03fe46d14f10d3ea4cfaf9648af5db469"
+      }
+    },
+    {
+      "id": "STR_BRICK_WALL_ASHEN_BRICK",
+      "name": "ashen brick wall",
+      "display_name": "Ashen Brick Wall",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 13,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          47,
+          149,
+          977,
+          893
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_wall_ashen_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "33213e64228fb0f92bd6e0f027c00c75367f75636abb9aae663049a6fa53d6fe"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_wall_ashen_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9df15dcb200f67f81f80d318cd914fb7ca7c7250b4c1357fbbad1f10739073cf"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION",
+      "name": "brick foundation",
+      "display_name": "Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 14,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          185,
+          243,
+          840,
+          767
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "de21f1c0c245a81005f8e8220980bb7f159cfddba6e4f64571b5701aee08fb0d"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "e5a2f0305f15eec6201cfa2ac4cdd41d4cf9f5a6713ba59ee531f7c1d0591b7e"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_WHITE_BRICK",
+      "name": "white brick foundation",
+      "display_name": "White Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 15,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          185,
+          242,
+          840,
+          766
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_white_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f974e1db38f41a301d7e96c7ca361acd85dde0f0253fc1ff686ec6dc4354c8f4"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_white_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "8ae13a977eff69d8a250ddb8733195f04f76670ea360072d06fd0b8eced6c9d3"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_GREEN_GLAZE_BRICK",
+      "name": "green glaze brick foundation",
+      "display_name": "Green Glaze Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 16,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          184,
+          242,
+          839,
+          766
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_green_glaze_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "0403e374904c64870ddbecd5ac654bba5818dfb594b3a3246115a3721aead594"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_green_glaze_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "dc5ba51a89038589072a58652853e9b004f0ac506d8fa74fcb32beec7a5382eb"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_SAND_BRICK",
+      "name": "sand brick foundation",
+      "display_name": "Sand Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 17,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          185,
+          242,
+          840,
+          766
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_sand_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "e749dc13f2da067399783be3bcaa85975ce96737662d11a80154afdb014fd47d"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_sand_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "59aa697dea69369b0800ad056765811bcbf4d0eda85714d8798726fab2a4e2cc"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_BLUE_BRICK",
+      "name": "blue brick foundation",
+      "display_name": "Blue Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 18,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          184,
+          243,
+          839,
+          767
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_blue_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "4e8e159232e5b3d0da77e5ee479abda14fd9f557b871ca23ea239e92e8e37eef"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_blue_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "fc9297539c73509e62974108041e6762b5d7db9b485c25dbb0905dbd618c69b9"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_RED_BRICK",
+      "name": "red brick foundation",
+      "display_name": "Red Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 19,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          184,
+          243,
+          839,
+          767
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_red_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "2ca25691617c2bf952d8aa56b5f0760e012326c0044d7dcb0ce864917946241f"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_red_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9804f535d5409cb5ae23b5e205e72fa7bd2e16c09977ee9241bd4c99dcd0a1b8"
+      }
+    },
+    {
+      "id": "STR_BRICK_FOUNDATION_ASHEN_BRICK",
+      "name": "ashen brick foundation",
+      "display_name": "Ashen Brick Foundation",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Brick",
+      "group_slug": "brick",
+      "group_order": 63,
+      "item_order": 20,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          184,
+          243,
+          839,
+          767
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-10.1",
+      "thumbnail": {
+        "path": "art/icons/structures/brick/str_brick_foundation_ashen_brick-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "da60668f6edead0d6045e63151e2dd305822dc2f446e9fc3eb170d09a49c3df3"
+      },
+      "preview": {
+        "path": "art/icons/structures/brick/str_brick_foundation_ashen_brick-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "46edfce11db02829c43146e0c0d0cf4fdeefb1fcf66d6e1dd80f1cedc44a7564"
+      }
     }
   ],
   "retired": [
@@ -9714,5 +12571,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-04.4"
+  "latest_release": "2026-12-10.1"
 }
