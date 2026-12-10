@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-10.2",
+  "release": "2026-12-10.3",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -3401,11 +3401,11 @@
     },
     {
       "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_straw-preview.png",
-      "sha256": "7320926a8065415f221a2a5c4c2c9a5fc7d51df2282d5e760cb3c2fabaf8771d"
+      "sha256": "c6e52453304be260db602ce46c505d1de1d863cda2adc647586df85e6a4f9ff9"
     },
     {
       "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_straw-thumbnail.png",
-      "sha256": "344987cb29695454e178901ed1f875d1fb86928cfd8f47b200f1d4c3280297d3"
+      "sha256": "16364253c5685fb4f690bda515631c742fc67cee5778cb9b24b1d8ac04013a3c"
     },
     {
       "path": "art/icons/structures/thatch/str_thatch_foundation-preview.png",
@@ -3537,11 +3537,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "a07e9120d6158b636fb59caa1ef021a47d1c53274ac83a778b86c77df980aac4"
+      "sha256": "46c9b673e8aa1f33517abb7252bd98db3be7ecd4112b739df1f09e1024dc30ce"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "7e5562746e800f1e4f645071e3d0724a7ab1545a68ab4950acd87fb790678573"
+      "sha256": "28f991c27b5883677bf696a2478aea64b1d58cc104dc312857107dc9408bc2f6"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3549,7 +3549,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "9b94c40133252f65f33f582b7c56c72449cd25dec295e25dd36f459a1f29d2aa"
+      "sha256": "07fb7a749507276f58736a90d5d0e2406dd4e9987df1cf81799c4239129daa1a"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -3682,6 +3682,10 @@
     {
       "path": "releases/2026-12-10.2.json",
       "sha256": "4bf344d2d2dd8bcdc205d75edb51c5659a5d90a7b967676b78965bedf24f9b96"
+    },
+    {
+      "path": "releases/2026-12-10.3.json",
+      "sha256": "6a821c755759ff0d29dad6e2a80e3bd9166b9bd6753c85e1e0ab3e2232a6f4a7"
     },
     {
       "path": "requirements.txt",

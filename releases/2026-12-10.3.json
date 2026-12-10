@@ -1,0 +1,10 @@
+{
+  "release": "2026-12-10.3",
+  "date": "2026-12-10",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "STR_THATCH_CEILING_FLOOR_STRAW"
+  ],
+  "published_items": 438,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}
