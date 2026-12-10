@@ -36,7 +36,8 @@
     "2026-12-04.4",
     "2026-12-10.1",
     "2026-12-10.2",
-    "2026-12-10.3"
+    "2026-12-10.3",
+    "2026-12-10.4"
   ],
   "items": [
     {
@@ -9242,28 +9243,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 0,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          94,
           201,
-          929,
-          869
+          292,
+          821,
+          788
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "f3f3d5430f83176452104611bc41f5353c3a8a500c451b3c8661aaf9cf04397c"
+        "sha256": "2f98f765ab001fee11b065847087431a67e1ad61ed2247a0bdee530f87118644"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "af47ba081e5a78f6fbbfc971be1d74217b7183a4089b9db8a8b7b4c5bbb52750"
+        "sha256": "50ea1a0ebc0230c2f222b85ae673802e3b6094ec460c0b8a0631174390588029"
       }
     },
     {
@@ -9310,28 +9311,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 2,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          94,
           202,
-          929,
-          870
+          294,
+          822,
+          790
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_river_reed-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "6151fd26dbc3c6a151a6a1a9989d3634e89e27129008db3577054abfe09c1b8e"
+        "sha256": "a7822f382349563b2f862606c71d6774f9f3aa36ed3565e6bbaf24aadaeeeddb"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_river_reed-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "c2dcd29409ca97f583db674f6b77a61af190dbb7ebed6cfb98c09ddb0821b2b9"
+        "sha256": "b4dc7388f63f2e4f5a9e355b2ad720eed97f1ba48d72789114d659f70e40c4dc"
       }
     },
     {
@@ -9344,28 +9345,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 3,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          94,
           201,
-          929,
-          869
+          295,
+          821,
+          791
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_palm_fronds-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "d320ff40f9119887bd2c47262ab3f7897ab0f1bc0bd0f562de490e81e9cf9c6d"
+        "sha256": "23ea16dcf7585c9921f6e43ee12af8f9e3d1ad7847ac7ba23144dc935f462838"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_palm_fronds-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "034cb2c90ee59670ea15f4cae67b70b4ee51dcb52b56e98c44d16b96547eaaa7"
+        "sha256": "883e4383257eaace66bdb780293ef3f711b7770f5875dc747204ea6d7cff874d"
       }
     },
     {
@@ -9378,28 +9379,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 4,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          94,
           202,
-          929,
-          870
+          296,
+          822,
+          792
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_cane_stalks-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "d2a2a1cd46851114973c36c9649353418d96b711d924d3fd9286df45628bb6b3"
+        "sha256": "96fb06bdfb5ab3aa20417ffd43f4b7729b40b253f407b728c5914fccf014f792"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_cane_stalks-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "b2a54f5771d3d1e0fc3ab0c7b57aadbdad21afa045c63f530d2c7ebf45f0ef6a"
+        "sha256": "254051fe3c2184cf478510607eb293860adbc99d2e50cd0793a9941cdb7bbca4"
       }
     },
     {
@@ -9412,28 +9413,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 5,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          94,
-          200,
-          929,
-          868
+          201,
+          296,
+          821,
+          792
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_bark_strips-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "142e525413e4b345752ef899a422f7dae75f937b6fe5c893daeff7a2d5b81b1d"
+        "sha256": "52e158ddc6fb58457b53952fc9473832d289bef6cc579232ffafea1a575399e7"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_bark_strips-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "5ce899c464ef52d4380f930b64eef6766b8582ddeb90c4b5c2ad094b691f9708"
+        "sha256": "54e2177f9d1263ad8f5a305f19f08cf610a7402d27a8d09aa2708fee9779b68a"
       }
     },
     {
@@ -9446,28 +9447,28 @@
       "group_slug": "thatch",
       "group_order": 59,
       "item_order": 6,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          93,
-          202,
-          928,
-          870
+          201,
+          295,
+          821,
+          791
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.4",
       "thumbnail": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_brushwood-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "6c19d690d0c32d74a42a0bcaabe6a70a992299288c1f891d3c168b07b0074d1a"
+        "sha256": "cd0fe6dba39981ed8209f7fe3ed679032cbec8d5ce5698c975d0790753c2a033"
       },
       "preview": {
         "path": "art/icons/structures/thatch/str_thatch_ceiling_floor_brushwood-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "c8cb9a69a40b27d3c06fa4cb1cd9c0a3055bec6565bd23de9b47aff63b70d841"
+        "sha256": "a2d04fa890ec7126b0aad6b93a9709167259ff75f922bf0c63bb68ffe0c7bc0f"
       }
     },
     {
@@ -12573,5 +12574,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-10.3"
+  "latest_release": "2026-12-10.4"
 }

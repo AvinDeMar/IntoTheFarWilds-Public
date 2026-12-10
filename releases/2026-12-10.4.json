@@ -1,0 +1,15 @@
+{
+  "release": "2026-12-10.4",
+  "date": "2026-12-10",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "STR_THATCH_CEILING_FLOOR",
+    "STR_THATCH_CEILING_FLOOR_RIVER_REED",
+    "STR_THATCH_CEILING_FLOOR_PALM_FRONDS",
+    "STR_THATCH_CEILING_FLOOR_CANE_STALKS",
+    "STR_THATCH_CEILING_FLOOR_BARK_STRIPS",
+    "STR_THATCH_CEILING_FLOOR_BRUSHWOOD"
+  ],
+  "published_items": 438,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}
