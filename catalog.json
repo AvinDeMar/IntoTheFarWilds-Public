@@ -34,7 +34,8 @@
     "2026-12-04.2",
     "2026-12-04.3",
     "2026-12-04.4",
-    "2026-12-10.1"
+    "2026-12-10.1",
+    "2026-12-10.2"
   ],
   "items": [
     {
@@ -11654,28 +11655,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 15,
-      "version": "v003",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          98,
-          183,
-          923,
-          843
+          201,
+          265,
+          821,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_limestone-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "00e908956bb5faf53b3ab4f706948595a465e7e9b6c9ad23345df15462281c20"
+        "sha256": "f1b58f91d0d7744e323254edc60ee4d1650f6cd89f6117a71e0a54ddc30e4404"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_limestone-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "77891172d61df46610add6112770accb0c0b9d0ca66d47431155b3963679d5ff"
+        "sha256": "393a7e910c26891ee87846e17aa639428f37ee1d465bde29a28dc3353b99a6f4"
       }
     },
     {
@@ -11688,28 +11689,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 16,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          89,
-          180,
-          934,
-          856
+          203,
+          266,
+          818,
+          758
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_sandstone-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "8bf506a79277700bb1d635d5e2637aa952b34b1d971afc55f3eac3da2c3fe6e2"
+        "sha256": "3239c3d93a0015276680caf65685e51a98cc5d75630db8ba21e337fef57a6197"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_sandstone-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "530055e003a8f632b08ac909e20965cbc9d0fff34cb59795cca327c46e95b091"
+        "sha256": "2779bc4886f01bfc23f1817338f73769f4a898e60f3d4616e1fa37ad43995bb5"
       }
     },
     {
@@ -11725,25 +11726,25 @@
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          95,
-          181,
-          925,
-          845
+          203,
+          268,
+          818,
+          760
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_granite-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "6b04ab10e7565509b2240567c0e6c531673e19cb3edcece86c3fbef68b304377"
+        "sha256": "8dca23c5879b6a106f15b035f3c51d83a7623563cb78b77a927237b0ae7b54d3"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_granite-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "b31e8bdb64840f9395f6c5ea5abfb3a89c53f0322297f75ba477316d7e92a975"
+        "sha256": "70184243b7db64bc01644eafe3423e2a0021dd7bc3b49938a692a00afe5fb045"
       }
     },
     {
@@ -11759,25 +11760,25 @@
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          95,
-          180,
-          925,
-          844
+          201,
+          265,
+          821,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_basalt-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "b645506ee7c3e2ddd2a47772c3c4719e89457e089830a3c34a1268d8874935c0"
+        "sha256": "8fcad85921f99547bd76204ed9cde60630d48734dbc804cac9e45df90243aaf2"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_basalt-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "9469ceacece8790ac284250a8320d21f887bc8be14cac05ffad4733d58abee83"
+        "sha256": "979a9891c397ea5f56bc2c6f2a460fde3c3a009dc2ab31a181779d3c1b04114b"
       }
     },
     {
@@ -11793,25 +11794,25 @@
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          95,
-          181,
-          925,
-          845
+          204,
+          267,
+          819,
+          759
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_travertine-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "227a82bbb6006ff03c9794f6cec86a19ae5f20d5932f439b8a3f171865df1340"
+        "sha256": "201970bbf208505c9d7bee54b81bccc0fc3c0dee455ad657618a78e5f36595a0"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_travertine-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "36d343be78a6425a61679db996ebe5b011ee34204cc322f7e8e241a103ed94e8"
+        "sha256": "95c21f5e5879247b753316214f5cb36ab9e6325c7584ca4e3734591b398c1514"
       }
     },
     {
@@ -11827,25 +11828,25 @@
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          95,
-          181,
-          925,
-          845
+          202,
+          265,
+          822,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_onyx-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "00cd3a49396d0f725693d1e2eca175e7f3d33b6663406053c19be5966c08acfa"
+        "sha256": "a40b4fa9d263e710739884c33e82965ecf9df9ce911285b9e0d7e1a2ffc8792e"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation_onyx-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "8d982ad3153a877ef04faf3a65ca784de22c35cca1fb390baef3b6bae1c812f8"
+        "sha256": "2055f48c0d8a15fa40117029161985d38489a8d637514f22200420a2f6cffcfb"
       }
     },
     {
@@ -12334,28 +12335,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 14,
-      "version": "v003",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          185,
-          243,
-          840,
-          767
+          184,
+          250,
+          839,
+          774
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "de21f1c0c245a81005f8e8220980bb7f159cfddba6e4f64571b5701aee08fb0d"
+        "sha256": "e909444c8c0d8af22564d5d6798e68bddc720ac8238b7280a3f79c5380374934"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "e5a2f0305f15eec6201cfa2ac4cdd41d4cf9f5a6713ba59ee531f7c1d0591b7e"
+        "sha256": "3ad51dd917c1fee736aa1744957134d403a67a4d478f83ec7128fd9b7951d378"
       }
     },
     {
@@ -12368,28 +12369,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 15,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
           185,
-          242,
+          251,
           840,
-          766
+          775
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_white_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "f974e1db38f41a301d7e96c7ca361acd85dde0f0253fc1ff686ec6dc4354c8f4"
+        "sha256": "ea7c9bc7f686fa1543e1a6e7fc25bcaa8ae7fccf49d52d2c7e62bce7f1d281e4"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_white_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "8ae13a977eff69d8a250ddb8733195f04f76670ea360072d06fd0b8eced6c9d3"
+        "sha256": "504a710fb655212c895dd3c943c2489f95ed429a4d946505eb1b229432f9ba51"
       }
     },
     {
@@ -12402,28 +12403,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 16,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          184,
-          242,
-          839,
-          766
+          185,
+          250,
+          840,
+          774
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_green_glaze_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "0403e374904c64870ddbecd5ac654bba5818dfb594b3a3246115a3721aead594"
+        "sha256": "cc66d8fcaec254598e032ab9a14d4d2f7a89e1b783cbd9f928f99687a9d9ec1d"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_green_glaze_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "dc5ba51a89038589072a58652853e9b004f0ac506d8fa74fcb32beec7a5382eb"
+        "sha256": "c412fda775c831d33a3e3022a70b24d36fc8d09bf7986eb4de01c49c457d9b78"
       }
     },
     {
@@ -12436,28 +12437,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 17,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          185,
-          242,
-          840,
-          766
+          178,
+          243,
+          843,
+          775
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_sand_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "e749dc13f2da067399783be3bcaa85975ce96737662d11a80154afdb014fd47d"
+        "sha256": "c7ef6e589fe7d48a7d720b42b51e76494f9c45d81319ce50c2b7d4fdc6e96a3f"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_sand_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "59aa697dea69369b0800ad056765811bcbf4d0eda85714d8798726fab2a4e2cc"
+        "sha256": "5d04ef4769733f649de3a05e4ffa78e670bc1f61fadc4e98bf259e706161d631"
       }
     },
     {
@@ -12470,28 +12471,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 18,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
           184,
-          243,
+          250,
           839,
-          767
+          774
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_blue_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "4e8e159232e5b3d0da77e5ee479abda14fd9f557b871ca23ea239e92e8e37eef"
+        "sha256": "9cbd5371d182fe6e4613c7cc0451e39694634c6d863509e6a1b99e08ac7e267a"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_blue_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "fc9297539c73509e62974108041e6762b5d7db9b485c25dbb0905dbd618c69b9"
+        "sha256": "4bc9b5cb2e0a1f68bd5f9fe072e2599b7a8306427c9ed44bf3eaaebf1df2ff34"
       }
     },
     {
@@ -12504,28 +12505,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 19,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          184,
-          243,
-          839,
-          767
+          185,
+          250,
+          840,
+          774
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_red_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "2ca25691617c2bf952d8aa56b5f0760e012326c0044d7dcb0ce864917946241f"
+        "sha256": "e7c635c4030999aa76a9ddb4b6f2fcc2b5b84d3e80a8f7f483648486871396e6"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_red_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "9804f535d5409cb5ae23b5e205e72fa7bd2e16c09977ee9241bd4c99dcd0a1b8"
+        "sha256": "9e803b64fee7d09dbb57953349ede1530af0a3634d1abdf076fddbec6aebf319"
       }
     },
     {
@@ -12538,28 +12539,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 20,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          184,
-          243,
-          839,
-          767
+          185,
+          251,
+          840,
+          775
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.2",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_foundation_ashen_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "da60668f6edead0d6045e63151e2dd305822dc2f446e9fc3eb170d09a49c3df3"
+        "sha256": "7e6fa1386dd24d5f34c7b8e5ac4a3174eb34cf6f23ff50099d1c45bd60194081"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_foundation_ashen_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "46edfce11db02829c43146e0c0d0cf4fdeefb1fcf66d6e1dd80f1cedc44a7564"
+        "sha256": "3cf4124de8c19f2206b284e22b83783ab3e4120b2476fbad974aa0134046aba5"
       }
     }
   ],
@@ -12571,5 +12572,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-10.1"
+  "latest_release": "2026-12-10.2"
 }
