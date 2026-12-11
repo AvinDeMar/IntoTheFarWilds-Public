@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-11.1",
+  "release": "2026-12-11.2",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "113b95626036a20a8838025f4e6456f2c3fa84f4496005560ec0166ac13cfc5b"
+      "sha256": "512668c613d0d9b7483c730419c702cf060e18ae9b90d85eb1325e024d79a2f3"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -3528,6 +3528,54 @@
       "sha256": "cde4cb29a69c5abb5e92401758a7d1cc38750c7c46576c677f77ef5b1c8b3ada"
     },
     {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_bald_cypress-preview.png",
+      "sha256": "bbe3ba9880a16c9de6e5cd4576b8a1fec289e1325dda79956f6d2313dbe2d0ec"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_bald_cypress-thumbnail.png",
+      "sha256": "8877041eed09858a09d05769c1c3c6c13c973699ac9d0dbb20885171ad756a78"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_coconut_palm-preview.png",
+      "sha256": "08319287068066fafa0ec22cad64029544990010bbfe49c2caee883c2502d447"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_coconut_palm-thumbnail.png",
+      "sha256": "fac9848610c7fdd6936ff5143326f58adc3d955baa6013ac17deffe18e4b0cb7"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_pitch_pine-preview.png",
+      "sha256": "2560e950bdb57775e12430d077a6bd1f5bfa1a999391719c677237c6e02781cf"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_pitch_pine-thumbnail.png",
+      "sha256": "6e50bfccead104b492aaf0edc390ff70e12c9d29a1372ae4205d27361a83a61a"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_red_cedar-preview.png",
+      "sha256": "1f512fa697a6e41274d2313996c2f0a9f5070481daf85ed5063a666aeb8e2b39"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_red_cedar-thumbnail.png",
+      "sha256": "12873c8aded3df85c4a0014b912562da4cfd77d0769e12006583cd03b1f396c4"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_teak-preview.png",
+      "sha256": "10d5399e23acef68a9449da290a664fe1b43e2e85658572b1040e457fa07918c"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_teak-thumbnail.png",
+      "sha256": "58f2852dc89384ae84fc46e43e5b19ca93cc8119e7a5dc27a6c0baf1a8b3c888"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_white_oak-preview.png",
+      "sha256": "7459513b7ec9d4f66eb23ee8e6c5b296b151680ca135eb32939aadb55c339377"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor_white_oak-thumbnail.png",
+      "sha256": "f0aeb16d4ff6de95f9cc434ec2479d0fc32394bd828d940ca169f00d0aabbc94"
+    },
+    {
       "path": "art/icons/vehicles/personal-craft/veh_canoe-preview.png",
       "sha256": "136d97d220670bd9bdb5868eeff9e9856ece04260947a4aaa4450290e2fe9206"
     },
@@ -3545,11 +3593,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "08c448e38fc619e139f032d20a7a75f9df204a9a90a6c6578c1d22aedfb7d4be"
+      "sha256": "bd36c22c57415815e41d14710b6273bb0a2ef684172f4d7fad5c0a4ca68d9309"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "dd8e87d54aff640d0a32a71e381ecb9f6cba8f62a5d98ce7cae64425051093db"
+      "sha256": "cbb940e1403b99259ee40a417db016501fb9221a361a26d3f4518adb021c6672"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3557,7 +3605,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "25e334b0c2d2a4eba1a5a5564257b1b853d65effb00f3f63c54fbbd5c49a5c37"
+      "sha256": "98ec056cbf569f34e5ebf437c8dae191ccef95be600c4c14c013e3ab4ad6f099"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -3710,6 +3758,10 @@
     {
       "path": "releases/2026-12-11.1.json",
       "sha256": "5021119af1ca97ff26c85d98fbe669c559b44b36add95080c24e917a6205e1d9"
+    },
+    {
+      "path": "releases/2026-12-11.2.json",
+      "sha256": "b608938f5c49da1c84a2c4e7a9e118dc70669aac44bb92bed082c7a44b3016ca"
     },
     {
       "path": "requirements.txt",
