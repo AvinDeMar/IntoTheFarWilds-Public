@@ -37,7 +37,8 @@
     "2026-12-10.1",
     "2026-12-10.2",
     "2026-12-10.3",
-    "2026-12-10.4"
+    "2026-12-10.4",
+    "2026-12-10.5"
   ],
   "items": [
     {
@@ -10433,28 +10434,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 0,
-      "version": "v003",
+      "version": "v004",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          228,
-          884,
-          824
+          237,
+          312,
+          787,
+          752
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "41477327cb3bcc67c97bd021ce527dae6bf13c41cfdbdb68686a36b43a496b86"
+        "sha256": "6b1de567de304429fe6551c46f29402ce493c2484e8129af914e57e0068d9922"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "67f640fb1c6cdaf0e6f8f6fb233bc5f51a3c7a2818b89921dfcfbc6970e1aac6"
+        "sha256": "95de7ea74bf5d7151cd40e4bafe8f87fed4af8d59d7ca2f8f2cb9cb53e346d23"
       }
     },
     {
@@ -10467,28 +10468,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 1,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          138,
-          227,
-          883,
-          823
+          237,
+          298,
+          787,
+          738
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_white_oak_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "0da84cc1f7bf843ce48733d910059799a49a1f8085ddf3b674ede1d53ab55eec"
+        "sha256": "f8cab8ac692ea6ff4551a23f28b142c20ed966884f0359d0985e997921b3bb0d"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_white_oak_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "5dd2e32f241b73cde202f06034cbff5d8f0f2d90ca60045f6203f69dd0de0423"
+        "sha256": "cce2f76bb72e88ddaf00821e789c5e57bb6c88fb3fc3f0f94975ab127c02e425"
       }
     },
     {
@@ -10501,28 +10502,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 2,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          227,
-          884,
-          823
+          236,
+          286,
+          786,
+          726
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_red_cedar_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "229ad7c3d357c182a0fec6dff0baa68a5153816b3ae3caae980c2681584735e5"
+        "sha256": "7f1a74787a3457ffd1d80357d906f0dfbd5d26b44f795bd97b83a851fc2efeb6"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_red_cedar_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "235dc0545fc539c03a7aee76d6374ff56f605a547e8a55d548d6090daf3ad41f"
+        "sha256": "291e017caad4bed73633082a4d172423772a0dcf94ec46d6f90e2d3748b6fac0"
       }
     },
     {
@@ -10535,28 +10536,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 3,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          228,
-          884,
-          824
+          242,
+          292,
+          782,
+          724
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_pitch_pine_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "61903f7c063198f884eb8f2846dddddd2910711d74733c5f4697ee04a641af49"
+        "sha256": "cca4ad395c29d4bd629c063bee56d1e5e3fd1b4f92b890871567571c1d4b46d3"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_pitch_pine_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "d040ae8481aa0a0042df5e1dd03d1a7ab22fa85a6fe9c3d989fe4e701928dce0"
+        "sha256": "aa895fa8a192479789e6ef389ba99eab4673cf89c1bfbcdc1a8405a265b90648"
       }
     },
     {
@@ -10569,28 +10570,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 4,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          228,
-          884,
-          824
+          160,
+          246,
+          865,
+          810
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_bald_cypress_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "241b952e470bef6752a11f5014e19869babeedf75e24516a66789dfe7f6ae959"
+        "sha256": "2dc90583a58a68952f2419f01c3a3acefb4eb55a1659221f44116a22a10164ea"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_bald_cypress_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "9883588cf76a43b35bc9a75aff9da3c5394b1ff445142b6a9c9949ead3b1d8f5"
+        "sha256": "d35ee88f6bff4f5f3b7b781a5c609c53aaced781b3d71a25da60e9dfb090a08f"
       }
     },
     {
@@ -10603,28 +10604,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 5,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          228,
-          884,
-          824
+          234,
+          289,
+          789,
+          733
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_teak_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "6dfba8612ceb15e13fa83c2d968305b57d43d94766e5e7b5b97fa661650a7938"
+        "sha256": "1a288d793edc692a432d008d59f3ed0a1dca3d0087159715f6bc429c87169ef9"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_teak_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "f08075f54070a6c6790e8bb9f239619b5e9398a6335ecdcc2bfed2c83e8c1957"
+        "sha256": "e8905d24a56b7995e2b3451f8f07b80a9be827494d5e2043841d3eaf15ee778d"
       }
     },
     {
@@ -10637,28 +10638,28 @@
       "group_slug": "half-timber",
       "group_order": 61,
       "item_order": 6,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          228,
-          884,
-          824
+          232,
+          279,
+          792,
+          727
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_coconut_palm_timber-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "53e6a09b3dc63b9dbb6d0e80ce3e01f80d412f5ff1962556ce5ec0bcad852a70"
+        "sha256": "11c9e9754be07d4bc519ea1b55203db4401dc11859610300dbc9dfc43a8d25ef"
       },
       "preview": {
         "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor_coconut_palm_timber-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "3e9c9c50d5f4a3586847920d78fa5b5bbbb57a8cc4870abdd31b70a686f17e02"
+        "sha256": "fbe635714921d34b0ca3239873d1cc526465ea84b47b708935bdada0e770870a"
       }
     },
     {
@@ -11147,28 +11148,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 0,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          117,
-          200,
-          907,
-          832
+          219,
+          295,
+          804,
+          763
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "f5e7563a045ebd54bad92b48ef27385d015b5e7f7b54e334d95488cce89dc635"
+        "sha256": "b2a1d0493ae4c1708e6379de239e1ad6d04b5d5c26b3bc43fe52efeaa0e8a1a4"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "d4386759f1b24591c746163b28520f274555e80babb62d59c372b79100c1ca02"
+        "sha256": "753306160b404c9b8bd4924e770759f1b2a678456bf450c8c84da824e89a1860"
       }
     },
     {
@@ -11181,28 +11182,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 1,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          117,
-          200,
-          907,
-          832
+          219,
+          293,
+          804,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_limestone-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "1df0c25f0f37882c8015fa5ca68aafbbb1831ac8e4cb208622be9504796be476"
+        "sha256": "2c7ceef0cb7dc74e1b0a268976dbf1eb5c034aaf3133784403795916804905af"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_limestone-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "2803edc13c588bee7c42501c825414af3581dfa60fbac2d462eda8921a4c16e3"
+        "sha256": "9a60cc7683e9ae14aae21f39e0648436c6b9756c871bf1c114a8ea13fdaf65d7"
       }
     },
     {
@@ -11215,28 +11216,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 2,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          116,
-          200,
-          906,
-          832
+          227,
+          298,
+          797,
+          754
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_sandstone-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "508d27b8c2544480eea74c56e490ada0b2006305f2cc72e1b22daaadd5f7f885"
+        "sha256": "364cc8168da654cc31601f2305087ee4ffe9bf33b18416ee32393c1514955461"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_sandstone-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "a4be9baa25cbff3339bf0c1133bcab3c308f038a05d5a9dc9a5036ab63e288ce"
+        "sha256": "d76a3186433a517a01dc2d893adf19e92d931b2ddb49b96d4061ba7f0573e7d4"
       }
     },
     {
@@ -11249,28 +11250,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 3,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          119,
-          203,
-          904,
-          831
+          222,
+          292,
+          802,
+          756
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_granite-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "6149b8b4fb69aeb571c6974a657b945aed52f086d2ae4a14c029c17296ef5c69"
+        "sha256": "7548d3f65603a51b70ebab9ed31e612c026c93ddf981ae57cbfc7aa631016905"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_granite-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "ec376fa201184d68b50987984c62fcbaa92466a4a886fda119cb9d3215ff3711"
+        "sha256": "105527c9785cc681ccf6db3469ebf504caf5107abf24197885f4c7b8cce27e31"
       }
     },
     {
@@ -11283,28 +11284,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 4,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          117,
-          201,
-          907,
-          833
+          222,
+          294,
+          802,
+          758
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_basalt-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "4c6f6694f9704332194b60a9e80bbc55887f970276069849825c27f105a16df5"
+        "sha256": "59e0c5416c6c52869930c5da888c494144c3ff46e56fde67eb14641c4110f0f1"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_basalt-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "7721c7ac9bf3830767c739be039445b53fe9b1622c20e2f3eca8adb208076569"
+        "sha256": "7ef3aeab58da6c8fe8ef0db1a7e52fffa583a753da70e0de42c2376fb93a4d33"
       }
     },
     {
@@ -11317,28 +11318,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 5,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          117,
-          200,
-          907,
-          832
+          222,
+          297,
+          802,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_travertine-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "42defce537f9e254c201e90b89a00772f9e8cab6b4114f2f4970c6352946585c"
+        "sha256": "55bbde404bef2980f573efe029289e8a6d1aacd4bc971837a90f4bcf2e1e5fc4"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_travertine-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "3b08c9381946df9e16dc43b2c4534a12f298e33fb4ea83c495fc692eec3431af"
+        "sha256": "baa0c32bfdf8af678753466879bc5ecb147ee6604acd543166420269d1037d6e"
       }
     },
     {
@@ -11351,28 +11352,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 6,
-      "version": "v001",
+      "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          119,
-          203,
-          904,
-          831
+          219,
+          293,
+          804,
+          761
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_onyx-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "5c9b54fdb9ecf1890d14e4665a189a4c709b808e19a4be95e14fad05651cbf84"
+        "sha256": "6032ac75871ca69bd9ad9d95ea768214dc3557c54824130b1f241aeaf22e71dc"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_ceiling_floor_onyx-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "98fc7a23b136191e2d01015be32a9f4739f0cc19578541afb3ebcafc250eeba6"
+        "sha256": "07547e3a1c7949d37b7499486e4376f709fadde5a02ea4b401f6010f8c6a4468"
       }
     },
     {
@@ -11861,28 +11862,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 0,
-      "version": "v003",
+      "version": "v004",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          225,
-          884,
-          821
+          237,
+          315,
+          787,
+          755
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "05db7a34320a650673c7133074eec80574b024a6e9f2e52f283c8463ae8c1d96"
+        "sha256": "7ea4040c0328fd81e9f639ff5a2ea223664c0ae9682f31fe8155f044e9369375"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "7b0cfa128fff91cb5b8853da69dc362df7fdfa39e7acd08b42af233a9371500b"
+        "sha256": "1c538530cd4036ac48370752cce3afd7c299de654c44596cbc6905e0dd722ca3"
       }
     },
     {
@@ -11895,28 +11896,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 1,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          224,
-          884,
-          820
+          237,
+          300,
+          787,
+          740
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_white_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "f4f1a1bea8fae5e03253775cdb250202d25057c9c2bc9ceb0af01b1ab14732cb"
+        "sha256": "6183860a265c34723ddbcb06cb00845feead9dcc1d6540081c41e1ffbd33d2d0"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_white_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "65d62e4428b518f2bbd73afc29726c35cb1629e97e12f2f029b6661f23f2dcd0"
+        "sha256": "93c4447c41e8cecc89f7a8013feb5b4c90d7ce8b1a5207a24a17fe0a8aa6f9fe"
       }
     },
     {
@@ -11929,28 +11930,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 2,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          103,
-          195,
-          913,
-          843
+          240,
+          293,
+          785,
+          729
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_green_glaze_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "e45200f629c80148bedb52cb51676d2fab9119fa221e6a70e18f16ef24cc1d03"
+        "sha256": "cda09517a9ba046fe8b515a3f9a464abcb466085803c9a88fbb5b97d2382feb2"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_green_glaze_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "cde5b90fccd13830b209e5c813ab20e4553afb58bd5673258c46e8798df01c15"
+        "sha256": "a5199d67708554979f5791e0925ce6953edfd738031fc0ce57933da70bc10e1c"
       }
     },
     {
@@ -11963,28 +11964,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 3,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          224,
-          884,
-          820
+          242,
+          298,
+          782,
+          730
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "a08115710649f032972455f2ad2539102fd3dec0d104d4c249c5eb96ab5c16fe"
+        "sha256": "2c7ffe98098c3cc326eeb9a44458bc524a7a4ea6cbca213768bba827a54f4f35"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "ee8d52c8c0e5db53ac4fbf4c9c1d27679a585620e11d68853c5cfc5734b260ba"
+        "sha256": "edc5d55ad24494c9b41614ce08a8264398c0da064afc9bfc542568837f7ea900"
       }
     },
     {
@@ -11997,28 +11998,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 4,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          225,
-          884,
-          821
+          236,
+          314,
+          786,
+          754
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_blue_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "4ae9dc9a3acc69f5a7dac6ae3e0d7a343731604c11ba2a6e101085766ccb5680"
+        "sha256": "3ac2dc8971d622a0e0880d25c9968702ff904092d42bc135f3270e1f7fd2f338"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_blue_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "082ae937285d6ba3cf52da16c4cf3fa500c8a5a2eb932b1d1cae67efd46ccaea"
+        "sha256": "d31cf5dded51f6c43cc2010613583cfe2151cae96ae073f26bf2987f59e88f66"
       }
     },
     {
@@ -12031,28 +12032,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 5,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          143,
-          229,
-          878,
-          817
+          244,
+          293,
+          779,
+          721
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_red_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "bf6d4a3f38f17120fdb1db5a91759910e71386dc9993dfe4e32237fd1ad914c3"
+        "sha256": "9bcf8bf608a3aa102e75b92b312b4686cd70da4ecb7ce392a013cf3788d878a0"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_red_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "1aece22f4a04a3aabd76b37c8258a5587d3531c848881255504c40db50d0cb6f"
+        "sha256": "0c55e02fc38604ae7dd5792dbd6b43f2f5b0a73eb143548e01b6795d9a749748"
       }
     },
     {
@@ -12065,28 +12066,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 6,
-      "version": "v002",
+      "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
-          139,
-          224,
-          884,
-          820
+          237,
+          315,
+          787,
+          755
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-10.5",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_ashen_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "20fb306930b1b04f872363052cb1444769d41b61eae5c029cb3c961c51aeb823"
+        "sha256": "f64b5ecc3f206f5714524e78b961104381b3a23fab76e10d698d4a7ae1f8bd35"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_ashen_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "aa349327c98d871c9436b1abc73a55f11f76205facbf34169c081ba7b4f45870"
+        "sha256": "82fdff04a51d7d68e5f4962ace99c24b4576ee5c97f60b707977907e4a35f59f"
       }
     },
     {
@@ -12574,5 +12575,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-10.4"
+  "latest_release": "2026-12-10.5"
 }
