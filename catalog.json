@@ -38,7 +38,8 @@
     "2026-12-10.2",
     "2026-12-10.3",
     "2026-12-10.4",
-    "2026-12-10.5"
+    "2026-12-10.5",
+    "2026-12-10.6"
   ],
   "items": [
     {
@@ -11964,28 +11965,28 @@
       "group_slug": "brick",
       "group_order": 63,
       "item_order": 3,
-      "version": "v003",
+      "version": "v004",
       "presentation": {
         "crop_xyxy_exclusive": [
-          242,
-          298,
-          782,
-          730
+          241,
+          289,
+          781,
+          721
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.5",
+      "publication_version": "2026-12-10.6",
       "thumbnail": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "2c7ffe98098c3cc326eeb9a44458bc524a7a4ea6cbca213768bba827a54f4f35"
+        "sha256": "c5ab430e664825028809b550dae64ad8f5a898e6b8b8d7368cc229fc6a3ee613"
       },
       "preview": {
         "path": "art/icons/structures/brick/str_brick_ceiling_floor_sand_brick-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "edc5d55ad24494c9b41614ce08a8264398c0da064afc9bfc542568837f7ea900"
+        "sha256": "0f67af909e6f46c2e7338511dbfada1276d83b3d6b4fdc59d53aa672b5c026f6"
       }
     },
     {
@@ -12575,5 +12576,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-10.5"
+  "latest_release": "2026-12-10.6"
 }
