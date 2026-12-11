@@ -39,7 +39,8 @@
     "2026-12-10.3",
     "2026-12-10.4",
     "2026-12-10.5",
-    "2026-12-10.6"
+    "2026-12-10.6",
+    "2026-12-11.1"
   ],
   "items": [
     {
@@ -9950,6 +9951,40 @@
       }
     },
     {
+      "id": "STR_LOG_CEILING_FLOOR",
+      "name": "Wood Ceiling",
+      "display_name": "Wood Ceiling",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Wood",
+      "group_slug": "wood",
+      "group_order": 60,
+      "item_order": 0,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          199,
+          261,
+          824,
+          761
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-11.1",
+      "thumbnail": {
+        "path": "art/icons/structures/wood/str_log_ceiling_floor-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "cde4cb29a69c5abb5e92401758a7d1cc38750c7c46576c677f77ef5b1c8b3ada"
+      },
+      "preview": {
+        "path": "art/icons/structures/wood/str_log_ceiling_floor-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "625c03fe7c61bf0e772d40e8a9a0a89aa0301305fab3f487ecc549f3bbaf9af9"
+      }
+    },
+    {
       "id": "ART_MARITIME_WALL_WOOD",
       "name": "Wood Wall",
       "display_name": "Wood Wall",
@@ -9958,7 +9993,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 0,
+      "item_order": 1,
       "version": "v003",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -9969,7 +10004,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_wood-thumbnail.png",
         "width": 100,
@@ -9992,7 +10027,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 1,
+      "item_order": 2,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10003,7 +10038,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_white_oak-thumbnail.png",
         "width": 100,
@@ -10026,7 +10061,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 2,
+      "item_order": 3,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10037,7 +10072,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_red_cedar-thumbnail.png",
         "width": 100,
@@ -10060,7 +10095,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 3,
+      "item_order": 4,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10071,7 +10106,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_pitch_pine-thumbnail.png",
         "width": 100,
@@ -10094,7 +10129,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 4,
+      "item_order": 5,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10105,7 +10140,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_bald_cypress-thumbnail.png",
         "width": 100,
@@ -10128,7 +10163,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 5,
+      "item_order": 6,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10139,7 +10174,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_teak-thumbnail.png",
         "width": 100,
@@ -10162,7 +10197,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 6,
+      "item_order": 7,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10173,7 +10208,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_wall_coconut_palm-thumbnail.png",
         "width": 100,
@@ -10196,7 +10231,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 7,
+      "item_order": 8,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10207,7 +10242,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_wood-thumbnail.png",
         "width": 100,
@@ -10230,7 +10265,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 8,
+      "item_order": 9,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10241,7 +10276,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_white_oak-thumbnail.png",
         "width": 100,
@@ -10264,7 +10299,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 9,
+      "item_order": 10,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10275,7 +10310,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_red_cedar-thumbnail.png",
         "width": 100,
@@ -10298,7 +10333,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 10,
+      "item_order": 11,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10309,7 +10344,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_pitch_pine-thumbnail.png",
         "width": 100,
@@ -10332,7 +10367,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 11,
+      "item_order": 12,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10343,7 +10378,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_bald_cypress-thumbnail.png",
         "width": 100,
@@ -10366,7 +10401,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 12,
+      "item_order": 13,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10377,7 +10412,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_teak-thumbnail.png",
         "width": 100,
@@ -10400,7 +10435,7 @@
       "group": "Wood",
       "group_slug": "wood",
       "group_order": 60,
-      "item_order": 13,
+      "item_order": 14,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -10411,7 +10446,7 @@
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-11.1",
       "thumbnail": {
         "path": "art/icons/structures/structures-buildings/art_maritime_foundation_coconut_palm-thumbnail.png",
         "width": 100,
@@ -12576,5 +12611,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-10.6"
+  "latest_release": "2026-12-11.1"
 }

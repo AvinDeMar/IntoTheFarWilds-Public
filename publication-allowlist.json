@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-10.6",
+  "release": "2026-12-11.1",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ab56cbe443efec8218a0428a5f7b1677cb932e4d8d63751bd3c90117008ec6c4"
+      "sha256": "113b95626036a20a8838025f4e6456f2c3fa84f4496005560ec0166ac13cfc5b"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -3520,6 +3520,14 @@
       "sha256": "ae145d555a9397f4501a9dc9afcd1f3345b6fe442552bf256ea9595a4b5ab9a1"
     },
     {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor-preview.png",
+      "sha256": "625c03fe7c61bf0e772d40e8a9a0a89aa0301305fab3f487ecc549f3bbaf9af9"
+    },
+    {
+      "path": "art/icons/structures/wood/str_log_ceiling_floor-thumbnail.png",
+      "sha256": "cde4cb29a69c5abb5e92401758a7d1cc38750c7c46576c677f77ef5b1c8b3ada"
+    },
+    {
       "path": "art/icons/vehicles/personal-craft/veh_canoe-preview.png",
       "sha256": "136d97d220670bd9bdb5868eeff9e9856ece04260947a4aaa4450290e2fe9206"
     },
@@ -3537,11 +3545,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "13f9c898d4738ad1ebef044010fd4bbe6290010cc8215e2c855ad19d159844f1"
+      "sha256": "08c448e38fc619e139f032d20a7a75f9df204a9a90a6c6578c1d22aedfb7d4be"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "54b6649aae63d9d0504b3c17abfae18f225f8a524593fe3fbdf27f61719449ec"
+      "sha256": "dd8e87d54aff640d0a32a71e381ecb9f6cba8f62a5d98ce7cae64425051093db"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3549,7 +3557,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "2b0c229cf48230a97264a3b88604d0eee1a79e57d6504e2a1e57561cc56f3d39"
+      "sha256": "25e334b0c2d2a4eba1a5a5564257b1b853d65effb00f3f63c54fbbd5c49a5c37"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -3698,6 +3706,10 @@
     {
       "path": "releases/2026-12-10.6.json",
       "sha256": "4e0c4dba992d54119ff7effa717751148e374e4380a524a86b4e3965c5e5855d"
+    },
+    {
+      "path": "releases/2026-12-11.1.json",
+      "sha256": "5021119af1ca97ff26c85d98fbe669c559b44b36add95080c24e917a6205e1d9"
     },
     {
       "path": "requirements.txt",
