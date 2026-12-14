@@ -1,0 +1,10 @@
+{
+  "release": "2026-12-14.2",
+  "date": "2026-12-14",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "STR_COBBLE_WALL"
+  ],
+  "published_items": 445,
+  "selection": "Explicitly owner-authorized approved artwork; no automatic source synchronization"
+}
