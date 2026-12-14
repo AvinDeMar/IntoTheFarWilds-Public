@@ -41,7 +41,8 @@
     "2026-12-10.5",
     "2026-12-10.6",
     "2026-12-11.1",
-    "2026-12-11.2"
+    "2026-12-11.2",
+    "2026-12-14.1"
   ],
   "items": [
     {
@@ -11865,28 +11866,28 @@
       "group_slug": "cobble",
       "group_order": 62,
       "item_order": 14,
-      "version": "v004",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          95,
-          181,
-          925,
-          845
+          282,
+          330,
+          742,
+          698
         ],
         "resampling": "float-lanczos"
       },
-      "publication_version": "2026-12-10.1",
+      "publication_version": "2026-12-14.1",
       "thumbnail": {
         "path": "art/icons/structures/cobble/str_cobble_foundation-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "ba664a3378a2cfb404ce390cac92e86016970670176c1c9d74e20c696984b8b4"
+        "sha256": "a718d8d0abbd560d6736b42a9115e438323d8d56267ae54f08a713a7eebfa1ae"
       },
       "preview": {
         "path": "art/icons/structures/cobble/str_cobble_foundation-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "a71ac27dbef31a27e628de269d15d3bef3e4fbb738b3cf025e926a0520e1bd16"
+        "sha256": "6d98ddebef70f9d10e959631c6e35e0426893b7a1257429279a911c837d8b8d7"
       }
     },
     {
@@ -12816,5 +12817,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-11.2"
+  "latest_release": "2026-12-14.1"
 }

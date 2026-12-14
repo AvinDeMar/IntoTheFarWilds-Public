@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-11.2",
+  "release": "2026-12-14.1",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -2937,11 +2937,11 @@
     },
     {
       "path": "art/icons/structures/cobble/str_cobble_foundation-preview.png",
-      "sha256": "a71ac27dbef31a27e628de269d15d3bef3e4fbb738b3cf025e926a0520e1bd16"
+      "sha256": "6d98ddebef70f9d10e959631c6e35e0426893b7a1257429279a911c837d8b8d7"
     },
     {
       "path": "art/icons/structures/cobble/str_cobble_foundation-thumbnail.png",
-      "sha256": "ba664a3378a2cfb404ce390cac92e86016970670176c1c9d74e20c696984b8b4"
+      "sha256": "a718d8d0abbd560d6736b42a9115e438323d8d56267ae54f08a713a7eebfa1ae"
     },
     {
       "path": "art/icons/structures/cobble/str_cobble_foundation_basalt-preview.png",
@@ -3593,11 +3593,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "bd36c22c57415815e41d14710b6273bb0a2ef684172f4d7fad5c0a4ca68d9309"
+      "sha256": "975f2844d68e8e62f0eecb5df29ce7e79199b5c21a0b103681c8dbc83eae71a4"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "cbb940e1403b99259ee40a417db016501fb9221a361a26d3f4518adb021c6672"
+      "sha256": "e3ad876f40289a6036115e7d943f735b6dcecf348a4375848ac2a77a798392ef"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3605,7 +3605,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "98ec056cbf569f34e5ebf437c8dae191ccef95be600c4c14c013e3ab4ad6f099"
+      "sha256": "a0d55ddfe29d2760d46a0a34514b565506a189b3061864440704a0aa994f3b5c"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -3762,6 +3762,10 @@
     {
       "path": "releases/2026-12-11.2.json",
       "sha256": "b608938f5c49da1c84a2c4e7a9e118dc70669aac44bb92bed082c7a44b3016ca"
+    },
+    {
+      "path": "releases/2026-12-14.1.json",
+      "sha256": "8a6e5a876b3e32c5ee6afe90cf40238700193f84d855bc95cf7768859ba4b1e2"
     },
     {
       "path": "requirements.txt",
