@@ -29,7 +29,8 @@ Transparent previews, original family order, and larger images one click away.
 [Repair - Hammers](docs/ARTWORK_CATALOG.md#equipment-hammers) · [Melee / Ranged](docs/ARTWORK_CATALOG.md#equipment-melee-ranged) · [Ranged - Bows](docs/ARTWORK_CATALOG.md#equipment-bows) · [Ammunition - Bow](docs/ARTWORK_CATALOG.md#ammunition-bow) · [Ammunition - Crossbow](docs/ARTWORK_CATALOG.md#ammunition-crossbow)
 [Ammunition - Ballista](docs/ARTWORK_CATALOG.md#ammunition-ballista) · [Ammunition - Firearms (Small)](docs/ARTWORK_CATALOG.md#ammunition-pistol) · [Ammunition - Firearms (Large)](docs/ARTWORK_CATALOG.md#ammunition-rifle) · [Ammunition - Gatling](docs/ARTWORK_CATALOG.md#ammunition-gatling) · [Ammunition - Small Artillery](docs/ARTWORK_CATALOG.md#ammunition-small-artillery)
 [Ammunition - Medium Artillery](docs/ARTWORK_CATALOG.md#ammunition-medium-artillery) · [Ammunition - Large Artillery](docs/ARTWORK_CATALOG.md#ammunition-large-artillery) · [Maritime Structures](docs/ARTWORK_CATALOG.md#structures-maritime-structures) · [Personal Craft](docs/ARTWORK_CATALOG.md#vehicles-personal-craft) · [Thatch](docs/ARTWORK_CATALOG.md#structures-thatch)
-[Wood](docs/ARTWORK_CATALOG.md#structures-wood) · [Half-Timber](docs/ARTWORK_CATALOG.md#structures-half-timber) · [Cobble](docs/ARTWORK_CATALOG.md#structures-cobble) · [Brick](docs/ARTWORK_CATALOG.md#structures-brick) · [Doors](docs/ARTWORK_CATALOG.md#structures-doors)
+[Wood](docs/ARTWORK_CATALOG.md#structures-wood) · [Half-Timber](docs/ARTWORK_CATALOG.md#structures-half-timber) · [Metal](docs/ARTWORK_CATALOG.md#structures-metal) · [Cobble](docs/ARTWORK_CATALOG.md#structures-cobble) · [Alloy](docs/ARTWORK_CATALOG.md#structures-alloy)
+[Brick](docs/ARTWORK_CATALOG.md#structures-brick)
 
 ### Artwork rights
 
