@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-14.2",
+  "release": "2026-12-14.3",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "512668c613d0d9b7483c730419c702cf060e18ae9b90d85eb1325e024d79a2f3"
+      "sha256": "39ae1244d8b9f0d1d40d0f1583ecb8ce732b1bf00d204ce757bce0428fb114fe"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -3048,6 +3048,286 @@
       "sha256": "a0a061d857a3b9e3b408ef211faa92725f3439904898a432b7be914efe99eb6c"
     },
     {
+      "path": "art/icons/structures/doors/str_alloy_door-preview.png",
+      "sha256": "860404e2956602cafa09af1fd7ad99a969c34a699210e3b416b822404085cc83"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door-thumbnail.png",
+      "sha256": "f453e057ad6ef9c97cfdb430b531090b0e91ce122275ffc1002526626341a73a"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_billon-preview.png",
+      "sha256": "7f2f299ae4bd2e0ba479fa0ea0f3edb5471d532fd18d2e78c70ef3df50e6e233"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_billon-thumbnail.png",
+      "sha256": "671435dbd8fd16eaa7f9a453860071edd98870aa8bf4a415c627bbb09013120c"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_brass-preview.png",
+      "sha256": "e0be17b53ff8e3cc7cc75da539f22849504df6ab0cc14db3736173992f81a945"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_brass-thumbnail.png",
+      "sha256": "077d8fec0a325b8b4510bccf1a5feea8cb1bc1cf4d140baa44253a60a3aac6ee"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_bronze-preview.png",
+      "sha256": "c7437c3e9a83f124b2978277a52387cc23cd2c9802adc61d05094a64df8110c8"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_bronze-thumbnail.png",
+      "sha256": "ed90558273deda40faae392624788dbe6147130e120920cef97266045dcedce9"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_electrum-preview.png",
+      "sha256": "9ce22ad6a0e06fc3296924047c2724c9f4432b382545c0432ee7783d9e5aa4d3"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_electrum-thumbnail.png",
+      "sha256": "a4648b0aa883d08da1b190deec9dc3af7da2824a05a0414d24eb22e6a8d2a760"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_pewter-preview.png",
+      "sha256": "70b13615251a7230a85bc32cfffe54446fa868ee016d8b5129700bba6dba2e33"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_pewter-thumbnail.png",
+      "sha256": "bb8bc3c45c75db67921a0ad97c178a388686d43a00dfea4fcf571217761b638b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_steel-preview.png",
+      "sha256": "0017aa5736948b3a0c6b303a1f01c94942e7359d6daf5135996283803d3cce02"
+    },
+    {
+      "path": "art/icons/structures/doors/str_alloy_door_steel-thumbnail.png",
+      "sha256": "46ccf9cfced526efc11984c00d0ad7ae989992e6f512b1dc051103a8d8ee09dd"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door-preview.png",
+      "sha256": "aeeaa854e92b85cb3c71ca5b14ee470d47f3d7b5b85302a6365f7a0294ad8f82"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door-thumbnail.png",
+      "sha256": "078c8ecc2ecdf839881ca5d0f612d92a56cc0f0a8f51f68429044fc52e74d4ba"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_bald_cypress_timber-preview.png",
+      "sha256": "d5c287cdbba6324b94825632ebfb71491b4af01e49a158cb552bc1344082dbe2"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_bald_cypress_timber-thumbnail.png",
+      "sha256": "7fc1b66f07e745a403089f2b2d686016da6d3d7edb82a839a6dd1a4832acbd4b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_coconut_palm_timber-preview.png",
+      "sha256": "8ab74b221cb5c667e05e853cd08ec5ebd744b95d0e6200e2de12477a6ad36c71"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_coconut_palm_timber-thumbnail.png",
+      "sha256": "7446365b3199227a30ce345351479785dac27c48b5e30cd91640d27125a82ae7"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_pitch_pine_timber-preview.png",
+      "sha256": "3cf9f0afd1841140f5341515ceb6815774a7f2205926a312beda5c5b0157fb1d"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_pitch_pine_timber-thumbnail.png",
+      "sha256": "02370b78d6f2daafaa33f80e03005c52eb105319afdd5d81f1a9d6139e6c6be2"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_red_cedar_timber-preview.png",
+      "sha256": "535a40769bbb7ffc80fbbaa36cbeac1b8b81351f97c5febc67ab167de177688b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_red_cedar_timber-thumbnail.png",
+      "sha256": "bc8df4fe302054b6602c4a83fe22dbcb216ee9596ef959958cdd09de8ea89043"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_teak_timber-preview.png",
+      "sha256": "93a858dac8597d05bda7de86e9bbed2793b42bae5d513b0f25c0a0c43856279b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_teak_timber-thumbnail.png",
+      "sha256": "5d4745fca42ea3c9e07a610ee2e77d9c605d456f15c6f755227243bf2430113b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_white_oak_timber-preview.png",
+      "sha256": "28303e0d870a0f0e9bbf48dbc39fe689a0028560b33bbe8b7ce40911f00ed842"
+    },
+    {
+      "path": "art/icons/structures/doors/str_half_timber_door_white_oak_timber-thumbnail.png",
+      "sha256": "c54168d29af9d089506861ee7cbecb96e6ad25393071ff06935016af7da4862f"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door-preview.png",
+      "sha256": "fde3dd2fbf1e440a6474630fa66052be2806f86c9d0c5828db4bbeb57387585b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door-thumbnail.png",
+      "sha256": "b78c45a8c5be2f6438f55410b8dfc877709fac7f004a679ebb81441edc490468"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_bald_cypress-preview.png",
+      "sha256": "6c987ecfbbb05690014127cdcb8bb4e81e1b02b30b7d0904da1048d9afc6627c"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_bald_cypress-thumbnail.png",
+      "sha256": "661dc52aa756419b96591ab39db044cbbaf456ff06b5d4904fc9a02f38e223bc"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_coconut_palm-preview.png",
+      "sha256": "9fcafc44f15cf37d84f9e548059289645fedcf1a8d80d37553e641bba3ac3411"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_coconut_palm-thumbnail.png",
+      "sha256": "d7ee6667bd156b6abb8a562d81886407a87c8e059c0681927094b102d19ee23f"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_pitch_pine-preview.png",
+      "sha256": "ae5ec9cc6137406bcc85259b06d508558708d94a6f646e6dfa1b0e193058cd50"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_pitch_pine-thumbnail.png",
+      "sha256": "4d274ca3754bea11238c558840cb6aac571650736ea1a11ff460c818e4860e91"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_red_cedar-preview.png",
+      "sha256": "169330aa4ec762f23e45b84318b23022873851960fda67c1805ce3ef43244bed"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_red_cedar-thumbnail.png",
+      "sha256": "23b83f12662ad43f3f6cb7e7c5cdd1140627657c12df2ce2ce972865f3f41da2"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_teak-preview.png",
+      "sha256": "fcd9fe59b6a36a3bfb4ff339051a262f44a5834fa352c16ada2ff4ba3f5ac9f6"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_teak-thumbnail.png",
+      "sha256": "95397106d4b3c66afd49a27bc5f233968f32ebcb14ce74a684c796eb5b806309"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_white_oak-preview.png",
+      "sha256": "ac85e966fae89803247fb6fd79cbbf78d6a241321a0bf400126dd3dda412187d"
+    },
+    {
+      "path": "art/icons/structures/doors/str_log_door_white_oak-thumbnail.png",
+      "sha256": "a7dbc962716e07e7bab5732d5559e58ee43b252a4cbd5bf833b4087e617b7bee"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door-preview.png",
+      "sha256": "acc8d5bf85e9ec06fbf2e8b84cb9b57d8a291a752a6def59a2106b2e3bd0a75f"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door-thumbnail.png",
+      "sha256": "b6d4be23015dacf8325955d018a7042a481f5f45459b150dac51cb74549ed22e"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_copper-preview.png",
+      "sha256": "c57c3a66469ce89dab4dc70a33f74af5eeb444c07399ef77f7074c20d7053eb7"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_copper-thumbnail.png",
+      "sha256": "74722e116086131e0c8442953ea3ae1d3343ad526cda5ab120b01ba68f5577e1"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_iron-preview.png",
+      "sha256": "b86e3ed843dabb87d718e03ff1d84084b24707b676acc6a59baeefab5f0de642"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_iron-thumbnail.png",
+      "sha256": "3bc7dcc46c3a877ff0486c70b51443e7930e915e56534578aa471095be98ae40"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_lead-preview.png",
+      "sha256": "20fc3f51900bb6c9b43c93b625a1209e2ea8afada621dbc4fbcd9f2691192349"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_lead-thumbnail.png",
+      "sha256": "214cbc25fdb71c0bccc00bef6671e5144078b543de605022f3fce71ddac4bcac"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_silver-preview.png",
+      "sha256": "2131ff3970415b2fec9aacda30c586a7d70829733404623c2f3dc2c1a06935ca"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_silver-thumbnail.png",
+      "sha256": "a28f360d17539c31363215f588e31bdc21e0f55d6b84416e4aacd19f1ac07927"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_tin-preview.png",
+      "sha256": "c3235f92cbd24ad823aa67c7694228057a2f183cf623b234b7fc729e4c67ae5b"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_tin-thumbnail.png",
+      "sha256": "bd3676beff087bf73c3c70f387dce49c0b1d6f17f5710dbf68bbf06d08bb9244"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_zinc-preview.png",
+      "sha256": "f45415b489452b04544999530f7d312e88bd46a920d2aac7dcdf5823b802e1e5"
+    },
+    {
+      "path": "art/icons/structures/doors/str_metal_door_zinc-thumbnail.png",
+      "sha256": "1eb1b746f6b38c9748f2fb4b27ee529b754f794023e9fddde4d6c2cf0829f256"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door-preview.png",
+      "sha256": "eb944abf78678f38c3320e3ccc50f12a39af0b4bba2a2cf15bfc051dd6568560"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door-thumbnail.png",
+      "sha256": "f937659aefeb0e603a6b3bc7165828e10a384d27564a949c319a4a65e6114a9a"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_bark_strips-preview.png",
+      "sha256": "b99c39e51c51f19020362a88969060fc8913ceab5c696c93e1133adf7ddd23e3"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_bark_strips-thumbnail.png",
+      "sha256": "ace12e7876d1b9627ea12b3351e59c83f3f77965722cf6c5c91b4314aff24104"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_brushwood-preview.png",
+      "sha256": "52f6e79b729f4835d034ff7b408239ccba5c0496a25c6cff1ebd617f78207334"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_brushwood-thumbnail.png",
+      "sha256": "5d3ba1d51d2ff2d5d6263004b1ab81c252d3baf12703b6b5da74f9364f45a695"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_cane_stalks-preview.png",
+      "sha256": "4e84756a039ad3858f02617c3c2ea4e106d27e137933d5cf48fb3f24dd63f738"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_cane_stalks-thumbnail.png",
+      "sha256": "276d665e6a981fdd9bad7cd1fec029f221d8a71638354cac43cd6295149fbfbb"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_palm_fronds-preview.png",
+      "sha256": "0b0cef497015f3079683b0784774cd53cdd95d89adc73811cab410ad57b89c56"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_palm_fronds-thumbnail.png",
+      "sha256": "3a42947a2a9812c3a184e14c4232f3e8b193dcb421fe9c7d7d009566c79867ff"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_river_reed-preview.png",
+      "sha256": "1889faaea7178328ec0dbf41332356af39b4ab89678f9d209ce7f47f259440ef"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_river_reed-thumbnail.png",
+      "sha256": "09bafff7e02489cf2ee4f1fcee8d401715af5840b457ef06ed18db377a026415"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_straw-preview.png",
+      "sha256": "6b775bda253f6b751d8e72eb112b3926a5be42917db34469abd287bed0a45d6f"
+    },
+    {
+      "path": "art/icons/structures/doors/str_thatch_door_straw-thumbnail.png",
+      "sha256": "9c29093396dd010ad08fe469b951ea79e0d3491ec51573ef0d62a440d357a878"
+    },
+    {
       "path": "art/icons/structures/half-timber/str_half_timber_ceiling_floor-preview.png",
       "sha256": "95de7ea74bf5d7151cd40e4bafe8f87fed4af8d59d7ca2f8f2cb9cb53e346d23"
     },
@@ -3593,11 +3873,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "ff68a6ab6b1b657c28caa5e3052a4589737bda1533acc8ac2f7f8fb5a836ff8f"
+      "sha256": "44a1e7eee7adff337a84a9a1fdf4e948d39eb8d3bf7fc6296f973846aac66889"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "78a791ec0432156d9d9afe4dfa643aae394fa1e943c12ca2f51c4d8afa42ff83"
+      "sha256": "13798f7be87b6ae34f64cfc6b02ac72d3071ebfcc31ca3f5dd584c0980b29452"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3605,7 +3885,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "4fb075c98a0a363ba0ced5967eeff469ecefcabc43fe0275fe3b3db132bb4696"
+      "sha256": "494b0e41435c8829fbb37739e6547de7d929d5f68ee796098a97ce76a8d3f2be"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -3770,6 +4050,10 @@
     {
       "path": "releases/2026-12-14.2.json",
       "sha256": "78e2bfe8628368454f39586c9a6bf75a746bfbbc12695812686335894308d331"
+    },
+    {
+      "path": "releases/2026-12-14.3.json",
+      "sha256": "b7cf7e45a91778ed33fc38f4c18d6036c722cc9f1dcdcddb374cc0530f18e516"
     },
     {
       "path": "requirements.txt",
