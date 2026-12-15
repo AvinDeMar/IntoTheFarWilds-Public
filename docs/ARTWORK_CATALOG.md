@@ -19,8 +19,8 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Repair - Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Ranged - Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
 [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
 [Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Maritime Structures](#structures-maritime-structures) · [Personal Craft](#vehicles-personal-craft) · [Thatch](#structures-thatch)
-[Wood](#structures-wood) · [Half-Timber](#structures-half-timber) · [Metal](#structures-metal) · [Cobble](#structures-cobble) · [Alloy](#structures-alloy)
-[Brick](#structures-brick)
+[Wood](#structures-wood) · [Half-Timber](#structures-half-timber) · [Cobble](#structures-cobble) · [Metal](#structures-metal) · [Brick](#structures-brick)
+[Alloy](#structures-alloy)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -682,16 +682,6 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
-<a id="structures-metal"></a>
-## Metal
-
-| Metal Door | Iron Door | Copper Door | Tin Door | Lead Door | Zinc Door | Silver Door |
-|---|---|---|---|---|---|---|
-| [![Metal Door](../art/icons/structures/doors/str_metal_door-thumbnail.png?v=b6d4be23015d)](../art/icons/structures/doors/str_metal_door-preview.png?v=acc8d5bf85e9) | [![Iron Door](../art/icons/structures/doors/str_metal_door_iron-thumbnail.png?v=3bc7dcc46c3a)](../art/icons/structures/doors/str_metal_door_iron-preview.png?v=b86e3ed843da) | [![Copper Door](../art/icons/structures/doors/str_metal_door_copper-thumbnail.png?v=74722e116086)](../art/icons/structures/doors/str_metal_door_copper-preview.png?v=c57c3a66469c) | [![Tin Door](../art/icons/structures/doors/str_metal_door_tin-thumbnail.png?v=bd3676beff08)](../art/icons/structures/doors/str_metal_door_tin-preview.png?v=c3235f92cbd2) | [![Lead Door](../art/icons/structures/doors/str_metal_door_lead-thumbnail.png?v=214cbc25fdb7)](../art/icons/structures/doors/str_metal_door_lead-preview.png?v=20fc3f51900b) | [![Zinc Door](../art/icons/structures/doors/str_metal_door_zinc-thumbnail.png?v=1eb1b746f6b3)](../art/icons/structures/doors/str_metal_door_zinc-preview.png?v=f45415b48945) | [![Silver Door](../art/icons/structures/doors/str_metal_door_silver-thumbnail.png?v=a28f360d1753)](../art/icons/structures/doors/str_metal_door_silver-preview.png?v=2131ff397041) |
-| v002 | v001 | v001 | v001 | v001 | v001 | v001 |
-
-[Back to collections](#collections)
-
 <a id="structures-cobble"></a>
 ## Cobble
 
@@ -712,13 +702,13 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 [Back to collections](#collections)
 
-<a id="structures-alloy"></a>
-## Alloy
+<a id="structures-metal"></a>
+## Metal
 
-| Alloy Door | Bronze Door | Steel Door | Brass Door | Pewter Door | Billon Door | Electrum Door |
+| Metal Door | Iron Door | Copper Door | Tin Door | Lead Door | Zinc Door | Silver Door |
 |---|---|---|---|---|---|---|
-| [![Alloy Door](../art/icons/structures/doors/str_alloy_door-thumbnail.png?v=f453e057ad6e)](../art/icons/structures/doors/str_alloy_door-preview.png?v=860404e29566) | [![Bronze Door](../art/icons/structures/doors/str_alloy_door_bronze-thumbnail.png?v=ed90558273de)](../art/icons/structures/doors/str_alloy_door_bronze-preview.png?v=c7437c3e9a83) | [![Steel Door](../art/icons/structures/doors/str_alloy_door_steel-thumbnail.png?v=46ccf9cfced5)](../art/icons/structures/doors/str_alloy_door_steel-preview.png?v=0017aa573694) | [![Brass Door](../art/icons/structures/doors/str_alloy_door_brass-thumbnail.png?v=077d8fec0a32)](../art/icons/structures/doors/str_alloy_door_brass-preview.png?v=e0be17b53ff8) | [![Pewter Door](../art/icons/structures/doors/str_alloy_door_pewter-thumbnail.png?v=bb8bc3c45c75)](../art/icons/structures/doors/str_alloy_door_pewter-preview.png?v=70b13615251a) | [![Billon Door](../art/icons/structures/doors/str_alloy_door_billon-thumbnail.png?v=671435dbd8fd)](../art/icons/structures/doors/str_alloy_door_billon-preview.png?v=7f2f299ae4bd) | [![Electrum Door](../art/icons/structures/doors/str_alloy_door_electrum-thumbnail.png?v=a4648b0aa883)](../art/icons/structures/doors/str_alloy_door_electrum-preview.png?v=9ce22ad6a0e0) |
-| v002 | v002 | v001 | v003 | v002 | v003 | v002 |
+| [![Metal Door](../art/icons/structures/doors/str_metal_door-thumbnail.png?v=b6d4be23015d)](../art/icons/structures/doors/str_metal_door-preview.png?v=acc8d5bf85e9) | [![Iron Door](../art/icons/structures/doors/str_metal_door_iron-thumbnail.png?v=3bc7dcc46c3a)](../art/icons/structures/doors/str_metal_door_iron-preview.png?v=b86e3ed843da) | [![Copper Door](../art/icons/structures/doors/str_metal_door_copper-thumbnail.png?v=74722e116086)](../art/icons/structures/doors/str_metal_door_copper-preview.png?v=c57c3a66469c) | [![Tin Door](../art/icons/structures/doors/str_metal_door_tin-thumbnail.png?v=bd3676beff08)](../art/icons/structures/doors/str_metal_door_tin-preview.png?v=c3235f92cbd2) | [![Lead Door](../art/icons/structures/doors/str_metal_door_lead-thumbnail.png?v=214cbc25fdb7)](../art/icons/structures/doors/str_metal_door_lead-preview.png?v=20fc3f51900b) | [![Zinc Door](../art/icons/structures/doors/str_metal_door_zinc-thumbnail.png?v=1eb1b746f6b3)](../art/icons/structures/doors/str_metal_door_zinc-preview.png?v=f45415b48945) | [![Silver Door](../art/icons/structures/doors/str_metal_door_silver-thumbnail.png?v=a28f360d1753)](../art/icons/structures/doors/str_metal_door_silver-preview.png?v=2131ff397041) |
+| v002 | v001 | v001 | v001 | v001 | v001 | v001 |
 
 [Back to collections](#collections)
 
@@ -739,6 +729,16 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|---|---|---|---|
 | [![Brick Foundation](../art/icons/structures/brick/str_brick_foundation-thumbnail.png?v=e909444c8c0d)](../art/icons/structures/brick/str_brick_foundation-preview.png?v=3ad51dd917c1) | [![White Brick Foundation](../art/icons/structures/brick/str_brick_foundation_white_brick-thumbnail.png?v=ea7c9bc7f686)](../art/icons/structures/brick/str_brick_foundation_white_brick-preview.png?v=504a710fb655) | [![Green Glaze Brick Foundation](../art/icons/structures/brick/str_brick_foundation_green_glaze_brick-thumbnail.png?v=cc66d8fcaec2)](../art/icons/structures/brick/str_brick_foundation_green_glaze_brick-preview.png?v=c412fda775c8) | [![Sand Brick Foundation](../art/icons/structures/brick/str_brick_foundation_sand_brick-thumbnail.png?v=c7ef6e589fe7)](../art/icons/structures/brick/str_brick_foundation_sand_brick-preview.png?v=5d04ef476973) | [![Blue Brick Foundation](../art/icons/structures/brick/str_brick_foundation_blue_brick-thumbnail.png?v=9cbd5371d182)](../art/icons/structures/brick/str_brick_foundation_blue_brick-preview.png?v=4bc9b5cb2e0a) | [![Red Brick Foundation](../art/icons/structures/brick/str_brick_foundation_red_brick-thumbnail.png?v=e7c635c40309)](../art/icons/structures/brick/str_brick_foundation_red_brick-preview.png?v=9e803b64fee7) | [![Ashen Brick Foundation](../art/icons/structures/brick/str_brick_foundation_ashen_brick-thumbnail.png?v=7e6fa1386dd2)](../art/icons/structures/brick/str_brick_foundation_ashen_brick-preview.png?v=3cf4124de8c1) |
 | v001 | v001 | v001 | v001 | v001 | v001 | v001 |
+
+[Back to collections](#collections)
+
+<a id="structures-alloy"></a>
+## Alloy
+
+| Alloy Door | Bronze Door | Steel Door | Brass Door | Pewter Door | Billon Door | Electrum Door |
+|---|---|---|---|---|---|---|
+| [![Alloy Door](../art/icons/structures/doors/str_alloy_door-thumbnail.png?v=f453e057ad6e)](../art/icons/structures/doors/str_alloy_door-preview.png?v=860404e29566) | [![Bronze Door](../art/icons/structures/doors/str_alloy_door_bronze-thumbnail.png?v=ed90558273de)](../art/icons/structures/doors/str_alloy_door_bronze-preview.png?v=c7437c3e9a83) | [![Steel Door](../art/icons/structures/doors/str_alloy_door_steel-thumbnail.png?v=46ccf9cfced5)](../art/icons/structures/doors/str_alloy_door_steel-preview.png?v=0017aa573694) | [![Brass Door](../art/icons/structures/doors/str_alloy_door_brass-thumbnail.png?v=077d8fec0a32)](../art/icons/structures/doors/str_alloy_door_brass-preview.png?v=e0be17b53ff8) | [![Pewter Door](../art/icons/structures/doors/str_alloy_door_pewter-thumbnail.png?v=bb8bc3c45c75)](../art/icons/structures/doors/str_alloy_door_pewter-preview.png?v=70b13615251a) | [![Billon Door](../art/icons/structures/doors/str_alloy_door_billon-thumbnail.png?v=671435dbd8fd)](../art/icons/structures/doors/str_alloy_door_billon-preview.png?v=7f2f299ae4bd) | [![Electrum Door](../art/icons/structures/doors/str_alloy_door_electrum-thumbnail.png?v=a4648b0aa883)](../art/icons/structures/doors/str_alloy_door_electrum-preview.png?v=9ce22ad6a0e0) |
+| v002 | v002 | v001 | v003 | v002 | v003 | v002 |
 
 [Back to collections](#collections)
 

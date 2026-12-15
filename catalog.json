@@ -45,7 +45,8 @@
     "2026-12-14.1",
     "2026-12-14.2",
     "2026-12-14.3",
-    "2026-12-14.4"
+    "2026-12-14.4",
+    "2026-12-15.1"
   ],
   "items": [
     {
@@ -12098,244 +12099,6 @@
       }
     },
     {
-      "id": "STR_METAL_DOOR",
-      "name": "metal door",
-      "display_name": "Metal Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 0,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          51,
-          147,
-          961,
-          875
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "b6d4be23015dacf8325955d018a7042a481f5f45459b150dac51cb74549ed22e"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "acc8d5bf85e9ec06fbf2e8b84cb9b57d8a291a752a6def59a2106b2e3bd0a75f"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_IRON",
-      "name": "iron door",
-      "display_name": "Iron Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 1,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          57,
-          153,
-          962,
-          877
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_iron-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "3bc7dcc46c3a877ff0486c70b51443e7930e915e56534578aa471095be98ae40"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_iron-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "b86e3ed843dabb87d718e03ff1d84084b24707b676acc6a59baeefab5f0de642"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_COPPER",
-      "name": "copper door",
-      "display_name": "Copper Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 2,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          172,
-          243,
-          842,
-          779
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_copper-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "74722e116086131e0c8442953ea3ae1d3343ad526cda5ab120b01ba68f5577e1"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_copper-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "c57c3a66469ce89dab4dc70a33f74af5eeb444c07399ef77f7074c20d7053eb7"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_TIN",
-      "name": "tin door",
-      "display_name": "Tin Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 3,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          65,
-          159,
-          955,
-          871
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_tin-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "bd3676beff087bf73c3c70f387dce49c0b1d6f17f5710dbf68bbf06d08bb9244"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_tin-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "c3235f92cbd24ad823aa67c7694228057a2f183cf623b234b7fc729e4c67ae5b"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_LEAD",
-      "name": "lead door",
-      "display_name": "Lead Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 4,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          96,
-          179,
-          931,
-          847
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_lead-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "214cbc25fdb71c0bccc00bef6671e5144078b543de605022f3fce71ddac4bcac"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_lead-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "20fc3f51900bb6c9b43c93b625a1209e2ea8afada621dbc4fbcd9f2691192349"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_ZINC",
-      "name": "zinc door",
-      "display_name": "Zinc Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 5,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          170,
-          240,
-          845,
-          780
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_zinc-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "1eb1b746f6b38c9748f2fb4b27ee529b754f794023e9fddde4d6c2cf0829f256"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_zinc-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "f45415b489452b04544999530f7d312e88bd46a920d2aac7dcdf5823b802e1e5"
-      }
-    },
-    {
-      "id": "STR_METAL_DOOR_SILVER",
-      "name": "silver door",
-      "display_name": "Silver Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Metal",
-      "group_slug": "metal",
-      "group_order": 62,
-      "item_order": 6,
-      "version": "v001",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          48,
-          155,
-          963,
-          887
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_metal_door_silver-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "a28f360d17539c31363215f588e31bdc21e0f55d6b84416e4aacd19f1ac07927"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_metal_door_silver-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "2131ff3970415b2fec9aacda30c586a7d70829733404623c2f3dc2c1a06935ca"
-      }
-    },
-    {
       "id": "STR_COBBLE_CEILING_FLOOR",
       "name": "cobble floor",
       "display_name": "Cobble Ceiling",
@@ -12343,7 +12106,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 0,
       "version": "v002",
       "presentation": {
@@ -12377,7 +12140,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 1,
       "version": "v002",
       "presentation": {
@@ -12411,7 +12174,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 2,
       "version": "v002",
       "presentation": {
@@ -12445,7 +12208,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 3,
       "version": "v002",
       "presentation": {
@@ -12479,7 +12242,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 4,
       "version": "v002",
       "presentation": {
@@ -12513,7 +12276,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 5,
       "version": "v002",
       "presentation": {
@@ -12547,7 +12310,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 6,
       "version": "v002",
       "presentation": {
@@ -12581,7 +12344,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 7,
       "version": "v001",
       "presentation": {
@@ -12615,7 +12378,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 8,
       "version": "v001",
       "presentation": {
@@ -12649,7 +12412,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 9,
       "version": "v001",
       "presentation": {
@@ -12683,7 +12446,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 10,
       "version": "v001",
       "presentation": {
@@ -12717,7 +12480,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 11,
       "version": "v001",
       "presentation": {
@@ -12751,7 +12514,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 12,
       "version": "v001",
       "presentation": {
@@ -12785,7 +12548,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 13,
       "version": "v001",
       "presentation": {
@@ -12819,7 +12582,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 14,
       "version": "v001",
       "presentation": {
@@ -12853,7 +12616,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -12887,7 +12650,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 16,
       "version": "v001",
       "presentation": {
@@ -12921,7 +12684,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 17,
       "version": "v001",
       "presentation": {
@@ -12955,7 +12718,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 18,
       "version": "v001",
       "presentation": {
@@ -12989,7 +12752,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 19,
       "version": "v001",
       "presentation": {
@@ -13023,7 +12786,7 @@
       "category": "structures",
       "group": "Cobble",
       "group_slug": "cobble",
-      "group_order": 63,
+      "group_order": 62,
       "item_order": 20,
       "version": "v001",
       "presentation": {
@@ -13050,241 +12813,241 @@
       }
     },
     {
-      "id": "STR_ALLOY_DOOR",
-      "name": "alloy door",
-      "display_name": "Alloy Door",
+      "id": "STR_METAL_DOOR",
+      "name": "metal door",
+      "display_name": "Metal Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 0,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          54,
-          149,
-          944,
-          861
+          51,
+          147,
+          961,
+          875
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "f453e057ad6ef9c97cfdb430b531090b0e91ce122275ffc1002526626341a73a"
+        "sha256": "b6d4be23015dacf8325955d018a7042a481f5f45459b150dac51cb74549ed22e"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "860404e2956602cafa09af1fd7ad99a969c34a699210e3b416b822404085cc83"
+        "sha256": "acc8d5bf85e9ec06fbf2e8b84cb9b57d8a291a752a6def59a2106b2e3bd0a75f"
       }
     },
     {
-      "id": "STR_ALLOY_DOOR_BRONZE",
-      "name": "bronze door",
-      "display_name": "Bronze Door",
+      "id": "STR_METAL_DOOR_IRON",
+      "name": "iron door",
+      "display_name": "Iron Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 1,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          171,
-          242,
-          831,
-          770
+          57,
+          153,
+          962,
+          877
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_bronze-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door_iron-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "ed90558273deda40faae392624788dbe6147130e120920cef97266045dcedce9"
+        "sha256": "3bc7dcc46c3a877ff0486c70b51443e7930e915e56534578aa471095be98ae40"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_bronze-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door_iron-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "c7437c3e9a83f124b2978277a52387cc23cd2c9802adc61d05094a64df8110c8"
+        "sha256": "b86e3ed843dabb87d718e03ff1d84084b24707b676acc6a59baeefab5f0de642"
       }
     },
     {
-      "id": "STR_ALLOY_DOOR_STEEL",
-      "name": "steel door",
-      "display_name": "Steel Door",
+      "id": "STR_METAL_DOOR_COPPER",
+      "name": "copper door",
+      "display_name": "Copper Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 2,
       "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          71,
-          154,
-          946,
-          854
+          172,
+          243,
+          842,
+          779
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_steel-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door_copper-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "46ccf9cfced526efc11984c00d0ad7ae989992e6f512b1dc051103a8d8ee09dd"
+        "sha256": "74722e116086131e0c8442953ea3ae1d3343ad526cda5ab120b01ba68f5577e1"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_steel-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door_copper-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "0017aa5736948b3a0c6b303a1f01c94942e7359d6daf5135996283803d3cce02"
+        "sha256": "c57c3a66469ce89dab4dc70a33f74af5eeb444c07399ef77f7074c20d7053eb7"
       }
     },
     {
-      "id": "STR_ALLOY_DOOR_BRASS",
-      "name": "brass door",
-      "display_name": "Brass Door",
+      "id": "STR_METAL_DOOR_TIN",
+      "name": "tin door",
+      "display_name": "Tin Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 3,
-      "version": "v003",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          68,
+          65,
           159,
-          928,
+          955,
+          871
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_metal_door_tin-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "bd3676beff087bf73c3c70f387dce49c0b1d6f17f5710dbf68bbf06d08bb9244"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_metal_door_tin-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c3235f92cbd24ad823aa67c7694228057a2f183cf623b234b7fc729e4c67ae5b"
+      }
+    },
+    {
+      "id": "STR_METAL_DOOR_LEAD",
+      "name": "lead door",
+      "display_name": "Lead Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
+      "item_order": 4,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          96,
+          179,
+          931,
           847
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_brass-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door_lead-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "077d8fec0a325b8b4510bccf1a5feea8cb1bc1cf4d140baa44253a60a3aac6ee"
+        "sha256": "214cbc25fdb71c0bccc00bef6671e5144078b543de605022f3fce71ddac4bcac"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_brass-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door_lead-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "e0be17b53ff8e3cc7cc75da539f22849504df6ab0cc14db3736173992f81a945"
+        "sha256": "20fc3f51900bb6c9b43c93b625a1209e2ea8afada621dbc4fbcd9f2691192349"
       }
     },
     {
-      "id": "STR_ALLOY_DOOR_PEWTER",
-      "name": "pewter door",
-      "display_name": "Pewter Door",
+      "id": "STR_METAL_DOOR_ZINC",
+      "name": "zinc door",
+      "display_name": "Zinc Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
-      "item_order": 4,
-      "version": "v002",
-      "presentation": {
-        "crop_xyxy_exclusive": [
-          115,
-          201,
-          905,
-          833
-        ],
-        "resampling": "float-lanczos"
-      },
-      "publication_version": "2026-12-14.3",
-      "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_pewter-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "bb8bc3c45c75db67921a0ad97c178a388686d43a00dfea4fcf571217761b638b"
-      },
-      "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_pewter-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "70b13615251a7230a85bc32cfffe54446fa868ee016d8b5129700bba6dba2e33"
-      }
-    },
-    {
-      "id": "STR_ALLOY_DOOR_BILLON",
-      "name": "billon door",
-      "display_name": "Billon Door",
-      "kind": "icon",
-      "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 5,
-      "version": "v003",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          172,
-          242,
-          832,
-          770
+          170,
+          240,
+          845,
+          780
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_billon-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door_zinc-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "671435dbd8fd16eaa7f9a453860071edd98870aa8bf4a415c627bbb09013120c"
+        "sha256": "1eb1b746f6b38c9748f2fb4b27ee529b754f794023e9fddde4d6c2cf0829f256"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_billon-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door_zinc-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "7f2f299ae4bd2e0ba479fa0ea0f3edb5471d532fd18d2e78c70ef3df50e6e233"
+        "sha256": "f45415b489452b04544999530f7d312e88bd46a920d2aac7dcdf5823b802e1e5"
       }
     },
     {
-      "id": "STR_ALLOY_DOOR_ELECTRUM",
-      "name": "electrum door",
-      "display_name": "Electrum Door",
+      "id": "STR_METAL_DOOR_SILVER",
+      "name": "silver door",
+      "display_name": "Silver Door",
       "kind": "icon",
       "category": "structures",
-      "group": "Alloy",
-      "group_slug": "alloy",
-      "group_order": 64,
+      "group": "Metal",
+      "group_slug": "metal",
+      "group_order": 63,
       "item_order": 6,
-      "version": "v002",
+      "version": "v001",
       "presentation": {
         "crop_xyxy_exclusive": [
-          171,
-          242,
-          831,
-          770
+          48,
+          155,
+          963,
+          887
         ],
         "resampling": "float-lanczos"
       },
       "publication_version": "2026-12-14.3",
       "thumbnail": {
-        "path": "art/icons/structures/doors/str_alloy_door_electrum-thumbnail.png",
+        "path": "art/icons/structures/doors/str_metal_door_silver-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "a4648b0aa883d08da1b190deec9dc3af7da2824a05a0414d24eb22e6a8d2a760"
+        "sha256": "a28f360d17539c31363215f588e31bdc21e0f55d6b84416e4aacd19f1ac07927"
       },
       "preview": {
-        "path": "art/icons/structures/doors/str_alloy_door_electrum-preview.png",
+        "path": "art/icons/structures/doors/str_metal_door_silver-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "9ce22ad6a0e06fc3296924047c2724c9f4432b382545c0432ee7783d9e5aa4d3"
+        "sha256": "2131ff3970415b2fec9aacda30c586a7d70829733404623c2f3dc2c1a06935ca"
       }
     },
     {
@@ -13295,7 +13058,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 0,
       "version": "v004",
       "presentation": {
@@ -13329,7 +13092,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 1,
       "version": "v003",
       "presentation": {
@@ -13363,7 +13126,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 2,
       "version": "v003",
       "presentation": {
@@ -13397,7 +13160,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 3,
       "version": "v004",
       "presentation": {
@@ -13431,7 +13194,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 4,
       "version": "v003",
       "presentation": {
@@ -13465,7 +13228,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 5,
       "version": "v003",
       "presentation": {
@@ -13499,7 +13262,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 6,
       "version": "v003",
       "presentation": {
@@ -13533,7 +13296,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 7,
       "version": "v002",
       "presentation": {
@@ -13567,7 +13330,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 8,
       "version": "v002",
       "presentation": {
@@ -13601,7 +13364,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 9,
       "version": "v002",
       "presentation": {
@@ -13635,7 +13398,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 10,
       "version": "v002",
       "presentation": {
@@ -13669,7 +13432,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 11,
       "version": "v002",
       "presentation": {
@@ -13703,7 +13466,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 12,
       "version": "v002",
       "presentation": {
@@ -13737,7 +13500,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 13,
       "version": "v002",
       "presentation": {
@@ -13771,7 +13534,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 14,
       "version": "v001",
       "presentation": {
@@ -13805,7 +13568,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 15,
       "version": "v001",
       "presentation": {
@@ -13839,7 +13602,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 16,
       "version": "v001",
       "presentation": {
@@ -13873,7 +13636,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 17,
       "version": "v001",
       "presentation": {
@@ -13907,7 +13670,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 18,
       "version": "v001",
       "presentation": {
@@ -13941,7 +13704,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 19,
       "version": "v001",
       "presentation": {
@@ -13975,7 +13738,7 @@
       "category": "structures",
       "group": "Brick",
       "group_slug": "brick",
-      "group_order": 65,
+      "group_order": 64,
       "item_order": 20,
       "version": "v001",
       "presentation": {
@@ -14000,6 +13763,244 @@
         "height": 320,
         "sha256": "3cf4124de8c19f2206b284e22b83783ab3e4120b2476fbad974aa0134046aba5"
       }
+    },
+    {
+      "id": "STR_ALLOY_DOOR",
+      "name": "alloy door",
+      "display_name": "Alloy Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 0,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          54,
+          149,
+          944,
+          861
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "f453e057ad6ef9c97cfdb430b531090b0e91ce122275ffc1002526626341a73a"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "860404e2956602cafa09af1fd7ad99a969c34a699210e3b416b822404085cc83"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_BRONZE",
+      "name": "bronze door",
+      "display_name": "Bronze Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 1,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          171,
+          242,
+          831,
+          770
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_bronze-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "ed90558273deda40faae392624788dbe6147130e120920cef97266045dcedce9"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_bronze-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "c7437c3e9a83f124b2978277a52387cc23cd2c9802adc61d05094a64df8110c8"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_STEEL",
+      "name": "steel door",
+      "display_name": "Steel Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 2,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          71,
+          154,
+          946,
+          854
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_steel-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "46ccf9cfced526efc11984c00d0ad7ae989992e6f512b1dc051103a8d8ee09dd"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_steel-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "0017aa5736948b3a0c6b303a1f01c94942e7359d6daf5135996283803d3cce02"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_BRASS",
+      "name": "brass door",
+      "display_name": "Brass Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 3,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          68,
+          159,
+          928,
+          847
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_brass-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "077d8fec0a325b8b4510bccf1a5feea8cb1bc1cf4d140baa44253a60a3aac6ee"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_brass-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "e0be17b53ff8e3cc7cc75da539f22849504df6ab0cc14db3736173992f81a945"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_PEWTER",
+      "name": "pewter door",
+      "display_name": "Pewter Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 4,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          115,
+          201,
+          905,
+          833
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_pewter-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "bb8bc3c45c75db67921a0ad97c178a388686d43a00dfea4fcf571217761b638b"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_pewter-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "70b13615251a7230a85bc32cfffe54446fa868ee016d8b5129700bba6dba2e33"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_BILLON",
+      "name": "billon door",
+      "display_name": "Billon Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 5,
+      "version": "v003",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          172,
+          242,
+          832,
+          770
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_billon-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "671435dbd8fd16eaa7f9a453860071edd98870aa8bf4a415c627bbb09013120c"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_billon-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "7f2f299ae4bd2e0ba479fa0ea0f3edb5471d532fd18d2e78c70ef3df50e6e233"
+      }
+    },
+    {
+      "id": "STR_ALLOY_DOOR_ELECTRUM",
+      "name": "electrum door",
+      "display_name": "Electrum Door",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Alloy",
+      "group_slug": "alloy",
+      "group_order": 65,
+      "item_order": 6,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          171,
+          242,
+          831,
+          770
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-14.3",
+      "thumbnail": {
+        "path": "art/icons/structures/doors/str_alloy_door_electrum-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "a4648b0aa883d08da1b190deec9dc3af7da2824a05a0414d24eb22e6a8d2a760"
+      },
+      "preview": {
+        "path": "art/icons/structures/doors/str_alloy_door_electrum-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "9ce22ad6a0e06fc3296924047c2724c9f4432b382545c0432ee7783d9e5aa4d3"
+      }
     }
   ],
   "retired": [
@@ -14010,5 +14011,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-14.4"
+  "latest_release": "2026-12-15.1"
 }
