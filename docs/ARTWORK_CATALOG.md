@@ -592,7 +592,7 @@ By Crow Brain Games. Select an image to open its larger public preview.
 
 | Camp Claim Flag | Claim Flag Pole |
 |---|---|
-| [![Camp Claim Flag](../art/icons/structures/claim-flags/str_claim_camp_flag-thumbnail.png?v=2174b801cf2d)](../art/icons/structures/claim-flags/str_claim_camp_flag-preview.png?v=42a8b437726f) | [![Claim Flag Pole](../art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png?v=435369d17b9c)](../art/icons/structures/claim-flags/str_claim_flag_pole-preview.png?v=be25288263aa) |
+| [![Camp Claim Flag](../art/icons/structures/claim-flags/str_claim_camp_flag-thumbnail.png?v=2174b801cf2d)](../art/icons/structures/claim-flags/str_claim_camp_flag-preview.png?v=42a8b437726f) | [![Claim Flag Pole](../art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png?v=30656307590a)](../art/icons/structures/claim-flags/str_claim_flag_pole-preview.png?v=8b18ed2ab229) |
 | v001 | v002 |
 
 [Back to collections](#collections)

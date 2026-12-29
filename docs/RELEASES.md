@@ -47,5 +47,6 @@ Only explicitly authorized artwork releases are published.
 - [2026-12-14.4](../releases/2026-12-14.4.json)
 - [2026-12-15.1](../releases/2026-12-15.1.json)
 - [2026-12-29.1](../releases/2026-12-29.1.json)
+- [2026-12-29.2](../releases/2026-12-29.2.json)
 
 The catalog records the selected artwork version and both derivative hashes for each active item. Earlier public revisions remain in Git history.

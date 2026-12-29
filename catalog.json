@@ -47,7 +47,8 @@
     "2026-12-14.3",
     "2026-12-14.4",
     "2026-12-15.1",
-    "2026-12-29.1"
+    "2026-12-29.1",
+    "2026-12-29.2"
   ],
   "items": [
     {
@@ -9120,25 +9121,24 @@
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
-          4,
-          104,
-          1019,
-          916
-        ],
-        "resampling": "float-lanczos"
+          255,
+          124,
+          755,
+          524
+        ]
       },
-      "publication_version": "2026-12-29.1",
+      "publication_version": "2026-12-29.2",
       "thumbnail": {
         "path": "art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "435369d17b9c6502c289ad378b7093483e1f4691227f1dd890bffe5d76f1decc"
+        "sha256": "30656307590a360fdafbe6f68383ffccd01e11aa4a0784e014a168ef48c03c3b"
       },
       "preview": {
         "path": "art/icons/structures/claim-flags/str_claim_flag_pole-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "be25288263aadf608315768e211666c88ea2ac1dcce3f53fd464e0db21e0c826"
+        "sha256": "8b18ed2ab229fbb76f92dc5951913fbf1d36bef506dfb479e793ae1d2b8d3ab8"
       }
     },
     {
@@ -14080,5 +14080,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-29.1"
+  "latest_release": "2026-12-29.2"
 }
