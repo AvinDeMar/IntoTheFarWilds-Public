@@ -46,7 +46,8 @@
     "2026-12-14.2",
     "2026-12-14.3",
     "2026-12-14.4",
-    "2026-12-15.1"
+    "2026-12-15.1",
+    "2026-12-29.1"
   ],
   "items": [
     {
@@ -9073,6 +9074,74 @@
       }
     },
     {
+      "id": "STR_CLAIM_CAMP_FLAG",
+      "name": "camp claim flag",
+      "display_name": "Camp Claim Flag",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Claim Flags",
+      "group_slug": "claim-flags",
+      "group_order": 56,
+      "item_order": 1,
+      "version": "v001",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          33,
+          123,
+          988,
+          887
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-29.1",
+      "thumbnail": {
+        "path": "art/icons/structures/claim-flags/str_claim_camp_flag-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "2174b801cf2dd1e79d9f47d427f2c209a6417e6a3f74fa8f25fc7d308a34e2b2"
+      },
+      "preview": {
+        "path": "art/icons/structures/claim-flags/str_claim_camp_flag-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "42a8b437726f0fa62bb184f238514021cfb45afe7fae8ea44514b2be9d8316a0"
+      }
+    },
+    {
+      "id": "STR_CLAIM_FLAG_POLE",
+      "name": "claim flag pole",
+      "display_name": "Claim Flag Pole",
+      "kind": "icon",
+      "category": "structures",
+      "group": "Claim Flags",
+      "group_slug": "claim-flags",
+      "group_order": 56,
+      "item_order": 2,
+      "version": "v002",
+      "presentation": {
+        "crop_xyxy_exclusive": [
+          4,
+          104,
+          1019,
+          916
+        ],
+        "resampling": "float-lanczos"
+      },
+      "publication_version": "2026-12-29.1",
+      "thumbnail": {
+        "path": "art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "435369d17b9c6502c289ad378b7093483e1f4691227f1dd890bffe5d76f1decc"
+      },
+      "preview": {
+        "path": "art/icons/structures/claim-flags/str_claim_flag_pole-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "be25288263aadf608315768e211666c88ea2ac1dcce3f53fd464e0db21e0c826"
+      }
+    },
+    {
       "id": "STR_BOATHOUSE",
       "name": "Boathouse",
       "display_name": "Boathouse",
@@ -14011,5 +14080,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-15.1"
+  "latest_release": "2026-12-29.1"
 }

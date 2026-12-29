@@ -1,6 +1,6 @@
 # Into the Far Wilds — artwork catalog
 
-**480 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 15 equipment icons · 143 structure icons · 2 vehicle icons
+**482 published artworks** · 251 resource icons · 12 currency icons · 57 ammunition icons · 15 equipment icons · 145 structure icons · 2 vehicle icons
 
 By Crow Brain Games. Select an image to open its larger public preview.
 
@@ -18,9 +18,9 @@ By Crow Brain Games. Select an image to open its larger public preview.
 [Heated Products - Metal](#resources-heated-products-metal) · [Heated Products - Clay / Masonry](#resources-heated-products-clay-masonry) · [Heated Products - Glass / Crystal](#resources-heated-products-glass-crystal) · [Harvesting - Axes](#equipment-axes) · [Harvesting - Picks](#equipment-picks)
 [Repair - Hammers](#equipment-hammers) · [Melee / Ranged](#equipment-melee-ranged) · [Ranged - Bows](#equipment-bows) · [Ammunition - Bow](#ammunition-bow) · [Ammunition - Crossbow](#ammunition-crossbow)
 [Ammunition - Ballista](#ammunition-ballista) · [Ammunition - Firearms (Small)](#ammunition-pistol) · [Ammunition - Firearms (Large)](#ammunition-rifle) · [Ammunition - Gatling](#ammunition-gatling) · [Ammunition - Small Artillery](#ammunition-small-artillery)
-[Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Maritime Structures](#structures-maritime-structures) · [Personal Craft](#vehicles-personal-craft) · [Thatch](#structures-thatch)
-[Wood](#structures-wood) · [Half-Timber](#structures-half-timber) · [Cobble](#structures-cobble) · [Metal](#structures-metal) · [Brick](#structures-brick)
-[Alloy](#structures-alloy)
+[Ammunition - Medium Artillery](#ammunition-medium-artillery) · [Ammunition - Large Artillery](#ammunition-large-artillery) · [Claim Flags](#structures-claim-flags) · [Maritime Structures](#structures-maritime-structures) · [Personal Craft](#vehicles-personal-craft)
+[Thatch](#structures-thatch) · [Wood](#structures-wood) · [Half-Timber](#structures-half-timber) · [Cobble](#structures-cobble) · [Metal](#structures-metal)
+[Brick](#structures-brick) · [Alloy](#structures-alloy)
 
 <a id="resources-01-fiber"></a>
 ## Fiber
@@ -584,6 +584,16 @@ By Crow Brain Games. Select an image to open its larger public preview.
 |---|---|---|---|
 | [![Case Shot](../art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png?v=a284ca7cde03)](../art/icons/ammunition/medium-artillery/amm_case_shot-preview.png?v=536ab33331a8) | [![Chain Shot](../art/icons/ammunition/medium-artillery/amm_chain_shot-thumbnail.png?v=1edaaa02dabe)](../art/icons/ammunition/medium-artillery/amm_chain_shot-preview.png?v=64b3c5f5ddf6) | [![Large Cannonball](../art/icons/ammunition/large-artillery/amm_large_cannonball-thumbnail.png?v=b4ce9d8b1cab)](../art/icons/ammunition/large-artillery/amm_large_cannonball-preview.png?v=0899300490f4) | [![Hollow Shot](../art/icons/ammunition/large-artillery/amm_hollow_shot-thumbnail.png?v=c354077da320)](../art/icons/ammunition/large-artillery/amm_hollow_shot-preview.png?v=ba1c33ffceb5) |
 | v002 | v002 | v002 | v002 |
+
+[Back to collections](#collections)
+
+<a id="structures-claim-flags"></a>
+## Claim Flags
+
+| Camp Claim Flag | Claim Flag Pole |
+|---|---|
+| [![Camp Claim Flag](../art/icons/structures/claim-flags/str_claim_camp_flag-thumbnail.png?v=2174b801cf2d)](../art/icons/structures/claim-flags/str_claim_camp_flag-preview.png?v=42a8b437726f) | [![Claim Flag Pole](../art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png?v=435369d17b9c)](../art/icons/structures/claim-flags/str_claim_flag_pole-preview.png?v=be25288263aa) |
+| v001 | v002 |
 
 [Back to collections](#collections)
 

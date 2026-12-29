@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-15.1",
+  "release": "2026-12-29.1",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "path": "LICENSE-ARTWORK.md",
-      "sha256": "712fb43ee028ae676280828269ffc3766590f57b86420c107fdceac1dfde338b"
+      "sha256": "d013e2eae94a1d367d227ad2a744d2427b8f9f7c36b092c9c3341cb7424c98aa"
     },
     {
       "path": "LICENSE-CODE.md",
@@ -29,7 +29,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "17b35e11b24bc6cf780593454e08a24ca442966246038d25dddb370da573535a"
+      "sha256": "44df22c660ebf61f3be242c752515ec617c8ce798fb76a2dd0555abef512a7cf"
     },
     {
       "path": "art/icons/ammunition/any/amm_improvised_shot-preview.png",
@@ -2880,6 +2880,22 @@
       "sha256": "be3e948600172221909b4f241405c4245e7e4db6d04ed7ae27ee2bd5f6ebd514"
     },
     {
+      "path": "art/icons/structures/claim-flags/str_claim_camp_flag-preview.png",
+      "sha256": "42a8b437726f0fa62bb184f238514021cfb45afe7fae8ea44514b2be9d8316a0"
+    },
+    {
+      "path": "art/icons/structures/claim-flags/str_claim_camp_flag-thumbnail.png",
+      "sha256": "2174b801cf2dd1e79d9f47d427f2c209a6417e6a3f74fa8f25fc7d308a34e2b2"
+    },
+    {
+      "path": "art/icons/structures/claim-flags/str_claim_flag_pole-preview.png",
+      "sha256": "be25288263aadf608315768e211666c88ea2ac1dcce3f53fd464e0db21e0c826"
+    },
+    {
+      "path": "art/icons/structures/claim-flags/str_claim_flag_pole-thumbnail.png",
+      "sha256": "435369d17b9c6502c289ad378b7093483e1f4691227f1dd890bffe5d76f1decc"
+    },
+    {
       "path": "art/icons/structures/cobble/str_cobble_ceiling_floor-preview.png",
       "sha256": "753306160b404c9b8bd4924e770759f1b2a678456bf450c8c84da824e89a1860"
     },
@@ -3873,11 +3889,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "6a699d4609433ff5ae570ff05e52e1732f911ff8fa4d13ed8391bef56701d543"
+      "sha256": "720763a37b715c6a8a923f6eda65f56eefcf29b1ba958a993ea2a5701df81ff2"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "8cc3ffcf3b2e6a26f6c6ab5113098d2d197d02cc73e1785aa75cb955a0b05476"
+      "sha256": "c66b4a2de3e25d70329fd202572815b00eb2a7a4b5c5c48f1b4b8d1da5ca2a67"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3885,7 +3901,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "d05c9edc08254035c644ea09f536c674425084f137247f82882c256b82bd13ce"
+      "sha256": "d6a43e0ce6bfdd779c087f9ccd323bb46b43ff63fe8526d60b3cb0998394f7ab"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -4062,6 +4078,10 @@
     {
       "path": "releases/2026-12-15.1.json",
       "sha256": "b9d8cc8c4e4d3dd311906ef36fad5cf199887209629ad74723d34c1a4d120897"
+    },
+    {
+      "path": "releases/2026-12-29.1.json",
+      "sha256": "11a7f0efe8922b5cea25a9e18f63207ea242af36356c0ea331406e7b0655c7b2"
     },
     {
       "path": "requirements.txt",
