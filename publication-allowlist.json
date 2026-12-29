@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "2026-12-29.2",
+  "release": "2026-12-29.3",
   "self": "publication-allowlist.json",
   "files": [
     {
@@ -3889,11 +3889,11 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "de45dd889332ce74b8cb36d91b9368cab060d52dcf500fa9fb014f6f65054ef8"
+      "sha256": "ca92c6349898733c4e3e4a0d33b5261486da52f5ec77033cc966c7362c54a489"
     },
     {
       "path": "docs/ARTWORK_CATALOG.md",
-      "sha256": "8568e26d887808d17c8d184e161b0f46d32869f744974b30456ecdad14c42ed5"
+      "sha256": "a71a586624fef9c0684f4505d5ffc59d86598adfcf744fa95bf83d42adb61c99"
     },
     {
       "path": "docs/PUBLISHING.md",
@@ -3901,7 +3901,7 @@
     },
     {
       "path": "docs/RELEASES.md",
-      "sha256": "ae6205356599cfc610f4e765aef14e156a4cbe125de9fb5940bb4d59aa2887a5"
+      "sha256": "6c943f6457b63ba2d20a0d9e81e70365e075089fcfebd10640e82e757c3ad0d1"
     },
     {
       "path": "releases/2026-10-16.1.json",
@@ -4086,6 +4086,10 @@
     {
       "path": "releases/2026-12-29.2.json",
       "sha256": "4c84b3ef7fb9526965fce42d45ccc92669e9323cc9686ada26741aaa2032085f"
+    },
+    {
+      "path": "releases/2026-12-29.3.json",
+      "sha256": "4755a70c4817f13a2787cf485fbf50a8edfef8a11ffdd117771dfc13b165571b"
     },
     {
       "path": "requirements.txt",

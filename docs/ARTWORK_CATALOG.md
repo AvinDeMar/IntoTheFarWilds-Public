@@ -560,19 +560,19 @@ By Crow Brain Games. Select an image to open its larger public preview.
 <a id="ammunition-small-artillery"></a>
 ## Ammunition - Small Artillery
 
-| Grapeshot | Incendiary Shell | Small Cannonball |
+| Small Cannonball | Grapeshot | Incendiary Shell |
 |---|---|---|
-| [![Grapeshot](../art/icons/ammunition/small-artillery/amm_grapeshot-thumbnail.png?v=d0f97e188009)](../art/icons/ammunition/small-artillery/amm_grapeshot-preview.png?v=2d2fd6dacb45) | [![Incendiary Shell](../art/icons/ammunition/small-artillery/amm_incendiary_shell-thumbnail.png?v=365bea90d7e4)](../art/icons/ammunition/small-artillery/amm_incendiary_shell-preview.png?v=9acf9bfbf176) | [![Small Cannonball](../art/icons/ammunition/small-artillery/amm_small_cannonball-thumbnail.png?v=9c1e04bf3416)](../art/icons/ammunition/small-artillery/amm_small_cannonball-preview.png?v=dd407ecf73ac) |
-| v002 | v003 | v002 |
+| [![Small Cannonball](../art/icons/ammunition/small-artillery/amm_small_cannonball-thumbnail.png?v=9c1e04bf3416)](../art/icons/ammunition/small-artillery/amm_small_cannonball-preview.png?v=dd407ecf73ac) | [![Grapeshot](../art/icons/ammunition/small-artillery/amm_grapeshot-thumbnail.png?v=d0f97e188009)](../art/icons/ammunition/small-artillery/amm_grapeshot-preview.png?v=2d2fd6dacb45) | [![Incendiary Shell](../art/icons/ammunition/small-artillery/amm_incendiary_shell-thumbnail.png?v=365bea90d7e4)](../art/icons/ammunition/small-artillery/amm_incendiary_shell-preview.png?v=9acf9bfbf176) |
+| v002 | v002 | v003 |
 
 [Back to collections](#collections)
 
 <a id="ammunition-medium-artillery"></a>
 ## Ammunition - Medium Artillery
 
-| Case Shot | Chain Shot | Medium Cannonball |
+| Medium Cannonball | Chain Shot | Case Shot |
 |---|---|---|
-| [![Case Shot](../art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png?v=a284ca7cde03)](../art/icons/ammunition/medium-artillery/amm_case_shot-preview.png?v=536ab33331a8) | [![Chain Shot](../art/icons/ammunition/medium-artillery/amm_chain_shot-thumbnail.png?v=1edaaa02dabe)](../art/icons/ammunition/medium-artillery/amm_chain_shot-preview.png?v=64b3c5f5ddf6) | [![Medium Cannonball](../art/icons/ammunition/medium-artillery/amm_medium_cannonball-thumbnail.png?v=1aa034b33d40)](../art/icons/ammunition/medium-artillery/amm_medium_cannonball-preview.png?v=4dd6ee6780eb) |
+| [![Medium Cannonball](../art/icons/ammunition/medium-artillery/amm_medium_cannonball-thumbnail.png?v=1aa034b33d40)](../art/icons/ammunition/medium-artillery/amm_medium_cannonball-preview.png?v=4dd6ee6780eb) | [![Chain Shot](../art/icons/ammunition/medium-artillery/amm_chain_shot-thumbnail.png?v=1edaaa02dabe)](../art/icons/ammunition/medium-artillery/amm_chain_shot-preview.png?v=64b3c5f5ddf6) | [![Case Shot](../art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png?v=a284ca7cde03)](../art/icons/ammunition/medium-artillery/amm_case_shot-preview.png?v=536ab33331a8) |
 | v002 | v002 | v002 |
 
 [Back to collections](#collections)
@@ -580,9 +580,9 @@ By Crow Brain Games. Select an image to open its larger public preview.
 <a id="ammunition-large-artillery"></a>
 ## Ammunition - Large Artillery
 
-| Case Shot | Chain Shot | Large Cannonball | Hollow Shot |
+| Large Cannonball | Chain Shot | Case Shot | Hollow Shot |
 |---|---|---|---|
-| [![Case Shot](../art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png?v=a284ca7cde03)](../art/icons/ammunition/medium-artillery/amm_case_shot-preview.png?v=536ab33331a8) | [![Chain Shot](../art/icons/ammunition/medium-artillery/amm_chain_shot-thumbnail.png?v=1edaaa02dabe)](../art/icons/ammunition/medium-artillery/amm_chain_shot-preview.png?v=64b3c5f5ddf6) | [![Large Cannonball](../art/icons/ammunition/large-artillery/amm_large_cannonball-thumbnail.png?v=b4ce9d8b1cab)](../art/icons/ammunition/large-artillery/amm_large_cannonball-preview.png?v=0899300490f4) | [![Hollow Shot](../art/icons/ammunition/large-artillery/amm_hollow_shot-thumbnail.png?v=c354077da320)](../art/icons/ammunition/large-artillery/amm_hollow_shot-preview.png?v=ba1c33ffceb5) |
+| [![Large Cannonball](../art/icons/ammunition/large-artillery/amm_large_cannonball-thumbnail.png?v=b4ce9d8b1cab)](../art/icons/ammunition/large-artillery/amm_large_cannonball-preview.png?v=0899300490f4) | [![Chain Shot](../art/icons/ammunition/medium-artillery/amm_chain_shot-thumbnail.png?v=1edaaa02dabe)](../art/icons/ammunition/medium-artillery/amm_chain_shot-preview.png?v=64b3c5f5ddf6) | [![Case Shot](../art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png?v=a284ca7cde03)](../art/icons/ammunition/medium-artillery/amm_case_shot-preview.png?v=536ab33331a8) | [![Hollow Shot](../art/icons/ammunition/large-artillery/amm_hollow_shot-thumbnail.png?v=c354077da320)](../art/icons/ammunition/large-artillery/amm_hollow_shot-preview.png?v=ba1c33ffceb5) |
 | v002 | v002 | v002 | v002 |
 
 [Back to collections](#collections)

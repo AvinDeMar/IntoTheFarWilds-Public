@@ -48,7 +48,8 @@
     "2026-12-14.4",
     "2026-12-15.1",
     "2026-12-29.1",
-    "2026-12-29.2"
+    "2026-12-29.2",
+    "2026-12-29.3"
   ],
   "items": [
     {
@@ -8833,6 +8834,31 @@
       }
     },
     {
+      "id": "AMM_SMALL_CANNONBALL",
+      "name": "small cannonball",
+      "display_name": "Small Cannonball",
+      "kind": "icon",
+      "category": "ammunition",
+      "group": "Ammunition - Small Artillery",
+      "group_slug": "small-artillery",
+      "group_order": 52,
+      "item_order": 39,
+      "version": "v002",
+      "publication_version": "2026-11-23.2",
+      "thumbnail": {
+        "path": "art/icons/ammunition/small-artillery/amm_small_cannonball-thumbnail.png",
+        "width": 100,
+        "height": 80,
+        "sha256": "9c1e04bf34164960f98bd156817179427a1e0f77c6b9c6ee79db6a8e2f9e25e3"
+      },
+      "preview": {
+        "path": "art/icons/ammunition/small-artillery/amm_small_cannonball-preview.png",
+        "width": 400,
+        "height": 320,
+        "sha256": "dd407ecf73acdb085b1b9fa1ae68ee34d0b314661158c2236ad734755a11f7ec"
+      }
+    },
+    {
       "id": "AMM_GRAPESHOT",
       "name": "grapeshot",
       "display_name": "Grapeshot",
@@ -8841,7 +8867,7 @@
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
       "group_order": 52,
-      "item_order": 39,
+      "item_order": 40,
       "version": "v002",
       "presentation": {
         "crop_xyxy_exclusive": [
@@ -8875,7 +8901,7 @@
       "group": "Ammunition - Small Artillery",
       "group_slug": "small-artillery",
       "group_order": 52,
-      "item_order": 40,
+      "item_order": 42,
       "version": "v003",
       "publication_version": "2026-11-23.4",
       "thumbnail": {
@@ -8892,34 +8918,9 @@
       }
     },
     {
-      "id": "AMM_SMALL_CANNONBALL",
-      "name": "small cannonball",
-      "display_name": "Small Cannonball",
-      "kind": "icon",
-      "category": "ammunition",
-      "group": "Ammunition - Small Artillery",
-      "group_slug": "small-artillery",
-      "group_order": 52,
-      "item_order": 42,
-      "version": "v002",
-      "publication_version": "2026-11-23.2",
-      "thumbnail": {
-        "path": "art/icons/ammunition/small-artillery/amm_small_cannonball-thumbnail.png",
-        "width": 100,
-        "height": 80,
-        "sha256": "9c1e04bf34164960f98bd156817179427a1e0f77c6b9c6ee79db6a8e2f9e25e3"
-      },
-      "preview": {
-        "path": "art/icons/ammunition/small-artillery/amm_small_cannonball-preview.png",
-        "width": 400,
-        "height": 320,
-        "sha256": "dd407ecf73acdb085b1b9fa1ae68ee34d0b314661158c2236ad734755a11f7ec"
-      }
-    },
-    {
-      "id": "AMM_CASE_SHOT",
-      "name": "case shot",
-      "display_name": "Case Shot",
+      "id": "AMM_MEDIUM_CANNONBALL",
+      "name": "medium cannonball",
+      "display_name": "Medium Cannonball",
       "kind": "icon",
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
@@ -8927,26 +8928,18 @@
       "group_order": 53,
       "item_order": 40,
       "version": "v002",
-      "additional_groups": [
-        {
-          "group": "Ammunition - Large Artillery",
-          "group_order": 54,
-          "group_slug": "large-artillery",
-          "item_order": 40
-        }
-      ],
       "publication_version": "2026-11-23.2",
       "thumbnail": {
-        "path": "art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png",
+        "path": "art/icons/ammunition/medium-artillery/amm_medium_cannonball-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "a284ca7cde034200c4255ab7fc79154c41acea791ce2688f8759153152b946c1"
+        "sha256": "1aa034b33d406b9d1eda06b7d5bfa14ec6e67be2398bddffddc24864cca2df0a"
       },
       "preview": {
-        "path": "art/icons/ammunition/medium-artillery/amm_case_shot-preview.png",
+        "path": "art/icons/ammunition/medium-artillery/amm_medium_cannonball-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "536ab33331a8ee6157a45e0daf306858886ae3ddb1df3c4cb560584d374d6c01"
+        "sha256": "4dd6ee6780ebf06f605b3b177161afb0541eb64ee87baa0d08fe7a180bc91f74"
       }
     },
     {
@@ -8992,9 +8985,9 @@
       }
     },
     {
-      "id": "AMM_MEDIUM_CANNONBALL",
-      "name": "medium cannonball",
-      "display_name": "Medium Cannonball",
+      "id": "AMM_CASE_SHOT",
+      "name": "case shot",
+      "display_name": "Case Shot",
       "kind": "icon",
       "category": "ammunition",
       "group": "Ammunition - Medium Artillery",
@@ -9002,18 +8995,26 @@
       "group_order": 53,
       "item_order": 43,
       "version": "v002",
+      "additional_groups": [
+        {
+          "group": "Ammunition - Large Artillery",
+          "group_order": 54,
+          "group_slug": "large-artillery",
+          "item_order": 44
+        }
+      ],
       "publication_version": "2026-11-23.2",
       "thumbnail": {
-        "path": "art/icons/ammunition/medium-artillery/amm_medium_cannonball-thumbnail.png",
+        "path": "art/icons/ammunition/medium-artillery/amm_case_shot-thumbnail.png",
         "width": 100,
         "height": 80,
-        "sha256": "1aa034b33d406b9d1eda06b7d5bfa14ec6e67be2398bddffddc24864cca2df0a"
+        "sha256": "a284ca7cde034200c4255ab7fc79154c41acea791ce2688f8759153152b946c1"
       },
       "preview": {
-        "path": "art/icons/ammunition/medium-artillery/amm_medium_cannonball-preview.png",
+        "path": "art/icons/ammunition/medium-artillery/amm_case_shot-preview.png",
         "width": 400,
         "height": 320,
-        "sha256": "4dd6ee6780ebf06f605b3b177161afb0541eb64ee87baa0d08fe7a180bc91f74"
+        "sha256": "536ab33331a8ee6157a45e0daf306858886ae3ddb1df3c4cb560584d374d6c01"
       }
     },
     {
@@ -9025,7 +9026,7 @@
       "group": "Ammunition - Large Artillery",
       "group_slug": "large-artillery",
       "group_order": 54,
-      "item_order": 44,
+      "item_order": 40,
       "version": "v002",
       "publication_version": "2026-11-23.2",
       "thumbnail": {
@@ -14080,5 +14081,5 @@
       "retired_in": "2026-10-16.3"
     }
   ],
-  "latest_release": "2026-12-29.2"
+  "latest_release": "2026-12-29.3"
 }

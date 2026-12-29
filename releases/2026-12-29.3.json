@@ -1,0 +1,15 @@
+{
+  "release": "2026-12-29.3",
+  "date": "2026-12-29",
+  "operation": "add-or-update",
+  "changed_ids": [
+    "AMM_SMALL_CANNONBALL",
+    "AMM_GRAPESHOT",
+    "AMM_INCENDIARY_SHELL",
+    "AMM_MEDIUM_CANNONBALL",
+    "AMM_CASE_SHOT",
+    "AMM_LARGE_CANNONBALL"
+  ],
+  "published_items": 482,
+  "selection": "Owner-authorized display order for Small, Medium, and Large Artillery."
+}
